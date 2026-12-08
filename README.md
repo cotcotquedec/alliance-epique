@@ -57,14 +57,17 @@ Alliance Épique marche seul.
 
 ## L'audio
 
-Tout l'audio de l'addon a été généré : 10 562 fichiers, 3,1 Go.
+L'audio de l'addon (au 2026-12-08) : 11 371 fichiers dans l'index, environ 0,9 Go.
 
-- **Les PNJ** : 1 545 voix, une par PNJ, créées puis clonées en local avec Qwen3-TTS ; 2 654 débuts de quête,
-  2 877 fins de quête et 3 396 pages de dialogue.
-- **Elise** : sa voix ElevenLabs, pour 365 débuts et 209 fins de quête, 50 présentations de zone, 59 répliques de
-  niveau et 950 pages de livres.
+- **Les PNJ** : 1 629 voix, une par PNJ, créées puis clonées en local avec Qwen3-TTS ; 2 915 débuts de quête,
+  3 022 fins de quête et 3 180 pages de dialogue.
+- **Elise** : sa voix ElevenLabs, pour 342 débuts et 213 fins de quête, 50 présentations de zone, 59 répliques de
+  niveau et 945 pages de livres.
+- Une quête sans texte français (une quête nouvelle de Forever, pas encore vue en jeu) n'a pas d'audio : les
+  captures en jeu les comblent peu à peu.
 
-**L'audio n'est pas dans ce dépôt** : il est distribué à part, dans une archive des voix (0,9 Go) partagée par lien.
+**L'audio n'est pas dans ce dépôt** : il est distribué à part, dans une archive des voix (0,9 Go ; Ogg Vorbis mono
+24 kHz, le format de sortie de Qwen3-TTS) jointe aux [Releases](https://github.com/cotcotquedec/alliance-epique/releases).
 L'addon publié marche sans elle : la synthèse vocale du jeu lit alors les textes.
 
 **Le dépôt contient tout le code pour le refaire** : l'import des données, les fiches de personnalité des PNJ, les
@@ -84,8 +87,9 @@ et l'index de l'addon. La chaîne complète, étape par étape : [docs/pipeline.
 1. Fermer le jeu.
 2. Copier le dossier `ForeverSpeech` de l'archive de l'addon (`AllianceEpique-<version>.zip`, 18 Mo) dans
    `World of Warcraft/_forever_/Interface/AddOns/`.
-3. Les voix, facultatives : décompresser l'archive des voix (`AllianceEpique-audio-<version>.zip`, partagée à part) dans
-   le même dossier `AddOns`. Elle y ajoute le dossier `AllianceEpique_Voix`, à côté de `ForeverSpeech` : une mise à jour
+3. Les voix, facultatives : télécharger l'archive des voix (`AllianceEpique-audio-<version>.zip`, environ 0,9 Go) sur la
+   page des [Releases](https://github.com/cotcotquedec/alliance-epique/releases) du dépôt, puis la décompresser dans le
+   même dossier `AddOns`. Elle y ajoute le dossier `AllianceEpique_Voix`, à côté de `ForeverSpeech` : une mise à jour
    de l'addon (par CurseForge ou à la main) n'y touche pas. Sans elle, les textes sont lus par la synthèse vocale du jeu.
    Elle sert aussi aux versions suivantes de l'addon.
 4. Lancer le jeu ; à la sélection du personnage, dans « AddOns », cocher Alliance Épique.
@@ -95,6 +99,20 @@ FlareUI est une dépendance facultative : conseillé pour le setup complet (Alli
 est là), l'addon garde l'apparence du jeu sans lui.
 
 Une copie du dépôt ne suffit pas : l'index de l'addon (`data/index.lua`) est généré ; il est dans l'archive de l'addon.
+
+## Mettre à jour
+
+- **L'addon** : remplacer le dossier `ForeverSpeech` par celui de la nouvelle archive (ou laisser CurseForge le faire).
+  Le dossier des voix n'est pas touché.
+- **Les voix**, quand une Release en publie de nouvelles (de nouvelles quêtes voisées, des voix refaites) :
+  1. fermer le jeu ;
+  2. supprimer le dossier `AllianceEpique_Voix` du dossier `AddOns` (pour ne garder aucun fichier ancien) ;
+  3. télécharger la dernière archive des voix sur la page des
+     [Releases](https://github.com/cotcotquedec/alliance-epique/releases) et la décompresser dans `AddOns` ;
+  4. relancer le jeu : un fichier audio remplacé n'est entendu qu'après un redémarrage complet, pas après `/reload`.
+- Une Release dit dans ses notes si ses voix ont changé ; sinon, garder le dossier des voix tel quel.
+- **Mettre à jour l'addon sans les voix** marche toujours : une quête dont la voix manque est lue par la synthèse
+  vocale du jeu, jusqu'à la prochaine archive des voix.
 
 ## Pour aller plus loin
 

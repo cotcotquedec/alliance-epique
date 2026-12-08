@@ -127,9 +127,11 @@ Installation
   1. Fermer le jeu.
   2. Copier le dossier « ForeverSpeech » dans le dossier des addons :
        World of Warcraft/_forever_/Interface/AddOns/
-  3. Les voix (facultatif, environ 3 Go) : l'archive « ${audioName}.zip », partagée à part. La décompresser dans le
-     même dossier AddOns : elle y ajoute le dossier « AllianceEpique_Voix », à côté de « ForeverSpeech » (une mise à
-     jour de l'addon n'y touche pas). Sans elle, les textes sont lus par la synthèse vocale du jeu.
+  3. Les voix (facultatif, environ 0,9 Go) : l'archive « ${audioName}.zip », sur la page des Releases
+     (https://github.com/cotcotquedec/alliance-epique/releases). La décompresser dans le même dossier AddOns : elle y
+     ajoute le dossier « AllianceEpique_Voix », à côté de « ForeverSpeech » (une mise à jour de l'addon n'y touche
+     pas). Sans elle, les textes sont lus par la synthèse vocale du jeu.
+     Nouvelles voix : fermer le jeu, supprimer « AllianceEpique_Voix », décompresser la nouvelle archive, relancer.
   4. Lancer le jeu ; à la sélection du personnage, « AddOns » : Alliance Épique coché.
 
 Conseillé (facultatif) : FlareUI, pour l'interface qui va avec (Alliance Épique en prend l'apparence quand il est là).
@@ -177,6 +179,7 @@ if (!NO_AUDIO) {
 
 Installation
   1. Fermer le jeu (de nouveaux fichiers ne sont vus qu'au lancement du jeu).
+     Mise à jour des voix : supprimer d'abord l'ancien dossier « AllianceEpique_Voix ».
   2. Décompresser cette archive dans le dossier des addons :
        World of Warcraft/_forever_/Interface/AddOns/
      Elle y ajoute le dossier « AllianceEpique_Voix », à côté de « ForeverSpeech » (l'addon, installé à part) ; une mise
