@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "eastern-kingdoms/stranglethorn-vale",
- "zone_id": 33,
- "zone_name": "Vallée de Strangleronce",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "eastern-kingdoms/stranglethorn-vale",
+ "zone_id": 33,
+ "zone_name": "Vallée de Strangleronce",
+ "updated_at": "2026-12-08T10:37:58",
  "summary": {
-  "quests": 123,
-  "complete": 103,
-  "incomplete": 20,
+  "quests": 125,
+  "complete": 104,
+  "incomplete": 21,
   "unavailable": 0,
-  "missing_description": 17,
+  "missing_description": 14,
   "missing_giver": 12,
-  "new_in_forever": 0,
+  "new_in_forever": 2,
   "gendered": 8
  },
  "quests": {
@@ -6166,6 +6166,58 @@
    ],
    "status": "incomplete"
   },
+  "93443": {
+   "id": 93443,
+   "name": "Caisse perdue",
+   "objectives": "Rapportez la caisse perdue à Friz Faiblétincelle au port de Poudremèche, sur les rives Claires.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "object",
+     "id": 658116,
+     "name": null
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 255897,
+     "name": "Friz Faiblétincelle"
+    }
+   ],
+   "zone_id": 33,
+   "level": 36,
+   "reqlevel": 36,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
   "95384": {
    "id": 95384,
    "name": null,
@@ -6500,6 +6552,58 @@
     "giver"
    ],
    "status": "incomplete"
+  },
+  "97332": {
+   "id": 97332,
+   "name": "Une confiance deux fois mal placée",
+   "objectives": "Apportez le paquet doublement renouvelé au maître des quais Sifflebruit, au port de Poudremèche, sur les rives Claires.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 4631,
+     "name": "Maître Lozgil"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 259961,
+     "name": "Maître des quais Sifflebruit"
+    }
+   ],
+   "zone_id": 33,
+   "level": 41,
+   "reqlevel": 36,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
   },
   "97420": {
    "id": 97420,

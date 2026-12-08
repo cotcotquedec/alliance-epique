@@ -228,3 +228,40 @@ def test_turn_in_only_capture_takes_its_title_then_questiedb(tmp_path, monkeypat
     record = json.loads(path.read_text(encoding="utf-8"))["quests"]["900"]
     assert record["objectives"] == "Parler à Anne, vite." and record["source"]["texts"]["objectives"] == "capture"
     assert record["missing"] == [] and record["status"] == "capture_only"
+
+
+def _area_qdb():
+    qdb = _qdb()
+    npcs = qdb["npcs"]
+    npcs["42"]["zone"] = 16591
+    npcs["43"]["zone"] = 16591
+    npcs["50"] = {"name": "Orc", "name_fr": "Orc", "react": "H", "zone": 16591, "starts": [902], "ends": [902]}
+    qdb["quests"]["901"]["zone"] = 16591
+    qdb["quests"]["902"] = {"name": "Horde", "name_fr": "Horde", "objectives_fr": ["Tuer."],
+                            "starters": {"npc": [50], "object": [], "item": []}, "enders": {"npc": [50], "object": []},
+                            "side": "horde", "zone": 16591}
+    qdb["quests"]["903"] = {"name": "Unknown area", "name_fr": "Ailleurs", "objectives_fr": ["Aller.", "Revenir."],
+                            "starters": {"npc": [43], "object": [], "item": []}, "enders": {"npc": [43], "object": []},
+                            "level": 40, "side": "alliance", "zone": 99999}
+    qdb["quests"]["900"]["objectives_fr"] = ["Parler à Anne."]
+    return qdb
+
+
+def test_area_quests_added_incomplete_without_text(tmp_path, monkeypatch):
+    zones = _setup_unknown(tmp_path, monkeypatch)
+    report = capture_quests.add_area(16591, _area_qdb(), zones)
+    assert sorted(r["quest"] for r in report["added"]) == [900, 901, 903] and report["horde"] == [902]
+    quests = json.loads((zones / "eastern-kingdoms/riverglades/quests.json").read_text(encoding="utf-8"))["quests"]
+    record = quests["900"]  # zone 5001: a sub-zone of 16591 (parent chain)
+    assert record["status"] == "incomplete" and record["name"] == "Nouvelle" and record["objectives"] == "Parler à Anne."
+    assert record["description"] is None and record["missing"] == ["description", "completion"]
+    assert record["source"]["texts"] == {"name": "questiedb", "objectives": "questiedb"}
+    assert quests["903"]["objectives"] == "Aller.\nRevenir."  # zone unknown to the catalogue: its NPCs' zone
+    npcs = json.loads((zones / "eastern-kingdoms/riverglades/npcs.json").read_text(encoding="utf-8"))["npcs"]
+    assert sorted(npcs) == ["42", "43"] and npcs["42"]["sex"] is None
+    # a second run adds nothing; a later capture fills the texts and replaces QuestieDB's
+    assert capture_quests.add_area(16591, _area_qdb(), zones)["added"] == []
+    capture_quests.import_captures({"quests": {"900": _cap(questID=900)}}, zones, questiedb=_area_qdb())
+    record = json.loads((zones / "eastern-kingdoms/riverglades/quests.json").read_text(encoding="utf-8"))["quests"]["900"]
+    assert record["name"] == "Une quête" and record["source"]["texts"]["name"] == "capture"
+    assert record["description"] and record["status"] == "complete"

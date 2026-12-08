@@ -179,13 +179,23 @@ Forever, absente de la Forever Database) est ajoutée, statut `capture_only`, si
 connaît. Sa base (même origine que la Forever Database, en plus récent ; GPL-3.0 pour ses contributeurs listés, le
 reste sous la licence de Questie : usage personnel, rien de redistribué, §3 de CLAUDE.md) est exportée en JSON dans
 `.data/questiedb/` (jamais versionnée) par `node tools/questiedb.ts`. Elle donne la catégorie (zone QuestieDB, puis la
-chaîne des zones parentes de la base, sinon `uncategorized`), les PNJ donneurs et de rendu, les niveaux et le côté,
+chaîne des zones parentes de la base ; une zone inconnue des deux, celle de ses PNJ ; sinon `uncategorized`), les PNJ donneurs et de rendu, les niveaux et le côté,
 jamais de description. Les textes viennent de la capture ; à défaut, le nom et les objectifs du journal de quêtes de
 QuestieDB (canal `questiedb`, remplacés par la capture suivante). Un PNJ orateur absent de la catégorie reçoit une
 fiche minimale (nom, titre, côté, sexe vu en jeu ; ni modèle 3D, ni voix du jeu). Faire l'export avant l'import :
 
 ```bash
 node tools/questiedb.ts
+```
+
+**Les quêtes d'une zone que personne n'a encore capturées** (2026-12-08, demande du joueur pour les Rives Claires) :
+les quêtes QuestieDB d'une zone (leur zone, ou celle d'un donneur ou d'un PNJ de rendu) qu'aucun registre ne tient,
+côté Alliance ou les deux, sont ajoutées au statut `incomplete` : nom et objectifs du journal (canal `questiedb`),
+PNJ, niveau, côté ; description et texte de rendu dans `missing` (D5 : rien en anglais). La capture suivante les
+complète et remplace les textes de QuestieDB (D10). La synchronisation les garde (« other source », D13).
+
+```bash
+.venv/bin/python -m pipeline.captures questiedb --area 16591 [--dry-run]
 ```
 
 **Le cache du client** (2026-11-16) : le jeu garde la réponse du serveur pour chaque quête qu'il a consultée (journal,

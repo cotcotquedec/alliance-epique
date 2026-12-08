@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "eastern-kingdoms/swamp-of-sorrows",
- "zone_id": 8,
- "zone_name": "Marais des Chagrins",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "eastern-kingdoms/swamp-of-sorrows",
+ "zone_id": 8,
+ "zone_name": "Marais des Chagrins",
+ "updated_at": "2026-12-08T10:37:58",
  "summary": {
-  "quests": 28,
+  "quests": 29,
   "complete": 22,
-  "incomplete": 6,
+  "incomplete": 7,
   "unavailable": 0,
-  "missing_description": 6,
+  "missing_description": 7,
   "missing_giver": 3,
-  "new_in_forever": 0,
+  "new_in_forever": 1,
   "gendered": 3
  },
  "quests": {
@@ -1484,6 +1484,58 @@
     "description"
    ],
    "status": "incomplete"
+  },
+  "94929": {
+   "id": 94929,
+   "name": "Livrer la deuxième cargaison",
+   "objectives": "Apportez la cargaison à Demar Brant au donjon de Fort-Lointain, sur les rives Claires.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 5476,
+     "name": "Gardien Biggs"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 257558,
+     "name": "Demar Brant"
+    }
+   ],
+   "zone_id": 8,
+   "level": 38,
+   "reqlevel": 36,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
   }
  }
 }

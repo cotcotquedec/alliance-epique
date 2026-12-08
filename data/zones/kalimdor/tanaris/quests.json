@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "kalimdor/tanaris",
- "zone_id": 440,
- "zone_name": "Tanaris",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "kalimdor/tanaris",
+ "zone_id": 440,
+ "zone_name": "Tanaris",
+ "updated_at": "2026-12-08T10:37:58",
  "summary": {
-  "quests": 91,
-  "complete": 62,
+  "quests": 92,
+  "complete": 63,
   "incomplete": 29,
   "unavailable": 0,
-  "missing_description": 29,
+  "missing_description": 2,
   "missing_giver": 0,
-  "new_in_forever": 0,
+  "new_in_forever": 1,
   "gendered": 6
  },
  "quests": {
@@ -5119,6 +5119,58 @@
     "description"
    ],
    "status": "incomplete"
+  },
+  "95144": {
+   "id": 95144,
+   "name": "Livraison transocéanique",
+   "objectives": "Livrez la caisse mystérieuse de Rouspétille à Friz Faiblétincelle au port de Poudremèche, sur les rives Claires.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 7733,
+     "name": "Aubergiste Fizzgrimble"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 255897,
+     "name": "Friz Faiblétincelle"
+    }
+   ],
+   "zone_id": 440,
+   "level": 38,
+   "reqlevel": 36,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
   }
  }
 }

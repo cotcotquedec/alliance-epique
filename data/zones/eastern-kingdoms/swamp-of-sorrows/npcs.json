@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "eastern-kingdoms/swamp-of-sorrows",
- "zone_id": 8,
- "zone_name": "Marais des Chagrins",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "eastern-kingdoms/swamp-of-sorrows",
+ "zone_id": 8,
+ "zone_name": "Marais des Chagrins",
+ "updated_at": "2026-12-08T10:37:58",
  "summary": {
-  "npcs": 18,
+  "npcs": 19,
   "with_display_id": 16,
   "with_title": 0,
-  "new_in_forever": 0,
+  "new_in_forever": 1,
   "voices": {
    "archetype": 5,
-   "unknown": 13
+   "unknown": 14
   }
  },
  "npcs": {
@@ -992,6 +992,64 @@
    "wowhead_classic": null,
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
+   },
+   "missing": [
+    "display_id",
+    "voice"
+   ]
+  },
+  "257558": {
+   "id": 257558,
+   "name": "Demar Brant",
+   "title": null,
+   "type": null,
+   "classification": null,
+   "react": {
+    "alliance": 1,
+    "horde": null
+   },
+   "faction": null,
+   "zones": [],
+   "coords": {},
+   "levels": null,
+   "display_id": null,
+   "quests_started": [
+    94886,
+    94887,
+    94893,
+    94894,
+    94982,
+    94613,
+    94877,
+    95329
+   ],
+   "quests_ended": [
+    94885,
+    94926,
+    94929,
+    94982,
+    95059,
+    95066,
+    95148,
+    94877,
+    94892,
+    95315
+   ],
+   "forever": {
+    "status": "new"
+   },
+   "voice": {
+    "source": null,
+    "kind": "unknown",
+    "reason": "no_game_voice_data"
+   },
+   "model": null,
+   "sex": null,
+   "wowhead": null,
+   "wowhead_classic": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "capture": true
    },
    "missing": [
     "display_id",
