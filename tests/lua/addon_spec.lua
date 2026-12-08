@@ -15,10 +15,10 @@ describe("addon loading", function()
     assert.is_true(ForeverSpeech.Index.IsValid())
   end)
 
-  it("the generated index file loads and follows contract v9", function()
+  it("the generated index file loads and follows contract v10", function()
     _G.ForeverSpeechIndex = nil
     assert(loadfile("addon/ForeverSpeech/data/index.lua"))()
-    assert.equals(9, ForeverSpeechIndex.version)
+    assert.equals(10, ForeverSpeechIndex.version)
     assert.is_table(ForeverSpeechIndex.quests)
     assert.is_table(ForeverSpeechIndex.npcs)
     for questID, quest in pairs(ForeverSpeechIndex.quests) do
