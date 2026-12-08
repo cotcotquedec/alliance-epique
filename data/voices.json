@@ -18937,34 +18937,32 @@
     }
    ],
    "qwen": {
-    "tries": 5,
-    "campaign_tries": 5,
+    "tries": 7,
+    "campaign_tries": 2,
     "seeds": [
      1614534004,
      1020715531,
      1840347622,
      480987048,
-     545171312
+     545171312,
+     1865650920,
+     1734475545
     ],
-    "best": {
-     "seed": 1020715531,
-     "scores": {
-      "en": 0.0029,
-      "fr": 0.9946,
-      "wer": 0.103,
-      "cps": 13.4,
-      "secs": 12.9
-     },
-     "failed": [
-      "en"
-     ],
-     "text": "Sorcier-docteur aimer crocs de gorille ! Pour toi, moi parler aux esprits. Faire venir Mokk le Sauvage. Toi protéger Sorcier-docteur des gorilles, ou pas de Mokk pour toi !",
-     "instruct": "Comédien de doublage français, de langue maternelle française, né et vivant en France : ne parle que français, avec la prononciation, le rythme et la mélodie d'un doublage français de jeu vidéo. Aucune trace d'accent anglais ou américain : r français, voyelles françaises pures, accent tonique en fin de groupe. Voix d'un personnage non joueur (PNJ) de World of Warcraft, côté Alliance, qui lit ses textes de quête en français, comme dans le doublage du jeu. Sorcier-docteur Unbagwa : un homme mûr de race troll. Sorcier-docteur troll de la Vallée de Strangleronce, qui parle à la troisième personne dans un français haché. Caractère : rusé, autoritaire, mystique. Sorcier-docteur troll mûr, voix grave et rauque à la cadence traînante et chantante, lente et posée. Rusé, théâtral et mystique, passant de la joie cupide à la menace sourde, avec des ricanements rauques. Jeu très expressif. Parle français avec un fort accent créole antillais : débit chantant et nonchalant, r adoucis ou effacés, voyelles ouvertes, sans aucun accent anglais. Français de France uniquement, aucun accent anglais.",
-     "engine": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign (cuda)",
-     "temperature": 0.7,
-     "take": "data/voices/samples/qwen/review/1449/best.wav"
+    "status": "ok",
+    "seed": 1734475545,
+    "scores": {
+     "en": 0.0013,
+     "fr": 0.9971,
+     "wer": 0.138,
+     "cps": 13.5,
+     "secs": 12.7
     },
-    "status": "not_found"
+    "engine": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign (cuda)",
+    "temperature": 0.7,
+    "instruct": "Comédien de doublage français, de langue maternelle française, né et vivant en France : ne parle que français, avec la prononciation, le rythme et la mélodie d'un doublage français de jeu vidéo. Aucune trace d'accent anglais ou américain : r français, voyelles françaises pures, accent tonique en fin de groupe. Voix d'un personnage non joueur (PNJ) de World of Warcraft, côté Alliance, qui lit ses textes de quête en français, comme dans le doublage du jeu. Sorcier-docteur Unbagwa : un homme mûr de race troll. Sorcier-docteur troll de la Vallée de Strangleronce, qui parle à la troisième personne dans un français haché. Caractère : rusé, autoritaire, mystique. Sorcier-docteur troll mûr, voix grave et rauque à la cadence traînante et chantante, lente et posée. Rusé, théâtral et mystique, passant de la joie cupide à la menace sourde, avec des ricanements rauques. Jeu très expressif. Parle français avec un fort accent créole antillais : débit chantant et nonchalant, r adoucis ou effacés, voyelles ouvertes, sans aucun accent anglais. Français de France uniquement, aucun accent anglais.",
+    "text": "Sorcier-docteur aimer crocs de gorille ! Pour toi, moi parler aux esprits. Faire venir Mokk le Sauvage. Toi protéger Sorcier-docteur des gorilles, ou pas de Mokk pour toi !",
+    "ref": "data/voices/samples/qwen/voices/1449/ref.wav",
+    "created_at": "2026-12-08T12:33:36"
    }
   },
   "1460": {
@@ -40618,23 +40616,28 @@
     }
    ],
    "qwen": {
-    "tries": 5,
+    "tries": 10,
     "campaign_tries": 5,
     "seeds": [
      1257915090,
      1783201908,
      1636911107,
      1323132013,
-     1551309628
+     1551309628,
+     213429332,
+     225016692,
+     63612206,
+     1308571916,
+     1318783649
     ],
     "best": {
-     "seed": 1323132013,
+     "seed": 1318783649,
      "scores": {
-      "en": 0.0013,
-      "fr": 0.9976,
-      "wer": 0.226,
-      "cps": 12.9,
-      "secs": 13.8
+      "en": 0.001,
+      "fr": 0.9971,
+      "wer": 0.258,
+      "cps": 9.3,
+      "secs": 19.0
      },
      "failed": [
       "wer"

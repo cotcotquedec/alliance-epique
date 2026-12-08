@@ -1760,7 +1760,7 @@
    "kind": "complete",
    "sex": "m",
    "npc": 951,
-   "tries": 45,
+   "tries": 50,
    "campaign_tries": 5,
    "seeds": [
     656525327,
@@ -1807,27 +1807,23 @@
     858675502,
     1658940854,
     1850807738,
-    886147676
+    886147676,
+    1458590340,
+    790354376,
+    1705932145,
+    1546569707,
+    269028751
    ],
-   "best": {
-    "seed": 1683062635,
-    "scores": {
-     "en": 0.002,
-     "fr": 0.9966,
-     "wer": 0.053,
-     "cps": 18.7,
-     "secs": 9.2,
-     "sim": 0.819
-    },
-    "failed": [
-     "en"
-    ],
-    "take": "data/voices/samples/qwen/reading_review/eastern-kingdoms-stormwind-city/344_complete/best.wav",
-    "engine": "Qwen/Qwen3-TTS-12Hz-1.7B-Base (cuda)",
-    "text": "M. Sheaf se demande où est son livre ? Eh bien, c'est un peu embarrassant. J'ai le livre, mais je n'ai pas fini ma copie et je ne suis pas encore prêt à rendre l'original !",
-    "voice_seed": 432254397
-   },
-   "status": "not_found"
+   "status": "ok",
+   "seed": 269028751,
+   "scores": {
+    "en": 0.0013,
+    "fr": 0.998,
+    "wer": 0.053,
+    "cps": 16.5,
+    "secs": 10.4,
+    "sim": 0.81
+   }
   },
   "347_complete": {
    "quest": 347,
@@ -2312,7 +2308,7 @@
    "kind": "complete",
    "sex": "m",
    "npc": 2789,
-   "tries": 45,
+   "tries": 50,
    "campaign_tries": 5,
    "seeds": [
     816369121,
@@ -2359,17 +2355,22 @@
     138562881,
     1347435129,
     1428679080,
-    1164798033
+    1164798033,
+    1422214502,
+    1138902897,
+    1281495272,
+    1566498081,
+    778713986
    ],
    "best": {
-    "seed": 1720869657,
+    "seed": 1566498081,
     "scores": {
-     "en": 0.0025,
+     "en": 0.0022,
      "fr": 0.9956,
      "wer": 0.025,
-     "cps": 17.8,
-     "secs": 11.5,
-     "sim": 0.83
+     "cps": 18.2,
+     "secs": 11.3,
+     "sim": 0.845
     },
     "failed": [
      "en"
@@ -3885,8 +3886,8 @@
    "kind": "complete",
    "sex": "m",
    "npc": 267118,
-   "tries": 15,
-   "campaign_tries": 5,
+   "tries": 17,
+   "campaign_tries": 2,
    "seeds": [
     1960406694,
     1831761737,
@@ -3902,27 +3903,20 @@
     1898343885,
     67762560,
     47164917,
-    646207767
+    646207767,
+    883102414,
+    756441915
    ],
-   "best": {
-    "seed": 67762560,
-    "scores": {
-     "en": 0.002,
-     "fr": 0.9961,
-     "wer": 0.039,
-     "cps": 18.9,
-     "secs": 15.5,
-     "sim": 0.889
-    },
-    "failed": [
-     "en"
-    ],
-    "take": "data/voices/samples/qwen/reading_review/eastern-kingdoms-stormwind-city/95065_complete/best.wav",
-    "engine": "Qwen/Qwen3-TTS-12Hz-1.7B-Base (cuda)",
-    "text": "Vous tombez à pic ! J’ai ferré un beau spécimen avec mon dernier appât. La journée s’annonce bonne. Ils mordent vraiment bien aujourd’hui !\n\nTenez, puisque vous avez eu la gentillesse de faire marcher le commerce d’un vieux pêcheur, que diriez-vous d’emporter quelques poissons pour la route ?",
-    "voice_seed": 1082033191
-   },
-   "status": "not_found"
+   "status": "ok",
+   "seed": 756441915,
+   "scores": {
+    "en": 0.0009,
+    "fr": 0.9985,
+    "wer": 0.039,
+    "cps": 19.1,
+    "secs": 15.3,
+    "sim": 0.872
+   }
   },
   "97234_complete": {
    "quest": 97234,
@@ -4034,7 +4028,7 @@
    "kind": "complete",
    "sex": "m",
    "npc": 2228,
-   "tries": 15,
+   "tries": 20,
    "campaign_tries": 5,
    "seeds": [
     1322075617,
@@ -4051,7 +4045,12 @@
     1398790896,
     1543105614,
     1118916729,
-    290354135
+    290354135,
+    545140214,
+    577539236,
+    962054639,
+    1286443,
+    254269420
    ],
    "best": {
     "seed": 84785802,
@@ -4072,6 +4071,48 @@
     "voice_seed": 444864299
    },
    "status": "not_found"
+  },
+  "96377_detail_f": {
+   "quest": 96377,
+   "kind": "detail",
+   "sex": "f",
+   "npc": 6946,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    486295479
+   ],
+   "status": "ok",
+   "seed": 486295479,
+   "scores": {
+    "en": 0.0002,
+    "fr": 0.9995,
+    "wer": 0.0,
+    "cps": 18.2,
+    "secs": 26.2,
+    "sim": 0.89
+   }
+  },
+  "96377_detail": {
+   "quest": 96377,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 6946,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    1730094326
+   ],
+   "status": "ok",
+   "seed": 1730094326,
+   "scores": {
+    "en": 0.0002,
+    "fr": 0.9995,
+    "wer": 0.0,
+    "cps": 17.3,
+    "secs": 27.4,
+    "sim": 0.892
+   }
   }
  },
  "history": [

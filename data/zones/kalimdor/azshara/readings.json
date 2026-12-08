@@ -468,8 +468,8 @@
    "kind": "complete",
    "sex": "m",
    "npc": 7783,
-   "tries": 45,
-   "campaign_tries": 5,
+   "tries": 48,
+   "campaign_tries": 3,
    "seeds": [
     1577300666,
     51902966,
@@ -515,27 +515,21 @@
     2004231492,
     1859121665,
     155588739,
-    792534442
+    792534442,
+    1330490050,
+    1623190309,
+    393013380
    ],
-   "best": {
-    "seed": 1308482263,
-    "scores": {
-     "en": 0.0,
-     "fr": 0.999,
-     "wer": 0.0,
-     "cps": 15.3,
-     "secs": 1.4,
-     "sim": 0.53
-    },
-    "failed": [
-     "sim"
-    ],
-    "take": "data/voices/samples/qwen/reading_review/kalimdor-azshara/3141_complete/best.wav",
-    "engine": "Qwen/Qwen3-TTS-12Hz-1.7B-Base (cuda)",
-    "text": "Qu'il en soit ainsi...",
-    "voice_seed": 1640453205
-   },
-   "status": "not_found"
+   "status": "ok",
+   "seed": 393013380,
+   "scores": {
+    "en": 0.0008,
+    "fr": 0.9976,
+    "wer": 0.0,
+    "cps": 14.5,
+    "secs": 1.5,
+    "sim": 0.65
+   }
   },
   "3421_complete": {
    "quest": 3421,
@@ -1101,6 +1095,27 @@
     "cps": 16.3,
     "secs": 29.1,
     "sim": 0.833
+   }
+  },
+  "92069_detail": {
+   "quest": 92069,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 8405,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    1972961940
+   ],
+   "status": "ok",
+   "seed": 1972961940,
+   "scores": {
+    "en": 0.0002,
+    "fr": 0.9995,
+    "wer": 0.037,
+    "cps": 16.2,
+    "secs": 37.8,
+    "sim": 0.885
    }
   }
  },
