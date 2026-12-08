@@ -439,6 +439,32 @@
     },
     "created_at": "2026-10-10T10:04:53"
    }
+  },
+  "2931": {
+   "npc": 4077,
+   "m": {
+    "file": "Interface\\AddOns\\ForeverSpeech\\audio\\4077\\2931_detail.ogg",
+    "master": "data/audio/dungeons/gnomeregan/4077/2931_detail.flac",
+    "dur": 39.4,
+    "cps": 16.8,
+    "model": "qwen3-tts-1.7b-base",
+    "engine": "Qwen/Qwen3-TTS-12Hz-1.7B-Base (cuda)",
+    "seed": 6316489,
+    "scores": {
+     "en": 0.0008,
+     "fr": 0.999,
+     "wer": 0.064,
+     "cps": 16.8,
+     "secs": 39.4,
+     "sim": 0.881
+    },
+    "text": "Le maître-mécanicien Castpipe à Ironforge a besoin d'aventuriers ! Il organise des groupes pour pénétrer à nouveau dans Gnomeregan afin d'effectuer une mission de récupération de première importance.\n\nIl se peut que Castpipe ne soit pas membre des grandes Assemblées d'arcanologie, d'alchimie ou de sciences d'ingénieries comme je le suis, mais il reste un gnome intelligent. S'il considère que c'est important, alors mes calculs indiquent qu'il y a quatre-vingt pour cent de chance que ce soit véritablement important !\n\nIl s'agit là des probabilités les plus optimistes en ce qui nous concerne !\n\nObjectif : Parler au Maître mécanicien Castpipe, à Ironforge.",
+    "stamp": {
+     "voice": "q580205641",
+     "voice_seed": 580205641
+    },
+    "created_at": "2026-11-18T04:28:11"
+   }
   }
  },
  "complete": {
@@ -941,30 +967,30 @@
    "m": {
     "file": "Interface\\AddOns\\ForeverSpeech\\audio\\7944\\2923_complete.ogg",
     "master": "data/audio/dungeons/gnomeregan/7944/2923_complete.flac",
-    "dur": 5.7,
-    "cps": 14.3,
+    "dur": 5.5,
+    "cps": 14.7,
     "model": "qwen3-tts-1.7b-base",
     "engine": "Qwen/Qwen3-TTS-12Hz-1.7B-Base (cuda)",
-    "seed": 1271532588,
+    "seed": 945970584,
     "scores": {
-     "en": 0.0021,
-     "fr": 0.9941,
+     "en": 0.0014,
+     "fr": 0.9961,
      "wer": 0.0,
-     "cps": 14.3,
-     "secs": 5.7,
-     "sim": 0.775
+     "cps": 14.7,
+     "secs": 5.5,
+     "sim": 0.701
     },
     "text": "Oui, c'est exact. Techbot est devenu fou ! S'il vous plaît, pouvez-vous m'aider ?",
     "stamp": {
      "voice": "q824817985",
      "voice_seed": 824817985
     },
-    "created_at": "2026-10-11T09:35:39",
+    "created_at": "2026-11-18T05:19:18",
     "refused": {
      "by": "judge",
-     "at": "2026-10-11T09:35:39",
+     "at": "2026-11-18T05:19:18",
      "failed": [
-      "en"
+      "sim"
      ]
     }
    }

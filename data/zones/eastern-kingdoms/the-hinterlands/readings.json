@@ -230,23 +230,17 @@
     996591022,
     1949121045
    ],
-   "best": {
-    "seed": 1676642312,
-    "scores": {
-     "en": 0.0003,
-     "fr": 0.9995,
-     "wer": 0.105,
-     "cps": 16.9,
-     "secs": 19.4,
-     "sim": 0.844
-    },
-    "failed": [],
-    "take": "data/voices/samples/qwen/reading_review/eastern-kingdoms-the-hinterlands/2989_detail/best.wav",
-    "engine": "Qwen/Qwen3-TTS-12Hz-1.7B-Base (cuda)",
-    "text": "Bec-tranchant ne se trouvait pas avec les trolls Witherbark. Peut-être les trolls du clan Vilebranch l'ont-ils enlevé ? Partez pour l'autel de Zul sur le bord ouest du territoire Vilebranch et cherchez le jeune gryphon.\n\nObjectif : Regarder sur le dessus de l'autel de Zul, puis retourner auprès du Maître des gryphons Talonaxe.",
-    "voice_seed": 687352876
+   "status": "ok",
+   "seed": 1676642312,
+   "scores": {
+    "en": 0.0003,
+    "fr": 0.9995,
+    "wer": 0.105,
+    "cps": 16.9,
+    "secs": 19.4,
+    "sim": 0.844
    },
-   "status": "pending"
+   "promoted": "kept take, thresholds loosened"
   },
   "1450_complete": {
    "quest": 1450,
@@ -721,6 +715,29 @@
     "cps": 14.9,
     "secs": 29.7,
     "sim": 0.825
+   }
+  },
+  "2881_detail": {
+   "quest": 2881,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 7884,
+   "tries": 3,
+   "campaign_tries": 3,
+   "seeds": [
+    1123949866,
+    1035377410,
+    1189195317
+   ],
+   "status": "ok",
+   "seed": 1189195317,
+   "scores": {
+    "en": 0.0013,
+    "fr": 0.998,
+    "wer": 0.0,
+    "cps": 18.7,
+    "secs": 16.6,
+    "sim": 0.837
    }
   }
  },

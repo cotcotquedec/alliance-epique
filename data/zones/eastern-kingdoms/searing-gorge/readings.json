@@ -738,7 +738,7 @@
    "kind": "complete",
    "sex": "m",
    "npc": 8509,
-   "tries": 30,
+   "tries": 45,
    "campaign_tries": 5,
    "seeds": [
     1274669199,
@@ -770,22 +770,36 @@
     1115223370,
     857328494,
     1829871452,
-    423494302
+    423494302,
+    1629712066,
+    2127930664,
+    1450411738,
+    1840307202,
+    1468636711,
+    861774658,
+    2136922839,
+    1851035076,
+    569380107,
+    2130109165,
+    231899604,
+    1661724584,
+    20809425,
+    1396187618,
+    165391303
    ],
    "best": {
-    "seed": 1696481490,
+    "seed": 1629712066,
     "scores": {
-     "en": 0.0082,
-     "fr": 0.9805,
+     "en": 0.0077,
+     "fr": 0.9824,
      "wer": 0.2,
-     "cps": 12.0,
-     "secs": 2.2,
-     "sim": 0.68
+     "cps": 13.5,
+     "secs": 1.9,
+     "sim": 0.666
     },
     "failed": [
      "en",
-     "wer",
-     "sim"
+     "wer"
     ],
     "take": "data/voices/samples/qwen/reading_review/eastern-kingdoms-searing-gorge/3462_complete/best.wav",
     "engine": "Qwen/Qwen3-TTS-12Hz-1.7B-Base (cuda)",
@@ -1056,7 +1070,7 @@
    "kind": "complete",
    "sex": "m",
    "npc": 14624,
-   "tries": 30,
+   "tries": 35,
    "campaign_tries": 5,
    "seeds": [
     1534148787,
@@ -1088,27 +1102,23 @@
     53699666,
     275951983,
     1512527484,
-    891972178
+    891972178,
+    2062342535,
+    793537135,
+    2091373188,
+    89197756,
+    554193423
    ],
-   "best": {
-    "seed": 763041520,
-    "scores": {
-     "en": 0.0016,
-     "fr": 0.9971,
-     "wer": 0.04,
-     "cps": 18.1,
-     "secs": 6.8,
-     "sim": 0.873
-    },
-    "failed": [
-     "en"
-    ],
-    "take": "data/voices/samples/qwen/reading_review/eastern-kingdoms-searing-gorge/7736_complete/best.wav",
-    "engine": "Qwen/Qwen3-TTS-12Hz-1.7B-Base (cuda)",
-    "text": "Il y a toujours de la place pour plus de flux embrasé, junior. Continuez comme ça... Jusqu'à ce que je vous dise d'arrêter.",
-    "voice_seed": 1634277160
-   },
-   "status": "not_found"
+   "status": "ok",
+   "seed": 554193423,
+   "scores": {
+    "en": 0.0007,
+    "fr": 0.9985,
+    "wer": 0.04,
+    "cps": 17.3,
+    "secs": 7.1,
+    "sim": 0.863
+   }
   },
   "7737_complete": {
    "quest": 7737,
@@ -1228,6 +1238,90 @@
     "wer": 0.02,
     "cps": 18.6,
     "secs": 14.9,
+    "sim": 0.86
+   }
+  },
+  "7736_detail": {
+   "quest": 7736,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 14624,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    2052981350
+   ],
+   "status": "ok",
+   "seed": 2052981350,
+   "scores": {
+    "en": 0.0009,
+    "fr": 0.9985,
+    "wer": 0.016,
+    "cps": 16.6,
+    "secs": 21.7,
+    "sim": 0.877
+   }
+  },
+  "7737_detail": {
+   "quest": 7737,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 14624,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    1422461963
+   ],
+   "status": "ok",
+   "seed": 1422461963,
+   "scores": {
+    "en": 0.001,
+    "fr": 0.998,
+    "wer": 0.0,
+    "cps": 17.9,
+    "secs": 25.3,
+    "sim": 0.878
+   }
+  },
+  "8241_detail": {
+   "quest": 8241,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 14624,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    1262564565
+   ],
+   "status": "ok",
+   "seed": 1262564565,
+   "scores": {
+    "en": 0.0006,
+    "fr": 0.999,
+    "wer": 0.032,
+    "cps": 16.6,
+    "secs": 21.9,
+    "sim": 0.852
+   }
+  },
+  "8242_detail": {
+   "quest": 8242,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 14624,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    1684159154
+   ],
+   "status": "ok",
+   "seed": 1684159154,
+   "scores": {
+    "en": 0.0015,
+    "fr": 0.9976,
+    "wer": 0.049,
+    "cps": 17.1,
+    "secs": 21.1,
     "sim": 0.86
    }
   }

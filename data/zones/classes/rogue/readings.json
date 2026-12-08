@@ -210,23 +210,17 @@
     1816004552,
     936400560
    ],
-   "best": {
-    "seed": 2038041688,
-    "scores": {
-     "en": 0.0004,
-     "fr": 0.999,
-     "wer": 0.033,
-     "cps": 16.1,
-     "secs": 11.6,
-     "sim": 0.861
-    },
-    "failed": [],
-    "take": "data/voices/samples/qwen/reading_review/classes-rogue/2259_detail/best.wav",
-    "engine": "Qwen/Qwen3-TTS-12Hz-1.7B-Base (cuda)",
-    "text": "Ne vous inquiétez pas, je ne vous envoie pas voir Syurna. Erion veut que vous le rejoigniez dans l'Enclave de Cenarion. Faites vite !\n\nObjectif : Contacter Erion Shadewhisper à Darnassus.",
-    "voice_seed": 1828852369
+   "status": "ok",
+   "seed": 2038041688,
+   "scores": {
+    "en": 0.0004,
+    "fr": 0.999,
+    "wer": 0.033,
+    "cps": 16.1,
+    "secs": 11.6,
+    "sim": 0.861
    },
-   "status": "pending"
+   "promoted": "kept take, thresholds loosened"
   },
   "2260_detail": {
    "quest": 2260,
@@ -1383,23 +1377,178 @@
     320536591,
     2146887035
    ],
-   "best": {
-    "seed": 320536591,
-    "scores": {
-     "en": 0.0001,
-     "fr": 0.9995,
-     "wer": 0.036,
-     "cps": 16.1,
-     "secs": 21.0,
-     "sim": 0.777
-    },
-    "failed": [],
-    "take": "data/voices/samples/qwen/reading_review/classes-rogue/8233_detail/best.wav",
-    "engine": "Qwen/Qwen3-TTS-12Hz-1.7B-Base (cuda)",
-    "text": "Le seigneur Jorach Ravenholdt requiert votre présence. Il s'agit d'une affaire secrète, je ne puis en dire plus.\n\nLe manoir de Ravenholdt se trouve dans les contreforts de Hautebrande. Cherchez un chemin dans les montagnes, au nord-ouest du donjon de Fort-de-Durn.\n\nObjectif : Parlez au seigneur Jorach Ravenholdt, au manoir de Ravenholdt.",
-    "voice_seed": 121760853
+   "status": "ok",
+   "seed": 320536591,
+   "scores": {
+    "en": 0.0001,
+    "fr": 0.9995,
+    "wer": 0.036,
+    "cps": 16.1,
+    "secs": 21.0,
+    "sim": 0.777
    },
-   "status": "pending"
+   "promoted": "kept take, thresholds loosened"
+  },
+  "6701_detail": {
+   "quest": 6701,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 6766,
+   "tries": 2,
+   "campaign_tries": 2,
+   "seeds": [
+    1306544971,
+    1151202405
+   ],
+   "status": "ok",
+   "seed": 1151202405,
+   "scores": {
+    "en": 0.0013,
+    "fr": 0.998,
+    "wer": 0.012,
+    "cps": 20.2,
+    "secs": 23.4,
+    "sim": 0.902
+   }
+  },
+  "78270_complete": {
+   "quest": 78270,
+   "kind": "complete",
+   "sex": "m",
+   "npc": 4086,
+   "tries": 14,
+   "campaign_tries": 4,
+   "seeds": [
+    1898323495,
+    1722676073,
+    1762831607,
+    1699078823,
+    464415361,
+    1688850239,
+    902987843,
+    1820615383,
+    1477112624,
+    1323395178,
+    376878429,
+    1427971544,
+    377090473,
+    219851254
+   ],
+   "status": "ok",
+   "seed": 219851254,
+   "scores": {
+    "en": 0.0012,
+    "fr": 0.9971,
+    "wer": 0.0,
+    "cps": 14.9,
+    "secs": 7.7,
+    "sim": 0.801
+   }
+  },
+  "8249_detail": {
+   "quest": 8249,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 6707,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    957855348
+   ],
+   "status": "ok",
+   "seed": 957855348,
+   "scores": {
+    "en": 0.0007,
+    "fr": 0.999,
+    "wer": 0.024,
+    "cps": 17.4,
+    "secs": 27.2,
+    "sim": 0.816
+   }
+  },
+  "92483_complete": {
+   "quest": 92483,
+   "kind": "complete",
+   "sex": "m",
+   "npc": 251389,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    1138965842
+   ],
+   "status": "ok",
+   "seed": 1138965842,
+   "scores": {
+    "en": 0.0002,
+    "fr": 0.9995,
+    "wer": 0.0,
+    "cps": 16.2,
+    "secs": 31.9,
+    "sim": 0.845
+   }
+  },
+  "92483_detail": {
+   "quest": 92483,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 251361,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    1608250528
+   ],
+   "status": "ok",
+   "seed": 1608250528,
+   "scores": {
+    "en": 0.0003,
+    "fr": 0.999,
+    "wer": 0.013,
+    "cps": 15.5,
+    "secs": 28.3,
+    "sim": 0.879
+   }
+  },
+  "96781_detail": {
+   "quest": 96781,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 13085,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    1854409394
+   ],
+   "status": "ok",
+   "seed": 1854409394,
+   "scores": {
+    "en": 0.0002,
+    "fr": 0.9995,
+    "wer": 0.04,
+    "cps": 17.0,
+    "secs": 42.0,
+    "sim": 0.851
+   }
+  },
+  "96783_detail": {
+   "quest": 96783,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 13085,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    1363466838
+   ],
+   "status": "ok",
+   "seed": 1363466838,
+   "scores": {
+    "en": 0.0004,
+    "fr": 0.999,
+    "wer": 0.017,
+    "cps": 18.3,
+    "secs": 39.0,
+    "sim": 0.837
+   }
   }
  },
  "history": [

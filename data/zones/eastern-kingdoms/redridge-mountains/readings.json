@@ -851,7 +851,7 @@
    "kind": "complete",
    "sex": "m",
    "npc": 382,
-   "tries": 30,
+   "tries": 45,
    "campaign_tries": 5,
    "seeds": [
     2012493300,
@@ -883,17 +883,32 @@
     3153395,
     1592012392,
     1381761681,
-    1600777669
+    1600777669,
+    694048509,
+    730529416,
+    662626499,
+    2028531460,
+    1141318395,
+    367359374,
+    2074973132,
+    742902178,
+    579278310,
+    623576507,
+    643520805,
+    1842227535,
+    1644645569,
+    1182631567,
+    552411905
    ],
    "best": {
-    "seed": 180993729,
+    "seed": 1141318395,
     "scores": {
      "en": 0.0006,
      "fr": 0.9985,
-     "wer": 0.364,
-     "cps": 14.6,
-     "secs": 3.8,
-     "sim": 0.822
+     "wer": 0.273,
+     "cps": 14.0,
+     "secs": 4.0,
+     "sim": 0.842
     },
     "failed": [
      "wer"
@@ -1314,8 +1329,8 @@
    "kind": "complete",
    "sex": "m",
    "npc": 464,
-   "tries": 30,
-   "campaign_tries": 5,
+   "tries": 32,
+   "campaign_tries": 2,
    "seeds": [
     320971872,
     1922453224,
@@ -1346,27 +1361,20 @@
     1469380689,
     135039452,
     1474572422,
-    1195526669
+    1195526669,
+    1734472641,
+    983933381
    ],
-   "best": {
-    "seed": 562014693,
-    "scores": {
-     "en": 0.0003,
-     "fr": 0.9995,
-     "wer": 0.176,
-     "cps": 14.6,
-     "secs": 6.6,
-     "sim": 0.786
-    },
-    "failed": [
-     "wer"
-    ],
-    "take": "data/voices/samples/qwen/reading_review/eastern-kingdoms-redridge-mountains/129_complete/best.wav",
-    "engine": "Qwen/Qwen3-TTS-12Hz-1.7B-Base (cuda)",
-    "text": "Merci, ce repas tombe vraiment à pic ! Ça creuse, de protéger Lakeshire des orcs et des gnolls !",
-    "voice_seed": 452041250
-   },
-   "status": "not_found"
+   "status": "ok",
+   "seed": 983933381,
+   "scores": {
+    "en": 0.0007,
+    "fr": 0.9985,
+    "wer": 0.059,
+    "cps": 15.2,
+    "secs": 6.3,
+    "sim": 0.83
+   }
   },
   "130_complete": {
    "quest": 130,
@@ -1712,8 +1720,8 @@
    "kind": "complete",
    "sex": "m",
    "npc": 8962,
-   "tries": 30,
-   "campaign_tries": 5,
+   "tries": 37,
+   "campaign_tries": 2,
    "seeds": [
     1036247499,
     997874250,
@@ -1744,27 +1752,239 @@
     879248683,
     571480031,
     284895069,
-    1407878754
+    1407878754,
+    1288952438,
+    1059765592,
+    867658338,
+    130692521,
+    811409003,
+    80634531,
+    234593871
+   ],
+   "status": "ok",
+   "seed": 234593871,
+   "scores": {
+    "en": 0.0003,
+    "fr": 0.999,
+    "wer": 0.143,
+    "cps": 15.8,
+    "secs": 8.0,
+    "sim": 0.777
+   }
+  },
+  "98386_detail": {
+   "quest": 98386,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 341,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    926332872
+   ],
+   "status": "ok",
+   "seed": 926332872,
+   "scores": {
+    "en": 0.0,
+    "fr": 1.0,
+    "wer": 0.086,
+    "cps": 17.6,
+    "secs": 43.0,
+    "sim": 0.807
+   }
+  },
+  "98387_detail": {
+   "quest": 98387,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 382,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    347108952
+   ],
+   "status": "ok",
+   "seed": 347108952,
+   "scores": {
+    "en": 0.0005,
+    "fr": 0.999,
+    "wer": 0.131,
+    "cps": 17.2,
+    "secs": 28.7,
+    "sim": 0.823
+   }
+  },
+  "98407_detail": {
+   "quest": 98407,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 1070,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    1083132596
+   ],
+   "status": "ok",
+   "seed": 1083132596,
+   "scores": {
+    "en": 0.0,
+    "fr": 1.0,
+    "wer": 0.032,
+    "cps": 17.0,
+    "secs": 42.3,
+    "sim": 0.779
+   }
+  },
+  "95999_complete": {
+   "quest": 95999,
+   "kind": "complete",
+   "sex": "m",
+   "npc": 344,
+   "tries": 15,
+   "campaign_tries": 5,
+   "seeds": [
+    1928574476,
+    1450933435,
+    1477224922,
+    68358915,
+    1721309938,
+    1436982092,
+    595697073,
+    1680598372,
+    1005383768,
+    973406106,
+    1028220413,
+    1436749595,
+    1351399108,
+    2088498337,
+    950097753
    ],
    "best": {
-    "seed": 571480031,
+    "seed": 973406106,
     "scores": {
-     "en": 0.0,
-     "fr": 1.0,
-     "wer": 0.143,
-     "cps": 17.1,
-     "secs": 7.4,
-     "sim": 0.436
+     "en": 0.0009,
+     "fr": 0.998,
+     "wer": 0.185,
+     "cps": 19.5,
+     "secs": 8.3,
+     "sim": 0.761
     },
     "failed": [
-     "sim"
+     "wer"
     ],
-    "take": "data/voices/samples/qwen/reading_review/eastern-kingdoms-redridge-mountains/3741_complete/best.wav",
+    "take": "data/voices/samples/qwen/reading_review/eastern-kingdoms-redridge-mountains/95999_complete/best.wav",
     "engine": "Qwen/Qwen3-TTS-12Hz-1.7B-Base (cuda)",
-    "text": "Merci d'avoir retrouvé mon collier, m'sieur camarade... C'est très gentil ! Mon chaton aussi vous remercie. Pas vrai, Effsee ?",
-    "voice_seed": 1896840939
+    "text": "Excellent travail! Gar’im se préparait à aller renforcer les défenses du donjon de Guet-de-Pierre. Votre victoire pourrait bien nous aider à reprendre le donjon !",
+    "voice_seed": 1764943832
    },
    "status": "not_found"
+  },
+  "98247_complete": {
+   "quest": 98247,
+   "kind": "complete",
+   "sex": "m",
+   "npc": 256390,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    1000121132
+   ],
+   "status": "ok",
+   "seed": 1000121132,
+   "scores": {
+    "en": 0.0,
+    "fr": 1.0,
+    "wer": 0.0,
+    "cps": 19.0,
+    "secs": 27.4,
+    "sim": 0.892
+   }
+  },
+  "98386_complete": {
+   "quest": 98386,
+   "kind": "complete",
+   "sex": "m",
+   "npc": 341,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    779615569
+   ],
+   "status": "ok",
+   "seed": 779615569,
+   "scores": {
+    "en": 0.0002,
+    "fr": 0.9995,
+    "wer": 0.021,
+    "cps": 18.3,
+    "secs": 14.1,
+    "sim": 0.78
+   }
+  },
+  "98387_complete": {
+   "quest": 98387,
+   "kind": "complete",
+   "sex": "m",
+   "npc": 382,
+   "tries": 15,
+   "campaign_tries": 5,
+   "seeds": [
+    1053635810,
+    1070536424,
+    569437709,
+    1159419492,
+    1907986662,
+    1015527719,
+    200278574,
+    298581878,
+    656331631,
+    2120653841,
+    278738675,
+    1049647622,
+    1203533182,
+    1720997034,
+    1758185625
+   ],
+   "best": {
+    "seed": 1015527719,
+    "scores": {
+     "en": 0.0005,
+     "fr": 0.999,
+     "wer": 0.2,
+     "cps": 18.0,
+     "secs": 9.6,
+     "sim": 0.865
+    },
+    "failed": [
+     "wer"
+    ],
+    "take": "data/voices/samples/qwen/reading_review/eastern-kingdoms-redridge-mountains/98387_complete/best.wav",
+    "engine": "Qwen/Qwen3-TTS-12Hz-1.7B-Base (cuda)",
+    "text": "Bien joué. Désormais privés de leurs soutiens des steppes Ardentes, les Orcs rochenoires ne recevront plus aucun ravitaillement et devront renoncer à poursuivre leur percée.",
+    "voice_seed": 712032590
+   },
+   "status": "not_found"
+  },
+  "98407_complete": {
+   "quest": 98407,
+   "kind": "complete",
+   "sex": "m",
+   "npc": 1070,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    824313873
+   ],
+   "status": "ok",
+   "seed": 824313873,
+   "scores": {
+    "en": 0.0003,
+    "fr": 0.9995,
+    "wer": 0.0,
+    "cps": 17.3,
+    "secs": 11.5,
+    "sim": 0.814
+   }
   }
  }
 }

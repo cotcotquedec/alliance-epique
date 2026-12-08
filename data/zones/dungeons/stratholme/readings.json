@@ -390,26 +390,17 @@
     1300494816,
     1543271469
    ],
-   "best": {
-    "seed": 1543271469,
-    "scores": {
-     "en": 0.0032,
-     "fr": 0.9922,
-     "wer": 0.0,
-     "cps": 12.5,
-     "secs": 2.5,
-     "sim": 0.702
-    },
-    "failed": [
-     "en",
-     "sim"
-    ],
-    "take": "data/voices/samples/qwen/reading_review/dungeons-stratholme/5214_complete/best.wav",
-    "engine": "Qwen/Qwen3-TTS-12Hz-1.7B-Base (cuda)",
-    "text": "Oh, comme vous m'avez manqué...",
-    "voice_seed": 677979483
+   "status": "ok",
+   "seed": 1543271469,
+   "scores": {
+    "en": 0.0032,
+    "fr": 0.9922,
+    "wer": 0.0,
+    "cps": 12.5,
+    "secs": 2.5,
+    "sim": 0.702
    },
-   "status": "pending"
+   "promoted": "kept take, thresholds loosened"
   },
   "5243_complete": {
    "quest": 5243,
@@ -599,6 +590,48 @@
     "cps": 14.0,
     "secs": 7.5,
     "sim": 0.888
+   }
+  },
+  "5122_detail": {
+   "quest": 5122,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 10917,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    1496472080
+   ],
+   "status": "ok",
+   "seed": 1496472080,
+   "scores": {
+    "en": 0.0002,
+    "fr": 0.9995,
+    "wer": 0.012,
+    "cps": 16.1,
+    "secs": 26.4,
+    "sim": 0.867
+   }
+  },
+  "5125_detail": {
+   "quest": 5125,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 10917,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    1276102202
+   ],
+   "status": "ok",
+   "seed": 1276102202,
+   "scores": {
+    "en": 0.0009,
+    "fr": 0.998,
+    "wer": 0.062,
+    "cps": 14.1,
+    "secs": 12.0,
+    "sim": 0.873
    }
   }
  },

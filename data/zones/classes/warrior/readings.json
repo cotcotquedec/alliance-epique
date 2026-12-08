@@ -1548,23 +1548,17 @@
     1408057002,
     1597283013
    ],
-   "best": {
-    "seed": 976161032,
-    "scores": {
-     "en": 0.0005,
-     "fr": 0.9991,
-     "wer": 0.118,
-     "cps": 15.0,
-     "secs": 12.5,
-     "sim": 0.843
-    },
-    "failed": [],
-    "take": "data/voices/samples/qwen/reading_review/classes-warrior/1702_complete/best.wav",
-    "engine": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-bf16",
-    "text": "Ah ! De la Barleybrew Scalder. Quelle aubaine ! C'est que vous avez vu Yorus, hein ?\n\nJe peux vous avoir un bouclier, ouaip m’sieur ! Vous ne pourrez pas en trouver de mieux, sans blague !",
-    "voice_seed": 2140747922
+   "status": "ok",
+   "seed": 976161032,
+   "scores": {
+    "en": 0.0005,
+    "fr": 0.9991,
+    "wer": 0.118,
+    "cps": 15.0,
+    "secs": 12.5,
+    "sim": 0.843
    },
-   "status": "pending"
+   "promoted": "kept take, thresholds loosened"
   },
   "1703_complete": {
    "quest": 1703,
@@ -2076,6 +2070,281 @@
     "cps": 17.1,
     "secs": 21.4,
     "sim": 0.823
+   }
+  },
+  "1682_detail": {
+   "quest": 1682,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 6031,
+   "tries": 15,
+   "campaign_tries": 5,
+   "seeds": [
+    785988033,
+    1292734275,
+    722861345,
+    2089244242,
+    612781339,
+    1389811828,
+    2074434119,
+    459976201,
+    496297194,
+    454295520,
+    1944232110,
+    1089803139,
+    1839157277,
+    424387307,
+    379247221
+   ],
+   "best": {
+    "seed": 2089244242,
+    "scores": {
+     "en": 0.0019,
+     "fr": 0.9951,
+     "wer": 0.0,
+     "cps": 16.8,
+     "secs": 9.2,
+     "sim": 0.881
+    },
+    "failed": [
+     "en"
+    ],
+    "take": "data/voices/samples/qwen/reading_review/classes-warrior/1682_detail/best.wav",
+    "engine": "Qwen/Qwen3-TTS-12Hz-1.7B-Base (cuda)",
+    "text": "Voici quelques armes, tout juste sorties de la forge. Elles sont faites avec le Minerai d'Umbral que vous m'avez apporté !\n\nS'il vous plaît, servez-vous !",
+    "voice_seed": 556989602
+   },
+   "status": "not_found"
+  },
+  "1693_detail": {
+   "quest": 1693,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 6142,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    610626285
+   ],
+   "status": "ok",
+   "seed": 610626285,
+   "scores": {
+    "en": 0.0012,
+    "fr": 0.998,
+    "wer": 0.0,
+    "cps": 16.4,
+    "secs": 10.9,
+    "sim": 0.892
+   }
+  },
+  "1706_detail": {
+   "quest": 1706,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 1416,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    133125769
+   ],
+   "status": "ok",
+   "seed": 133125769,
+   "scores": {
+    "en": 0.0003,
+    "fr": 0.9995,
+    "wer": 0.0,
+    "cps": 16.7,
+    "secs": 14.8,
+    "sim": 0.823
+   }
+  },
+  "1709_detail": {
+   "quest": 1709,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 6169,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    1281446181
+   ],
+   "status": "ok",
+   "seed": 1281446181,
+   "scores": {
+    "en": 0.0003,
+    "fr": 0.9995,
+    "wer": 0.0,
+    "cps": 16.3,
+    "secs": 13.2,
+    "sim": 0.838
+   }
+  },
+  "1711_detail": {
+   "quest": 1711,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 6142,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    999996041
+   ],
+   "status": "ok",
+   "seed": 999996041,
+   "scores": {
+    "en": 0.0005,
+    "fr": 0.999,
+    "wer": 0.0,
+    "cps": 15.6,
+    "secs": 14.4,
+    "sim": 0.91
+   }
+  },
+  "1792_detail": {
+   "quest": 1792,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 6176,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    1445530798
+   ],
+   "status": "ok",
+   "seed": 1445530798,
+   "scores": {
+    "en": 0.0003,
+    "fr": 0.999,
+    "wer": 0.0,
+    "cps": 16.0,
+    "secs": 10.3,
+    "sim": 0.877
+   }
+  },
+  "92479_detail": {
+   "quest": 92479,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 197,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    2073540572
+   ],
+   "status": "ok",
+   "seed": 2073540572,
+   "scores": {
+    "en": 0.0003,
+    "fr": 0.9995,
+    "wer": 0.014,
+    "cps": 14.0,
+    "secs": 27.0,
+    "sim": 0.847
+   }
+  },
+  "92532_detail": {
+   "quest": 92532,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 251361,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    627053128
+   ],
+   "status": "ok",
+   "seed": 627053128,
+   "scores": {
+    "en": 0.0002,
+    "fr": 0.9995,
+    "wer": 0.0,
+    "cps": 16.2,
+    "secs": 23.8,
+    "sim": 0.829
+   }
+  },
+  "92479_complete": {
+   "quest": 92479,
+   "kind": "complete",
+   "sex": "m",
+   "npc": 248415,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    462947075
+   ],
+   "status": "ok",
+   "seed": 462947075,
+   "scores": {
+    "en": 0.0012,
+    "fr": 0.9976,
+    "wer": 0.0,
+    "cps": 17.6,
+    "secs": 20.7,
+    "sim": 0.872
+   }
+  },
+  "92532_complete": {
+   "quest": 92532,
+   "kind": "complete",
+   "sex": "m",
+   "npc": 251964,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    1905010791
+   ],
+   "status": "ok",
+   "seed": 1905010791,
+   "scores": {
+    "en": 0.0007,
+    "fr": 0.999,
+    "wer": 0.0,
+    "cps": 19.0,
+    "secs": 20.0,
+    "sim": 0.88
+   }
+  },
+  "94003_complete": {
+   "quest": 94003,
+   "kind": "complete",
+   "sex": "m",
+   "npc": 252377,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    1723788262
+   ],
+   "status": "ok",
+   "seed": 1723788262,
+   "scores": {
+    "en": 0.0001,
+    "fr": 0.9995,
+    "wer": 0.109,
+    "cps": 18.5,
+    "secs": 27.1,
+    "sim": 0.9
+   }
+  },
+  "94003_detail": {
+   "quest": 94003,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 252377,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    1931662026
+   ],
+   "status": "ok",
+   "seed": 1931662026,
+   "scores": {
+    "en": 0.0001,
+    "fr": 0.9995,
+    "wer": 0.016,
+    "cps": 16.5,
+    "secs": 40.5,
+    "sim": 0.924
    }
   }
  },

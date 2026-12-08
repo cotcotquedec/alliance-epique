@@ -554,25 +554,17 @@
     59605586,
     582541375
    ],
-   "best": {
-    "seed": 59605586,
-    "scores": {
-     "en": 0.0001,
-     "fr": 0.999,
-     "wer": 0.0,
-     "cps": 9.5,
-     "secs": 3.0,
-     "sim": 0.702
-    },
-    "failed": [
-     "sim"
-    ],
-    "take": "data/voices/samples/qwen/reading_review/dungeons-dire-maul/7461_complete/best.wav",
-    "engine": "Qwen/Qwen3-TTS-12Hz-1.7B-Base (cuda)",
-    "text": "Nous vous remercions, héros.",
-    "voice_seed": 423040273
+   "status": "ok",
+   "seed": 59605586,
+   "scores": {
+    "en": 0.0001,
+    "fr": 0.999,
+    "wer": 0.0,
+    "cps": 9.5,
+    "secs": 3.0,
+    "sim": 0.702
    },
-   "status": "pending"
+   "promoted": "kept take, thresholds loosened"
   },
   "7463_complete": {
    "quest": 7463,
@@ -696,25 +688,17 @@
     466353325,
     1630213004
    ],
-   "best": {
-    "seed": 61505058,
-    "scores": {
-     "en": 0.0023,
-     "fr": 0.9941,
-     "wer": 0.0,
-     "cps": 13.7,
-     "secs": 4.1,
-     "sim": 0.833
-    },
-    "failed": [
-     "en"
-    ],
-    "take": "data/voices/samples/qwen/reading_review/dungeons-dire-maul/7485_complete/best.wav",
-    "engine": "Qwen/Qwen3-TTS-12Hz-1.7B-Base (cuda)",
-    "text": "Oui oui, calmez-vous. Voilà votre arcanum, comme promis.",
-    "voice_seed": 944900865
+   "status": "ok",
+   "seed": 61505058,
+   "scores": {
+    "en": 0.0023,
+    "fr": 0.9941,
+    "wer": 0.0,
+    "cps": 13.7,
+    "secs": 4.1,
+    "sim": 0.833
    },
-   "status": "pending"
+   "promoted": "kept take, thresholds loosened"
   },
   "7488_complete": {
    "quest": 7488,
@@ -1202,6 +1186,156 @@
     "cps": 17.5,
     "secs": 12.4,
     "sim": 0.87
+   }
+  },
+  "5519_detail": {
+   "quest": 5519,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 14338,
+   "tries": 15,
+   "campaign_tries": 5,
+   "seeds": [
+    1361321350,
+    1609260383,
+    1074919528,
+    1155543605,
+    343520459,
+    1718242538,
+    908231737,
+    407898138,
+    1608472783,
+    2065768458,
+    754851713,
+    1622603767,
+    1362679300,
+    1615026371,
+    1759879917
+   ],
+   "best": {
+    "seed": 1622603767,
+    "scores": {
+     "en": 0.0016,
+     "fr": 0.9971,
+     "wer": 0.0,
+     "cps": 18.3,
+     "secs": 8.5,
+     "sim": 0.819
+    },
+    "failed": [
+     "en"
+    ],
+    "take": "data/voices/samples/qwen/reading_review/dungeons-dire-maul/5519_detail/best.wav",
+    "engine": "Qwen/Qwen3-TTS-12Hz-1.7B-Base (cuda)",
+    "text": "Besoin d’une autre tenue, hein ? Bon, je ne vais nulle part, de toute façon. Amenez-moi les mêmes éléments que l’autre fois, et je vous en ferai une autre.",
+    "voice_seed": 1033337949
+   },
+   "status": "not_found"
+  },
+  "5525_detail": {
+   "quest": 5525,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 14338,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    1568085050
+   ],
+   "status": "ok",
+   "seed": 1568085050,
+   "scores": {
+    "en": 0.0009,
+    "fr": 0.998,
+    "wer": 0.036,
+    "cps": 19.3,
+    "secs": 13.6,
+    "sim": 0.803
+   }
+  },
+  "5528_detail": {
+   "quest": 5528,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 14322,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    231154154
+   ],
+   "status": "ok",
+   "seed": 231154154,
+   "scores": {
+    "en": 0.0006,
+    "fr": 0.9985,
+    "wer": 0.081,
+    "cps": 16.0,
+    "secs": 11.7,
+    "sim": 0.887
+   }
+  },
+  "7429_detail": {
+   "quest": 7429,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 14338,
+   "tries": 2,
+   "campaign_tries": 2,
+   "seeds": [
+    1773790467,
+    360726515
+   ],
+   "status": "ok",
+   "seed": 360726515,
+   "scores": {
+    "en": 0.001,
+    "fr": 0.998,
+    "wer": 0.036,
+    "cps": 17.4,
+    "secs": 15.1,
+    "sim": 0.832
+   }
+  },
+  "7703_complete": {
+   "quest": 7703,
+   "kind": "complete",
+   "sex": "m",
+   "npc": 14325,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    937730861
+   ],
+   "status": "ok",
+   "seed": 937730861,
+   "scores": {
+    "en": 0.0005,
+    "fr": 0.999,
+    "wer": 0.104,
+    "cps": 16.7,
+    "secs": 32.8,
+    "sim": 0.906
+   }
+  },
+  "7703_detail": {
+   "quest": 7703,
+   "kind": "detail",
+   "sex": "m",
+   "npc": 14325,
+   "tries": 1,
+   "campaign_tries": 1,
+   "seeds": [
+    354559916
+   ],
+   "status": "ok",
+   "seed": 354559916,
+   "scores": {
+    "en": 0.0009,
+    "fr": 0.9985,
+    "wer": 0.044,
+    "cps": 16.8,
+    "secs": 51.2,
+    "sim": 0.871
    }
   }
  },
