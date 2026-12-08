@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "kalimdor/dustwallow-marsh",
- "zone_id": 15,
- "zone_name": "Marécage d'Âprefange",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "kalimdor/dustwallow-marsh",
+ "zone_id": 15,
+ "zone_name": "Marécage d'Âprefange",
+ "updated_at": "2026-12-08T09:32:55",
  "summary": {
-  "quests": 55,
+  "quests": 56,
   "complete": 53,
   "incomplete": 2,
   "unavailable": 0,
-  "missing_description": 2,
+  "missing_description": 1,
   "missing_giver": 0,
-  "new_in_forever": 0,
+  "new_in_forever": 1,
   "gendered": 1
  },
  "quests": {
@@ -54,7 +54,25 @@
    ],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Si vous débarquez tout juste du bateau qui vient de Menethil, la première chose à faire est d'aller à Astranaar. Je suis sûr qu'un fidèle membre de l'Alliance comme vous peut faire beaucoup de bien là-bas. Allez offrir vos services à Shindrell Switfire.\n\nInutile de mentionner le nom de la personne qui vous envoie, car Shindrell ne me connaît pas...",
+      "objectives": "Parler à Shindrell Switfire à Astranaar.",
+      "name": "Le voyage vers Astranaar"
+     },
+     "npc": 4456,
+     "npc_name": "Fiora Longears",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Marécage d'Âprefange",
+     "map_id": 1445,
+     "client": "1.60.1.70938",
+     "first_seen": 1794894905,
+     "last_seen": 1795498309
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -107,7 +125,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Comme vous le savez, les wyvernes sont souvent domestiquées par les orcs, qui les utilisent comme montures. Ce que l'on sait moins, c'est que, dans certains cercles, le venin de wyverne est plus recherché que la bête elle-même. Si vous n'avez pas peur de chasser la wyverne, j'ai un travail pour vous.\n\nIl existe dans la région des Mille pointes, à l'ouest, un lieu nommé Haut-perchoir. Les wyvernes qui y nichent produisent un puissant venin. Très puissant et largement monnayable.",
+      "objectives": "Apporter 10 Glandes à venin de Haut-perchoir à Fiora Longears à Theramore.",
+      "name": "Le venin de Haut-perchoir"
+     },
+     "npc": 4456,
+     "npc_name": "Fiora Longears",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Marécage d'Âprefange",
+     "map_id": 1445,
+     "client": "1.60.1.70938",
+     "first_seen": 1794894908,
+     "last_seen": 1794894908
+    },
+    "complete": {
+     "texts": {
+      "completion": "Ah ! Voilà des poches qui débordent presque de venin, <nom> ! En général, il n'y a que sur les jeunes wyvernes ou les femelles fertiles que l'on peut en trouver. Il a dû y avoir un véritable massacre, là-haut à Haut-perchoir !"
+     },
+     "npc": 4456,
+     "npc_name": "Fiora Longears",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Marécage d'Âprefange",
+     "map_id": null,
+     "client": "1.60.1.70938",
+     "first_seen": 1794898511,
+     "last_seen": 1794898511
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -773,7 +824,25 @@
    ],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Je prépare un plat que je nomme « Soupe et insectes rochefange ». Il me manque encore les ingrédients principaux… Eh bien, je pense que je ne ferais pas long feu à patauger tout seul dans le marécage d'Âprefange !\n\nAussi, <nom>, cela vous dérangerait-il de faire une petite partie de chasse pour moi ? D'abord, il me faut des langues de tortues Rochefange. Vous pouvez en trouver le long de la côte, près de la baie.\n\nMais il ne me faut pas n'importe quelles langues ! J'entends par là que certaines tortues ont la langue fourchue...\n\nIl paraît que ces langues fourchues ont un goût particulier, et je veux cet ingrédient-là dans ma recette...",
+      "objectives": "Apporter 8 Langues fourchues de Rochefange à Morgan Stern, à Theramore.",
+      "name": "Soupe de Rochefange aux insectes"
+     },
+     "npc": 4794,
+     "npc_name": "Morgan Stern",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Marécage d'Âprefange",
+     "map_id": 1445,
+     "client": "1.60.1.71037",
+     "first_seen": 1795350069,
+     "last_seen": 1795350069
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -1384,7 +1453,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Un éclat de lumière attire votre attention sur les gravats. Ecartant les débris et la poussière, vous trouvez un insigne émaillé représentant une ancre dorée sur fond blanc : le symbole de Theramore.\n\nSous l'ancre est gravé : \"Lieutenant Paval Reethe\".",
+      "objectives": "Rapporter le badge de Reethe au capitaine Garran Vimaire à Theramore.",
+      "name": "Lieutenant Paval Reethe"
+     },
+     "npc": 21042,
+     "npc_name": "Insigne de la garde de Theramore",
+     "npc_type": "GameObject",
+     "npc_sex": null,
+     "player_sex": 2,
+     "zone": "Marécage d'Âprefange",
+     "map_id": 1445,
+     "client": "1.60.1.70938",
+     "first_seen": 1794895495,
+     "last_seen": 1794895495
+    },
+    "complete": {
+     "texts": {
+      "completion": "Cela n'est jamais bon lorsque le badge d'un Garde m'est rapporté.\n\nParfois c'est un homme ou une femme tombé au combat et il ne me reste plus qu'à annoncer la nouvelle à une famille éplorée. Il y a aussi les cas où nous ne savons pas ce qui est arrivé. Et enfin, il arrive que cela soit encore pire."
+     },
+     "npc": 4944,
+     "npc_name": "Capitaine Garran Vimaire",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Marécage d'Âprefange",
+     "map_id": null,
+     "client": "1.60.1.70938",
+     "first_seen": 1794898586,
+     "last_seen": 1794898586
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -1439,7 +1541,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Un bouclier en fer, noirci par le feu qui a fait rage, est fixé à la cheminée branlante, une des rares structures encore debout de ce qui a été l'auberge du Repos ombragé.\n\nLe bouclier peut être détaché du mur en brique de la cheminée.",
+      "objectives": "Rapporter le Bouclier en fer noirci au capitaine Garran Vimaire à Theramore.",
+      "name": "Le Bouclier noir"
+     },
+     "npc": 20992,
+     "npc_name": "Bouclier noir",
+     "npc_type": "GameObject",
+     "npc_sex": null,
+     "player_sex": 2,
+     "zone": "Marécage d'Âprefange",
+     "map_id": 1445,
+     "client": "1.60.1.70938",
+     "first_seen": 1794895499,
+     "last_seen": 1794895499
+    },
+    "complete": {
+     "texts": {
+      "completion": "Je ne suis pas un expert en fabrication d’armes et d’armures. En leur utilisation oui, mais pas plus.\n\nCe bouclier semble ordinaire, à l'exception des dégâts subis lors de l'incendie qui a ravagé l'auberge."
+     },
+     "npc": 4944,
+     "npc_name": "Capitaine Garran Vimaire",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Marécage d'Âprefange",
+     "map_id": null,
+     "client": "1.60.1.70938",
+     "first_seen": 1794898592,
+     "last_seen": 1794898592
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -1551,7 +1686,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Le nom du lieutenant Paval Reethe ne me dit rien. Votre meilleure chance est de vérifier auprès de l'adjudant Tesoran. Il conserve tous les dossiers de la garde de Theramore, du personnel jusqu'à l'équipement.\n\nIl devrait être capable de vous dire qui est ce Reethe après un rapide coup d'oeil dans ses registres.",
+      "objectives": "Trouver plus de renseignements sur Paval Reethe auprès de l'adjudant Tesoran à Theramore.",
+      "name": "Le lieutenant Paval Reethe"
+     },
+     "npc": 4944,
+     "npc_name": "Capitaine Garran Vimaire",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Marécage d'Âprefange",
+     "map_id": 1445,
+     "client": "1.60.1.70938",
+     "first_seen": 1794898588,
+     "last_seen": 1794898588
+    },
+    "complete": {
+     "texts": {
+      "completion": "Bonjour, <nom>. Vous avez besoin de renseignements sur un membre de la garde de Theramore ? Reethe, n'est-ce pas ?\n\nAccordez-moi un moment que je trouve les bonnes archives."
+     },
+     "npc": 4948,
+     "npc_name": "Adjudant Tesoran",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Marécage d'Âprefange",
+     "map_id": null,
+     "client": "1.60.1.70938",
+     "first_seen": 1794898600,
+     "last_seen": 1794898600
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -2161,7 +2329,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Des lignes d'empreintes de sabots partent des ruines encore fumantes de l'auberge du Repos ombragé. Il y a au moins quelques traces visibles avec d'autres empreintes peu marquées dans la boue du marais.",
+      "objectives": "Rapporter la présence des empreintes suspectes à l’auberge du Repos ombragé au capitaine Vimaire à Theramore.",
+      "name": "Des empreintes de sabots suspectes"
+     },
+     "npc": 21016,
+     "npc_name": "Traces de sabot",
+     "npc_type": "GameObject",
+     "npc_sex": null,
+     "player_sex": 2,
+     "zone": "Marécage d'Âprefange",
+     "map_id": 1445,
+     "client": "1.60.1.70938",
+     "first_seen": 1794895482,
+     "last_seen": 1794895482
+    },
+    "complete": {
+     "texts": {
+      "completion": "Des empreintes de sabots, hein ? Ce qui est sûr, c'est que les centaures sont très actifs près du marécage d'Âprefange. Lors d'une brève incursion dans les Tarides, nous avons trouvé leur camp et leurs fermes.\n\nJe vais envoyer Falgran Hastil, un de nos meilleurs pisteurs, pour voir où mènent ces traces."
+     },
+     "npc": 4944,
+     "npc_name": "Capitaine Garran Vimaire",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Marécage d'Âprefange",
+     "map_id": null,
+     "client": "1.60.1.70938",
+     "first_seen": 1794898583,
+     "last_seen": 1794898583
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -2214,7 +2415,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Reddon… Redpath… Ah voilà ! Lieutenant Paval Reethe.\n\nA rejoint la garde de Theramore en même temps que la plupart des recrues ayant fait la traversée avec dame Proudmoore. Engagé dans les soldats de marine de Kul Tiras à seize ans. Etats de service brillants, promu...\n\nPorté disparu.",
+      "objectives": "Ramener l'information concernant Reethe au capitaine Vimaire à Theramore.",
+      "name": "Les hommes de Daelin"
+     },
+     "npc": 4948,
+     "npc_name": "Adjudant Tesoran",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Marécage d'Âprefange",
+     "map_id": 1445,
+     "client": "1.60.1.70938",
+     "first_seen": 1794898601,
+     "last_seen": 1794898601
+    },
+    "complete": {
+     "texts": {
+      "completion": "Porté disparu ? Cela serait la manière pour Tesoran de dire traître.\n\nIl est évident qu'il est l’un de ces idiots si aveuglement loyaux à l'amiral Daelin qu'il a trahi. N'est-ce pas délicieusement ironique ? Les déserteurs nous accusent de trahir l'Alliance."
+     },
+     "npc": 4944,
+     "npc_name": "Capitaine Garran Vimaire",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Marécage d'Âprefange",
+     "map_id": null,
+     "client": "1.60.1.70938",
+     "first_seen": 1794898607,
+     "last_seen": 1794898607
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -2269,7 +2503,25 @@
    ],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Nous avons lutté pour maintenir notre présence dans les marais, et grâce à notre détermination, nous avons pu conserver plusieurs tours de garde défensives dans le secteur.\n\nLes dernières informations et rapports d'éclaireurs que j'ai reçus indiquent qu'un groupe de déserteurs squatte une tour abandonnée à la Halte perdue, au sud-est de l'auberge.\n\nLeur chef se nomme Jacken. Voyez si vous pouvez lui soutirer des informations.\n\nSoyez sur vos gardes, <nom>. Il risque d'être réticent à collaborer.",
+      "objectives": "Rapporter l'information de Balos Jacken sur Reethe et les déserteurs dans le marécage d'Âprefange.",
+      "name": "Les déserteurs"
+     },
+     "npc": 4944,
+     "npc_name": "Capitaine Garran Vimaire",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Marécage d'Âprefange",
+     "map_id": 1445,
+     "client": "1.60.1.70938",
+     "first_seen": 1794898609,
+     "last_seen": 1794898609
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -2377,7 +2629,40 @@
    ],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Je suis désolé de ne pouvoir vous en dire plus, <nom>, mais je sais qui peut vous aider. Caz Twosprocket, un de nos meilleurs forgerons. Portez-lui le bouclier et voyez ce qu'il peut vous dire.",
+      "objectives": "Montrer le Bouclier en fer noirci à Caz Twosprocket à Theramore.",
+      "name": "Le Bouclier noir"
+     },
+     "npc": 4944,
+     "npc_name": "Capitaine Garran Vimaire",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Marécage d'Âprefange",
+     "map_id": 1445,
+     "client": "1.60.1.70938",
+     "first_seen": 1794898593,
+     "last_seen": 1794898593
+    },
+    "complete": {
+     "texts": {
+      "completion": "Hmm… Pièce intéressante que vous avez là. Il est clair qu'elle n'a pas été faite par les forgerons que je connais de ce côté de l'océan et ce n'est certainement pas mon travail."
+     },
+     "npc": 4941,
+     "npc_name": "Caz Twosprocket",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Marécage d'Âprefange",
+     "map_id": null,
+     "client": "1.60.1.70938",
+     "first_seen": 1794898695,
+     "last_seen": 1794898695
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -2432,7 +2717,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Ah ! J'ai failli manquer ceci… Cette lanière de cuir au dos aurait dû brûler, et elle a été faite pour un grand gabarit. Je dirais même un tauren.\n\nC'est tout ce que je peux dire. Dites au capitaine Vimaire que je suis désolé de n'avoir pas pu l’aider plus.",
+      "objectives": "Discuter avec le capitaine Garran Vimaire à Theramore.",
+      "name": "Le Bouclier noir"
+     },
+     "npc": 4941,
+     "npc_name": "Caz Twosprocket",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Marécage d'Âprefange",
+     "map_id": 1445,
+     "client": "1.60.1.70938",
+     "first_seen": 1794898696,
+     "last_seen": 1794898696
+    },
+    "complete": {
+     "texts": {
+      "completion": "Ce n'est pas une grosse information, mais gardons-la à l'esprit. Heureusement, certaines pièces du puzzle commencent à se mettre en place et permettent d'avoir une meilleure compréhension de ce qui s'est passé."
+     },
+     "npc": 4944,
+     "npc_name": "Capitaine Garran Vimaire",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Marécage d'Âprefange",
+     "map_id": null,
+     "client": "1.60.1.70938",
+     "first_seen": 1794898801,
+     "last_seen": 1794898801
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -3051,6 +3369,75 @@
    },
    "missing": [],
    "status": "complete"
+  },
+  "98233": {
+   "id": 98233,
+   "name": "L’épée dans la vase",
+   "objectives": "Récupérez l’épée d’entraînement de Jameson et rapportez-la au garde Jameson.",
+   "description": "Il y a quelques soirs, je prenais un verre avec mes copains à la taverne, et ils m’ont mis au défi d’aller affronter un de ces sales limons tout seul.\r\n\r\nComme je n’ai pas d’épée, vous devinez sans peine comment ça s’est terminé.\r\n\r\nQuand j’ai voulu l’attaquer, mon épée est restée coincée et les choses ne se sont pas passées comme prévu.\r\n\r\nIl faut que je la récupère avant que mon sergent ne s’aperçoive que je l’ai perdue ! Elle doit être plantée dans un limon, quelque part à l’ouest d’ici, de l’autre côté de la baie.\r\n\r\nJe vous en prie, si vous allez dans cette direction, pourriez-vous la chercher ?",
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 271167,
+     "name": "Garde Jameson"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 271167,
+     "name": "Garde Jameson"
+    }
+   ],
+   "zone_id": 15,
+   "level": 42,
+   "reqlevel": 36,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Il y a quelques soirs, je prenais un verre avec mes copains à la taverne, et ils m’ont mis au défi d’aller affronter un de ces sales limons tout seul.\r\n\r\nComme je n’ai pas d’épée, vous devinez sans peine comment ça s’est terminé.\r\n\r\nQuand j’ai voulu l’attaquer, mon épée est restée coincée et les choses ne se sont pas passées comme prévu.\r\n\r\nIl faut que je la récupère avant que mon sergent ne s’aperçoive que je l’ai perdue ! Elle doit être plantée dans un limon, quelque part à l’ouest d’ici, de l’autre côté de la baie.\r\n\r\nJe vous en prie, si vous allez dans cette direction, pourriez-vous la chercher ?",
+      "objectives": "Récupérez l’épée d’entraînement de Jameson et rapportez-la au garde Jameson.",
+      "name": "L’épée dans la vase"
+     },
+     "npc": 271167,
+     "npc_name": "Garde Jameson",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Marécage d'Âprefange",
+     "map_id": 1445,
+     "client": "1.60.1.71037",
+     "first_seen": 1795498289,
+     "last_seen": 1795498289
+    }
+   },
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture"
+    },
+    "origins": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture"
+    }
+   },
+   "status": "capture_only",
+   "missing": []
   }
  }
 }

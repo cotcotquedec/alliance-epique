@@ -13,6 +13,7 @@ prints it as JSON; nothing is ever written next to the game.
   the texts the base lacks, lists the ones Forever rewrote.
 
     python -m pipeline.captures quests "/Volumes/Games/.../SavedVariables/ForeverSpeech.lua" [--dry-run] [--json]
+        [--questiedb FILE]   # the quests no registry holds: added (capture_only) when QuestieDB knows them
 """
 
 from __future__ import annotations
@@ -143,6 +144,9 @@ def main(argv: list[str] | None = None) -> int:
     q.add_argument("--zones", type=Path, default=None, help="registries folder (default data/zones)")
     q.add_argument("--dry-run", action="store_true", help="report only, write nothing")
     q.add_argument("--json", action="store_true")
+    q.add_argument("--questiedb", type=Path, default=None,
+                   help="QuestieDB export for the quests no registry holds (default .data/questiedb/forever.json, "
+                        "made by node tools/questiedb.ts)")
     c = sub.add_parser("cache", help="quest texts of the client cache (questcache.wdb) into the zone registries")
     c.add_argument("wdb", type=Path)
     c.add_argument("--zones", type=Path, default=None, help="registries folder (default data/zones)")
@@ -175,7 +179,8 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if args.command == "quests":
         from pipeline import capture_quests
-        report = capture_quests.import_captures(load(args.savedvariables), args.zones, dry_run=args.dry_run)
+        report = capture_quests.import_captures(load(args.savedvariables), args.zones, dry_run=args.dry_run,
+                                                questiedb=capture_quests.load_questiedb(args.questiedb))
         if args.json:
             print(json.dumps(report, ensure_ascii=False, indent=1))
         else:

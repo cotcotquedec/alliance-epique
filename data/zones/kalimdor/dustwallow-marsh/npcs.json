@@ -1,21 +1,21 @@
 {
  "schema": 1,
- "zone": "kalimdor/dustwallow-marsh",
- "zone_id": 15,
- "zone_name": "Marécage d'Âprefange",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "kalimdor/dustwallow-marsh",
+ "zone_id": 15,
+ "zone_name": "Marécage d'Âprefange",
+ "updated_at": "2026-12-08T09:32:55",
  "summary": {
-  "npcs": 38,
+  "npcs": 39,
   "with_display_id": 38,
   "with_title": 10,
-  "new_in_forever": 0,
+  "new_in_forever": 1,
   "voices": {
    "archetype": 22,
    "unique": 1,
-   "unknown": 15
+   "unknown": 16
   }
  },
  "npcs": {
@@ -2258,6 +2258,53 @@
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
    },
    "missing": []
+  },
+  "271167": {
+   "id": 271167,
+   "name": "Garde Jameson",
+   "title": null,
+   "type": null,
+   "classification": null,
+   "react": {
+    "alliance": 1,
+    "horde": null
+   },
+   "faction": null,
+   "zones": [
+    "Marécage d'Âprefange"
+   ],
+   "coords": {},
+   "levels": null,
+   "display_id": null,
+   "quests_started": [
+    98233
+   ],
+   "quests_ended": [
+    98233
+   ],
+   "forever": {
+    "status": "new"
+   },
+   "voice": {
+    "source": null,
+    "kind": "unknown",
+    "reason": "no_game_voice_data"
+   },
+   "model": null,
+   "sex": {
+    "value": "male",
+    "source": "capture"
+   },
+   "wowhead": null,
+   "wowhead_classic": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "capture": true
+   },
+   "missing": [
+    "display_id",
+    "voice"
+   ]
   }
  }
 }

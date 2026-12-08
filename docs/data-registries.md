@@ -57,7 +57,7 @@ En-tête : `schema`, `zone`, `zone_id`, `zone_name`, `updated_at`, `summary`, pu
 | `placeholders` | Variables Wowhead de la description et des objectifs (`classe`, `costaud/costaude`, `un/une:c`) |
 | `not_french` | Champs écartés parce qu'ils étaient non traduits ou en anglais |
 | `missing` | Ce qui manque pour la narration : `name`, `objectives`, `description`, `giver` |
-| `status` | `complete`, `incomplete` (quelque chose manque), `unavailable` (page absente), `capture_only` (vue en jeu, inconnue de Wowhead : ajoutée par le compagnon) |
+| `status` | `complete`, `incomplete` (quelque chose manque), `unavailable` (page absente), `capture_only` (vue en jeu, inconnue de la base : ajoutée depuis les captures avec les faits de QuestieDB, `source.questiedb`, 2026-12-08 ; `docs/pipeline.md`) |
 | `wowhead` | `{http, fetched_at}` |
 | `capture` | Rempli par le compagnon (incrément 4). Une nouvelle récupération le conserve, ainsi que les quêtes `capture_only`. |
 | `source` | `foreverdb` : versions des sources de la base ; `texts` : par texte, le canal qui l'a apporté (`wowhead`, notre crawl ; `foreverdb` ; `capture`) ; `origins` (2026-10-21) : par texte, sa provenance réelle : `wowhead`, `capture`, ou dans la base `foreverdb:questie`, `foreverdb:vmangos` (texte de Classic), `foreverdb:client_cache`, `foreverdb:wowhead`, `foreverdb:azerothcore`, `foreverdb:unknown` (`pipeline/foreverdb/origins.py`, aussi par l'import ; `python -m pipeline.foreverdb.origins [--dry-run]`). |

@@ -1,21 +1,21 @@
 {
  "schema": 1,
- "zone": "eastern-kingdoms/arathi-highlands",
- "zone_id": 45,
- "zone_name": "Hautes-terres d'Arathi",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "eastern-kingdoms/arathi-highlands",
+ "zone_id": 45,
+ "zone_name": "Hautes-terres d'Arathi",
+ "updated_at": "2026-12-08T09:32:55",
  "summary": {
-  "npcs": 25,
+  "npcs": 26,
   "with_display_id": 24,
   "with_title": 10,
-  "new_in_forever": 0,
+  "new_in_forever": 1,
   "voices": {
    "archetype": 14,
    "unique": 1,
-   "unknown": 10
+   "unknown": 11
   }
  },
  "npcs": {
@@ -1578,6 +1578,64 @@
    "wowhead_classic": null,
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
+   },
+   "missing": [
+    "display_id",
+    "voice"
+   ]
+  },
+  "257558": {
+   "id": 257558,
+   "name": "Demar Brant",
+   "title": null,
+   "type": null,
+   "classification": null,
+   "react": {
+    "alliance": 1,
+    "horde": null
+   },
+   "faction": null,
+   "zones": [],
+   "coords": {},
+   "levels": null,
+   "display_id": null,
+   "quests_started": [
+    94886,
+    94887,
+    94893,
+    94894,
+    94982,
+    94613,
+    94877,
+    95329
+   ],
+   "quests_ended": [
+    94885,
+    94926,
+    94929,
+    94982,
+    95059,
+    95066,
+    95148,
+    94877,
+    94892,
+    95315
+   ],
+   "forever": {
+    "status": "new"
+   },
+   "voice": {
+    "source": null,
+    "kind": "unknown",
+    "reason": "no_game_voice_data"
+   },
+   "model": null,
+   "sex": null,
+   "wowhead": null,
+   "wowhead_classic": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "capture": true
    },
    "missing": [
     "display_id",

@@ -24,7 +24,7 @@
    "objectives": "Récupérez une floraison gangrimprégnée de la cité de Dalaran pour Shylamiir à Hurlevent.",
    "description": "Si vous comptez m’ennuyer, autant vous rendre utile. J’ai une course à vous confier.\n\nPour une cité de mages, Dalaran porte un intérêt étonnant à la botanique. Les membres du Kirin Tor ont tendance à vivre en autarcie, mais j’aimerais beaucoup obtenir un échantillon de leur végétation imprégnée de magie.\n\nVous avez manifestement l’habitude de vous retrouver là où votre présence n’est pas la bienvenue. Vous trouverez peut-être un moyen d’entrer dans la cité. Si vous y parvenez, rapportez-moi ce qui pousse dans leur jardin central.",
    "progress": null,
-   "completion": null,
+   "completion": "Ce… ce n’est pas ce que j’avais à l’esprit.\r\n\r\nLa cité rencontre manifestement davantage de difficultés que ce à quoi je m’attendais. Mais ce que vous avez trouvé ici est tout aussi fascinant, si ce n’est plus.\r\n\r\nJ’imagine que vous n’êtes pas si fâcheux. Beau travail.",
    "starters": [
     {
      "type": "npc",
@@ -52,18 +52,53 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Si vous comptez m’ennuyer, autant vous rendre utile. J’ai une course à vous confier.\r\n\r\nPour une cité de mages, Dalaran porte un intérêt étonnant à la botanique. Les membres du Kirin Tor ont tendance à vivre en autarcie, mais j’aimerais beaucoup obtenir un échantillon de leur végétation imprégnée de magie.\r\n\r\nVous avez manifestement l’habitude de vous retrouver là où votre présence n’est pas la bienvenue. Vous trouverez peut-être un moyen d’entrer dans la cité. Si vous y parvenez, rapportez-moi ce qui pousse dans leur jardin central.",
+      "objectives": "Récupérez une floraison gangrimprégnée de la cité de Dalaran pour Shylamiir à Hurlevent.",
+      "name": "Un échantillon vert"
+     },
+     "npc": null,
+     "npc_name": null,
+     "npc_type": "Player",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Hurlevent",
+     "map_id": 1453,
+     "client": "1.60.1.70959",
+     "first_seen": 1794973926,
+     "last_seen": 1794973926
+    },
+    "complete": {
+     "texts": {
+      "completion": "Ce… ce n’est pas ce que j’avais à l’esprit.\r\n\r\nLa cité rencontre manifestement davantage de difficultés que ce à quoi je m’attendais. Mais ce que vous avez trouvé ici est tout aussi fascinant, si ce n’est plus.\r\n\r\nJ’imagine que vous n’êtes pas si fâcheux. Beau travail."
+     },
+     "npc": 5502,
+     "npc_name": "Shylamiir",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Hurlevent",
+     "map_id": null,
+     "client": "1.60.1.70959",
+     "first_seen": 1794978260,
+     "last_seen": 1794978260
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
      "name": "client_cache",
      "description": "client_cache",
-     "objectives": "client_cache"
+     "objectives": "client_cache",
+     "completion": "capture"
     },
     "origins": {
      "name": "client_cache",
      "description": "client_cache",
-     "objectives": "client_cache"
+     "objectives": "client_cache",
+     "completion": "capture"
     },
     "client_cache": 70938
    },
@@ -73,10 +108,10 @@
   "92457": {
    "id": 92457,
    "name": "Arcanes affamées",
-   "objectives": null,
+   "objectives": "Éliminez 8 vestiges en chasse, 8 vestiges saturés et 8 échos de mana dans Dalaran pour l’archimage Modera, qui se tient devant la cité.",
    "description": "La brèche a affecté bon nombre de nos factotums et de nos enchantements dans toute la cité, dont beaucoup s’occupent de nos défenses. Cette énergie arcanique fragmentée a parlé aux élémentaires en maraude, qui cherchent à se saturer de cette magie libre.\n\nPendant que nous sommes occupés à prendre soin des sorts de protection et à résoudre les incidents majeurs, vous feriez une faveur au Kirin Tor si vous pouviez réduire un peu cette horde d’élémentaires.",
    "progress": null,
-   "completion": null,
+   "completion": "Merci <nom>, ces progrès aideront à préserver la sécurité de Dalaran.",
    "starters": [
     {
      "type": "npc",
@@ -104,23 +139,58 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "La brèche a affecté bon nombre de nos factotums et de nos enchantements dans toute la cité, dont beaucoup s’occupent de nos défenses. Cette énergie arcanique fragmentée a parlé aux élémentaires en maraude, qui cherchent à se saturer de cette magie libre.\r\n\r\nPendant que nous sommes occupés à prendre soin des sorts de protection et à résoudre les incidents majeurs, vous feriez une faveur au Kirin Tor si vous pouviez réduire un peu cette horde d’élémentaires.",
+      "objectives": "Éliminez 8 vestiges en chasse, 8 vestiges saturés et 8 échos de mana dans Dalaran pour l’archimage Modera, qui se tient devant la cité.",
+      "name": "Arcanes affamées"
+     },
+     "npc": 269127,
+     "npc_name": "Image de l'archimage Modera",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Forêt des Pins argentés (Silverpine Forest)",
+     "map_id": 1421,
+     "client": "1.60.1.71139",
+     "first_seen": 1795725066,
+     "last_seen": 1795725085
+    },
+    "complete": {
+     "texts": {
+      "completion": "Merci <nom>, ces progrès aideront à préserver la sécurité de Dalaran."
+     },
+     "npc": 269127,
+     "npc_name": "Image de l'archimage Modera",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Forêt des Pins argentés (Silverpine Forest)",
+     "map_id": null,
+     "client": "1.60.1.71139",
+     "first_seen": 1795882632,
+     "last_seen": 1795882632
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
      "name": "client_cache",
-     "description": "client_cache"
+     "description": "client_cache",
+     "objectives": "capture",
+     "completion": "capture"
     },
     "origins": {
      "name": "client_cache",
-     "description": "client_cache"
+     "description": "client_cache",
+     "objectives": "capture",
+     "completion": "capture"
     },
     "client_cache": 70938
    },
-   "missing": [
-    "objectives"
-   ],
-   "status": "incomplete"
+   "missing": [],
+   "status": "complete"
   },
   "92458": {
    "id": 92458,
@@ -128,7 +198,7 @@
    "objectives": "Collectez le granule arcanique pour l’image de l’archimage Modera, près de la cité de Dalaran.",
    "description": "Quel que soit ce qui a perturbé les lignes telluriques, tout a commencé au sommet de la citadelle Pourpre. Un bruit de tonnerre a retenti des salons du haut, et nous sommes depuis envahis par un pouvoir arcanique vertigineux. Toute notre puissance est redirigée pour maintenir les sorts de protection en place.\n\nNous ne pouvons pas nous permettre de repousser une intervention plus longtemps. Nous avons besoin d’aide.\n\nLe Kirin Tor est occupé à l’intérieur, mais vous aurez toujours besoin d’une approche moins publique pour pénétrer dans la ville. Prenez cette clé et retrouvez-moi dans la citadelle dès que vous aurez réussi à entrer. Nous devons mettre un terme à cette perturbation.",
    "progress": null,
-   "completion": null,
+   "completion": "Je ne sais pas ce que vous avez vu là-haut, <nom>, mais ça n’a aucune importance. Ce qui importe à l’heure actuelle, c’est de contenir ce granule et de mettre un terme à cette folie.\r\n\r\nVous avez accompli votre rôle à merveille. À nous maintenant de nous occuper du reste.",
    "starters": [
     {
      "type": "npc",
@@ -156,18 +226,53 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Quel que soit ce qui a perturbé les lignes telluriques, tout a commencé au sommet de la citadelle Pourpre. Un bruit de tonnerre a retenti des salons du haut, et nous sommes depuis envahis par un pouvoir arcanique vertigineux. Toute notre puissance est redirigée pour maintenir les sorts de protection en place.\r\n\r\nNous ne pouvons pas nous permettre de repousser une intervention plus longtemps. Nous avons besoin d’aide.\r\n\r\nLe Kirin Tor est occupé à l’intérieur, mais vous aurez toujours besoin d’une approche moins publique pour pénétrer dans la ville. Prenez cette clé et retrouvez-moi dans la citadelle dès que vous aurez réussi à entrer. Nous devons mettre un terme à cette perturbation.",
+      "objectives": "Collectez le granule arcanique pour l’image de l’archimage Modera, près de la cité de Dalaran.",
+      "name": "Cœur de la perturbation"
+     },
+     "npc": 269127,
+     "npc_name": "Image de l'archimage Modera",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Forêt des Pins argentés (Silverpine Forest)",
+     "map_id": 1421,
+     "client": "1.60.1.71139",
+     "first_seen": 1795725063,
+     "last_seen": 1795725063
+    },
+    "complete": {
+     "texts": {
+      "completion": "Je ne sais pas ce que vous avez vu là-haut, <nom>, mais ça n’a aucune importance. Ce qui importe à l’heure actuelle, c’est de contenir ce granule et de mettre un terme à cette folie.\r\n\r\nVous avez accompli votre rôle à merveille. À nous maintenant de nous occuper du reste."
+     },
+     "npc": 269127,
+     "npc_name": "Image de l'archimage Modera",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Forêt des Pins argentés (Silverpine Forest)",
+     "map_id": null,
+     "client": "1.60.1.71139",
+     "first_seen": 1795764153,
+     "last_seen": 1795764153
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
      "name": "client_cache",
      "description": "client_cache",
-     "objectives": "client_cache"
+     "objectives": "client_cache",
+     "completion": "capture"
     },
     "origins": {
      "name": "client_cache",
      "description": "client_cache",
-     "objectives": "client_cache"
+     "objectives": "client_cache",
+     "completion": "capture"
     },
     "client_cache": 70938
    },
@@ -180,7 +285,7 @@
    "objectives": "Tuez l’élémentaire de mana pour le grand sorcier Andromath à Hurlevent.",
    "description": "Le Kirin Tor est un allié de longue date de l’Alliance. Avec la destruction de sa ville aux mains de l’archidémon Archimonde, la cité des mages, jadis majestueuse, est désormais recluse et méfiante envers les étrangers.\n\nCes dernières années, ils ont entamé des efforts de reconstruction pour ramener Dalaran à sa gloire d’antan. Toutefois, des rapports indiquent qu’ils ont du mal à contenir une vague d’énergie arcanique incontrôlable.\n\nNous devons les aider à dissiper ces attaques, sous peine de perdre l’un de nos plus puissants alliés.",
    "progress": null,
-   "completion": null,
+   "completion": "Une créature de pur mana ? La force à l’origine de cette perturbation est plus puissante que les rapports initiaux ne le suggéraient.\r\n\r\nVotre aide nous a permis de gagner un temps précieux et a rappelé au Kirin Tor qui sont ses alliés. Beau travail, <nom>.",
    "starters": [
     {
      "type": "npc",
@@ -208,18 +313,53 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Le Kirin Tor est un allié de longue date de l’Alliance. Avec la destruction de sa ville aux mains de l’archidémon Archimonde, la cité des mages, jadis majestueuse, est désormais recluse et méfiante envers les étrangers.\r\n\r\nCes dernières années, ils ont entamé des efforts de reconstruction pour ramener Dalaran à sa gloire d’antan. Toutefois, des rapports indiquent qu’ils ont du mal à contenir une vague d’énergie arcanique incontrôlable.\r\n\r\nNous devons les aider à dissiper ces attaques, sous peine de perdre l’un de nos plus puissants alliés.",
+      "objectives": "Tuez l’élémentaire de mana pour le grand sorcier Andromath à Hurlevent.",
+      "name": "Puissance accablante"
+     },
+     "npc": null,
+     "npc_name": null,
+     "npc_type": "Player",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Hurlevent",
+     "map_id": 1453,
+     "client": "1.60.1.70959",
+     "first_seen": 1794973923,
+     "last_seen": 1794973923
+    },
+    "complete": {
+     "texts": {
+      "completion": "Une créature de pur mana ? La force à l’origine de cette perturbation est plus puissante que les rapports initiaux ne le suggéraient.\r\n\r\nVotre aide nous a permis de gagner un temps précieux et a rappelé au Kirin Tor qui sont ses alliés. Beau travail, <nom>."
+     },
+     "npc": 5694,
+     "npc_name": "Grand sorcier Andromath",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Hurlevent",
+     "map_id": null,
+     "client": "1.60.1.70959",
+     "first_seen": 1794978143,
+     "last_seen": 1794978143
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
      "name": "client_cache",
      "description": "client_cache",
-     "objectives": "client_cache"
+     "objectives": "client_cache",
+     "completion": "capture"
     },
     "origins": {
      "name": "client_cache",
      "description": "client_cache",
-     "objectives": "client_cache"
+     "objectives": "client_cache",
+     "completion": "capture"
     },
     "client_cache": 70938
    },

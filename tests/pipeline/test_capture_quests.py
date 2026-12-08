@@ -136,3 +136,95 @@ def test_wowdata_read_and_import(tmp_path):
     assert saved["7"]["source"]["wowdata"] == "db-test"
     assert saved["8"]["description"] is None
     assert [r["quest"] for r in report["filled"]] == [7]
+
+
+def _qdb():
+    return {"meta": {"version": "1.1.11", "commit": "3544060abc"},
+            "quests": {"900": {"name": "New", "name_fr": "Nouvelle", "starters": {"npc": [42], "object": [], "item": []},
+                               "enders": {"npc": [43], "object": []}, "level": 38, "reqlevel": 36,
+                               "side": "alliance", "zone": 5001},
+                       "901": {"name": "Lost", "starters": {"npc": [], "object": [], "item": [77]},
+                               "enders": {"npc": [], "object": []}, "side": "both", "zone": None}},
+            "npcs": {"42": {"name": "Bob", "name_fr": "Bob", "title_fr": "Fermier", "react": "A", "starts": [900],
+                            "ends": []},
+                     "43": {"name": "Ann", "name_fr": "Anne", "react": "A", "starts": [], "ends": [900]}}}
+
+
+def _setup_unknown(tmp_path, monkeypatch):
+    from pipeline import storage
+    from pipeline.foreverdb import importer
+    data = tmp_path / "data"
+    (data / "zones").mkdir(parents=True)
+    (data / "zones.json").write_text(json.dumps({"zones": {
+        "eastern-kingdoms/riverglades": {"id": 16591, "name": "Rives Claires"},
+        "uncategorized": {"id": 0, "name": "Sans catégorie"}}}), encoding="utf-8")
+    db = tmp_path / "db"
+    db.mkdir()
+    (db / "zones.json").write_text(json.dumps({"zones": {"5001": {"name": "Sub", "parent": 16591}}}), encoding="utf-8")
+    monkeypatch.setattr(storage, "DATA_DIR", data)
+    monkeypatch.setattr(importer, "DATA_DIR", db)
+    return data / "zones"
+
+
+def test_unknown_captured_quest_added_capture_only(tmp_path, monkeypatch):
+    zones = _setup_unknown(tmp_path, monkeypatch)
+    caps = {"quests": {"900": _cap(questID=900, npcSex=3)},
+            "completions": {"900": {"questID": 900, "text": "Bien joué.", "enderID": 43, "enderName": "Anne",
+                                    "enderType": "Creature", "npcSex": 3, "playerName": "Lira", "lastSeen": 11}},
+            }
+    report = capture_quests.import_captures(caps, zones, questiedb=_qdb())
+    assert [r["quest"] for r in report["added"]] == [900]
+    quests = json.loads((zones / "eastern-kingdoms/riverglades/quests.json").read_text(encoding="utf-8"))["quests"]
+    record = quests["900"]
+    assert record["status"] == "capture_only" and record["side"] == "alliance" and record["level"] == 38
+    assert record["name"] == "Une quête" and record["completion"] == "Bien joué."
+    assert [s["id"] for s in record["starters"]] == [42] and [s["id"] for s in record["enders"]] == [43]
+    assert record["source"]["questiedb"] == "questiedb 1.1.11 3544060"
+    assert "Lira" not in json.dumps(quests, ensure_ascii=False)
+    npcs = json.loads((zones / "eastern-kingdoms/riverglades/npcs.json").read_text(encoding="utf-8"))["npcs"]
+    assert npcs["42"]["name"] == "Bob" and npcs["42"]["title"] == "Fermier" and npcs["42"]["sex"]["value"] == "female"
+    assert npcs["43"]["name"] == "Anne" and npcs["43"]["react"] == {"alliance": 1, "horde": None}
+    # a second run finds it in the registry: still capture_only, nothing added
+    again = capture_quests.import_captures(caps, zones, questiedb=_qdb())
+    assert again["added"] == [] and again["unknown"] == []
+    quests = json.loads((zones / "eastern-kingdoms/riverglades/quests.json").read_text(encoding="utf-8"))["quests"]
+    assert quests["900"]["status"] == "capture_only"
+
+
+def test_unknown_quest_without_questiedb_is_only_listed(tmp_path, monkeypatch):
+    zones = _setup_unknown(tmp_path, monkeypatch)
+    caps = {"quests": {"902": _cap(questID=902)}}
+    report = capture_quests.import_captures(caps, zones, questiedb=_qdb())
+    assert report["added"] == [] and report["not_in_questiedb"] == [902]
+    assert not list(zones.glob("**/quests.json"))
+    report = capture_quests.import_captures(caps, zones, questiedb=None)
+    assert report["unknown"] == [902] and report["added"] == []
+
+
+def test_category_of_follows_the_parent_chain():
+    catalog = {"zones": {"a/b": {"id": 10}, "classes/priest": {"id": -262}}}
+    assert capture_quests.category_of(10, catalog) == "a/b"
+    assert capture_quests.category_of(-262, catalog) == "classes/priest"
+    assert capture_quests.category_of(11, catalog, {"11": {"parent": 10}}) == "a/b"
+    assert capture_quests.category_of(12, catalog) == "uncategorized"
+    assert capture_quests.category_of(None, catalog) == "uncategorized"
+
+
+def test_turn_in_only_capture_takes_its_title_then_questiedb(tmp_path, monkeypatch):
+    zones = _setup_unknown(tmp_path, monkeypatch)
+    qdb = _qdb()
+    qdb["quests"]["900"]["objectives_fr"] = ["Parler à Anne."]
+    caps = {"completions": {"900": {"questID": 900, "title": "Titre vu", "text": "Bien joué.", "enderID": 43,
+                                    "enderName": "Anne", "enderType": "Creature", "lastSeen": 11}}}
+    capture_quests.import_captures(caps, zones, questiedb=qdb)
+    path = zones / "eastern-kingdoms/riverglades/quests.json"
+    record = json.loads(path.read_text(encoding="utf-8"))["quests"]["900"]
+    assert record["name"] == "Titre vu" and record["objectives"] == "Parler à Anne."
+    assert record["source"]["texts"] == {"name": "capture", "objectives": "questiedb", "completion": "capture"}
+    assert record["missing"] == ["description"]
+    # the start capture comes later: it replaces QuestieDB's objectives, fills the description
+    caps["quests"] = {"900": _cap(questID=900, objectives="Parler à Anne, vite.")}
+    capture_quests.import_captures(caps, zones, questiedb=qdb)
+    record = json.loads(path.read_text(encoding="utf-8"))["quests"]["900"]
+    assert record["objectives"] == "Parler à Anne, vite." and record["source"]["texts"]["objectives"] == "capture"
+    assert record["missing"] == [] and record["status"] == "capture_only"

@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "eastern-kingdoms/arathi-highlands",
- "zone_id": 45,
- "zone_name": "Hautes-terres d'Arathi",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "eastern-kingdoms/arathi-highlands",
+ "zone_id": 45,
+ "zone_name": "Hautes-terres d'Arathi",
+ "updated_at": "2026-12-08T09:32:55",
  "summary": {
-  "quests": 56,
-  "complete": 49,
-  "incomplete": 7,
+  "quests": 57,
+  "complete": 51,
+  "incomplete": 5,
   "unavailable": 0,
-  "missing_description": 6,
-  "missing_giver": 6,
-  "new_in_forever": 0,
+  "missing_description": 4,
+  "missing_giver": 4,
+  "new_in_forever": 1,
   "gendered": 5
  },
  "quests": {
@@ -54,7 +54,40 @@
    ],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "L'éclat vibre tandis que vous le tenez…\n\nVous ressentez comme un appel, comme si quelqu'un essayait de communiquer, quelqu'un qui avait désespérément besoin de votre aide.\n\nUne vision apparaît dans votre esprit. Une vision des monts Arathi, et d'un cristal brillant saillant de la terre, là-bas.\n\nVous vous sentez attiré par cet endroit.",
+      "objectives": "Trouver le cristal de votre vision.",
+      "name": "Le cristal dans les montagnes"
+     },
+     "npc": null,
+     "npc_name": null,
+     "npc_type": null,
+     "npc_sex": null,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795459466,
+     "last_seen": 1795459466
+    },
+    "complete": {
+     "texts": {
+      "completion": "Ce cristal vibre comme s'il renfermait une force vitale."
+     },
+     "npc": 138492,
+     "npc_name": "Fragments de Myzrael",
+     "npc_type": "GameObject",
+     "npc_sex": null,
+     "player_sex": 2,
+     "zone": "Hautes-terres Arathies",
+     "map_id": null,
+     "client": "1.60.1.71091",
+     "first_seen": 1795622687,
+     "last_seen": 1795622687
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -315,7 +348,40 @@
    ],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Mon nom est Myzrael. Je suis une Princesse de la terre et mes ravisseurs, les géants, m'ont emprisonnée loin sous les hautes-terres d'Arathi. Ces éclats de cristal sont le seul moyen dont je dispose pour communiquer avec le monde de la surface.\n\nPar pitié, aidez-moi. Les alliés des géants, les kobolds Sèches-moustaches, possèdent un de ces éclats à la gorge des Sèches-moustaches, à l'est. Pour l'activer, vous devez collecter des Poussières de Myzrael sur les kobolds, puis les y appliquer.\n\nJe vous en supplie, <nom>, venez à mon secours !",
+      "objectives": "Collecter 12 Poussières de Myzrael, puis les répandre sur les Eclats iridescents, à la gorge des Sèches-moustaches.",
+      "name": "La Princesse emprisonnée"
+     },
+     "npc": 138492,
+     "npc_name": "Fragments de Myzrael",
+     "npc_type": "GameObject",
+     "npc_sex": null,
+     "player_sex": 2,
+     "zone": "Hautes-terres Arathies",
+     "map_id": 1417,
+     "client": "1.60.1.71091",
+     "first_seen": 1795622689,
+     "last_seen": 1795622689
+    },
+    "complete": {
+     "texts": {
+      "completion": "Ah ! Vous avez activé ces éclats.\n\nDéjà, je me sens plus moi-même !\n\nMais hélas je suis loin d'être libre !…"
+     },
+     "npc": 2701,
+     "npc_name": "Fragments iridescents",
+     "npc_type": "GameObject",
+     "npc_sex": null,
+     "player_sex": 2,
+     "zone": "Hautes-terres Arathies",
+     "map_id": null,
+     "client": "1.60.1.71091",
+     "first_seen": 1795625559,
+     "last_seen": 1795625559
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -590,7 +656,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Quatre Pierres de lien sont dispersées à travers tout Arathi. Ces pierres me retiennent prisonnière sous la terre.\n\nPour me libérer vous devez ouvrir la plus puissante : la Pierre de lien intérieure. Et pour cela, vous devez rassembler les clés des trois autres.\n\nCes pierres sont sous la surveillance de gardiens, mais si vous agissez intelligemment, ou si vous avez de la chance, vous pouvez trouver un moyen de les bannir.",
+      "objectives": "Collecter la Clé ardente, la Clé armoriée et la Clé de tonnerre aux lieux suivants : la Pierre de lien occidentale, la Pierre de lien orientale et la Pierre de lien extérieure.\n\nLes apporter à la Pierre de lien intérieure.",
+      "name": "Les pierres de lien"
+     },
+     "npc": 2701,
+     "npc_name": "Fragments iridescents",
+     "npc_type": "GameObject",
+     "npc_sex": null,
+     "player_sex": 2,
+     "zone": "Hautes-terres Arathies",
+     "map_id": 1417,
+     "client": "1.60.1.71091",
+     "first_seen": 1795625561,
+     "last_seen": 1795625561
+    },
+    "complete": {
+     "texts": {
+      "completion": "<Myzrael parle à travers la pierre.>\n\nVous l'avez fait ! Vous avez ouvert les Pierres de lien ! Je sens mes entraves se relâcher et je sais que je serai bientôt libre.\n\nVous êtes un noble <classe>, <nom>. Mon sauveur !"
+     },
+     "npc": 2702,
+     "npc_name": "Pierre de Lien Intérieure",
+     "npc_type": "GameObject",
+     "npc_sex": null,
+     "player_sex": 2,
+     "zone": "Hautes-terres Arathies",
+     "map_id": null,
+     "client": "1.60.1.71139",
+     "first_seen": 1795855433,
+     "last_seen": 1795855433
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -647,7 +746,25 @@
    ],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Ouvrir les Pierres de lien a relâché l'étreinte de mes fers, mais quelque chose me retient toujours captive. C'est la Pierre cruciale que vous voyez parmi ce cercle de pierres. Et sa clé est détenue par l'un de mes geôliers, le Gardien de pierres Fozruk.\n\nVous devez prendre cette clé, que les Gardiens de pierres appellent le Bâtonnet de l'ordre, à Fozruk, et l'utiliser pour ouvrir la Pierre cruciale.\n\n<nom>, vous avez déjà tellement fait pour me venir en aide. Encore un peu... et ma gratitude fera trembler les fondations même de la terre !",
+      "objectives": "Trouver et tuer Fozruk. Apporter le Bâtonnet de l'ordre à la Pierre cruciale dans les hautes-terres d'Arathi.",
+      "name": "La Pierre cruciale"
+     },
+     "npc": 2702,
+     "npc_name": "Pierre de Lien Intérieure",
+     "npc_type": "GameObject",
+     "npc_sex": null,
+     "player_sex": 2,
+     "zone": "Hautes-terres Arathies",
+     "map_id": 1417,
+     "client": "1.60.1.71139",
+     "first_seen": 1795855434,
+     "last_seen": 1795855434
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -1870,7 +1987,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Nous avons combattu pour Stromgarde, et nous avons perdu. Les ogres, le Syndicat et nous, avons divisé notre grande cité et chaque faction s'est battue contre les autres.\n\nMais nos forces s'épuisent tandis que celles de nos ennemis se renforcent.\n\nIl nous faut l'aide de la ville d’Austrivage, mais l'approvisionnement reste difficile, car le Syndicat contrôle le territoire entre les deux cités.\n\nAllez au camp du Syndicat situé au manoir de Nordclos et tuez les occupants. Peut-être qu'ensuite, plus de caravanes de ravitaillement arriveront à destination.",
+      "objectives": "Tuer 10 Malandrins du Syndicat et 6 Mercenaires du Syndicat.\n\nRetourner ensuite alors le capitaine Nials au refuge de l'Ornière.",
+      "name": "Le manoir de Nordclos"
+     },
+     "npc": 2700,
+     "npc_name": "Capitaine Nials",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Hautes-terres Arathies",
+     "map_id": 1417,
+     "client": "1.60.1.71037",
+     "first_seen": 1795242003,
+     "last_seen": 1795242003
+    },
+    "complete": {
+     "texts": {
+      "completion": "Très bien, <nom>. Avec la mort de ces hommes du Syndicat, nous recevrons plus facilement l’approvisionnement en provenance d’Austrivage.\n\nL'espoir perdure."
+     },
+     "npc": 2700,
+     "npc_name": "Capitaine Nials",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Hautes-terres Arathies",
+     "map_id": null,
+     "client": "1.60.1.71139",
+     "first_seen": 1795870131,
+     "last_seen": 1795870131
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -1925,7 +2075,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Le Syndicat de Stromgarde est actuellement en guerre contre la milice. Pour inciter la populace à nous affronter aussi, ils ont mis à prix la tête de nos soldats, et donnent de l'or à tous ceux qui apportent un insigne de Stromgarde pris sur un soldat mort.\n\nNous voulons récupérer ces insignes. Nous ne pouvons tolérer que ces manants gardent des trophées de nos braves soldats tombés sur le champ de bataille !\n\nAllez dans la zone contrôlée par le Syndicat et récupérez les insignes.",
+      "objectives": "Rapporter les Insignes de Stromgarde au capitaine Nials au Refuge de l'Ornière.",
+      "name": "Les insignes de Stromgarde"
+     },
+     "npc": 2700,
+     "npc_name": "Capitaine Nials",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Hautes-terres Arathies",
+     "map_id": 1417,
+     "client": "1.60.1.71139",
+     "first_seen": 1795870133,
+     "last_seen": 1795870133
+    },
+    "complete": {
+     "texts": {
+      "completion": "Merci, <nom>. Nous allons informer les familles de ces soldats qu'ils sont morts au champ de bataille.\n\nCela va leur causer énormément de chagrin, mais il vaut mieux savoir que de rester dans le doute."
+     },
+     "npc": 2700,
+     "npc_name": "Capitaine Nials",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Hautes-terres Arathies",
+     "map_id": null,
+     "client": "1.60.1.71139",
+     "first_seen": 1795876069,
+     "last_seen": 1795876069
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -1980,7 +2163,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "La tête de Marez Cowl a été mise à prix. La dernière fois que cette conseillère de haut niveau du Syndicat a été aperçue, c'était dans la zone de Stromgarde contrôlée par le Syndicat.\n\nLa prime peut être réclamée au capitaine Nials.\n\nAttention: Marez est une démoniste rusée et très adroite, et il est de notoriété publique qu'elle fricote avec les démons. Débusquez-la avec une extrême prudence.",
+      "objectives": "Apporter la tête de Marez au capitaine Nials, au Refuge de l'Ornière.",
+      "name": "On recherche : Marez Capuche"
+     },
+     "npc": 2713,
+     "npc_name": "Tableau des recherches",
+     "npc_type": "GameObject",
+     "npc_sex": null,
+     "player_sex": 2,
+     "zone": "Hautes-terres Arathies",
+     "map_id": 1417,
+     "client": "1.60.1.71037",
+     "first_seen": 1795241994,
+     "last_seen": 1795241994
+    },
+    "complete": {
+     "texts": {
+      "completion": "Avez-vous tué Marez Cowl ? Très bien, <nom>. Vraiment formidable !\n\nMarez était une menace pour les défenseurs de Stromgarde. Une rumeur disait même qu'elle était l'émissaire d'une autre force auprès du Syndicat. Nous sommes heureux qu'elle ne puisse plus utiliser ses pouvoirs contre nous."
+     },
+     "npc": 2700,
+     "npc_name": "Capitaine Nials",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Hautes-terres Arathies",
+     "map_id": null,
+     "client": "1.60.1.71139",
+     "first_seen": 1795876080,
+     "last_seen": 1795876080
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -2035,7 +2251,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "La milice de Stromgarde a mis à prix les têtes du seigneur Falconcrest et de son garde du corps Otto. Falconcrest dirige les forces du Syndicat dans les hautes-terres d'Arathi, et sa mort sèmerait le chaos dans ces forces.\n\nSon garde du corps Otto, bien qu'il ne constitue pas une cible stratégique, est un adversaire puissant et il a déjà tué nombre de nos défenseurs.\n\nIl faut aller voir le capitaine Nials pour récolter les primes.",
+      "objectives": "Apporter les Têtes de Falconcrest et d'Otto au capitaine Nials au Refuge de l'Ornière.",
+      "name": "ON RECHERCHE : Otto et Lépervier"
+     },
+     "npc": 2713,
+     "npc_name": "Tableau des recherches",
+     "npc_type": "GameObject",
+     "npc_sex": null,
+     "player_sex": 2,
+     "zone": "Hautes-terres Arathies",
+     "map_id": 1417,
+     "client": "1.60.1.71037",
+     "first_seen": 1795241996,
+     "last_seen": 1795870137
+    },
+    "complete": {
+     "texts": {
+      "completion": "Falconcrest et Otto ? Splendide !\n\nVoilà la récompense, <nom>. Et je suis heureux de la payer."
+     },
+     "npc": 2700,
+     "npc_name": "Capitaine Nials",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Hautes-terres Arathies",
+     "map_id": null,
+     "client": "1.60.1.71139",
+     "first_seen": 1795876096,
+     "last_seen": 1795876096
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -2204,7 +2453,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "L’archimage Malin nous a envoyés, Skuerto et moi, collecter des ingrédients. Maintenant que vous êtes là, je sais que je n’aurai pas de problèmes pour trouver ces objets.\n\nJ’ai besoin des objets suivants : des défenses de Witherbark, des bourses-médecine Witherbark et un couteau de chasseur d'ombre.\n\nPourriez-vous me rapporter ces objets ? Les Witherbark vivent au sud-est d’Arathi.",
+      "objectives": "Trouver 10 Défenses de Witherbark, 4 Bourses-médecine Witherbark et un Couteau de Chasseur d'ombre pour l'Apprenti Kryten au Refuge de l'Ornière.",
+      "name": "Valoir son poids en or"
+     },
+     "npc": 2788,
+     "npc_name": "Apprenti Kryten",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Hautes-terres Arathies",
+     "map_id": 1417,
+     "client": "1.60.1.71037",
+     "first_seen": 1795241990,
+     "last_seen": 1795241990
+    },
+    "complete": {
+     "texts": {
+      "completion": "Incroyable ! Je comprends pourquoi Malin vous a fait venir – bon boulot !\n\nA ce rythme, Skuerto et moi reviendrons à Hurlevent dans très peu de temps.\n\nJe crois que mon ami nain est revenu de sa reconnaissance du Hall Rochepoing ; allez lui parler.\n\nJe pense qu'il a dû avoir une échauffourée avec quelques ogres. Mais ne lui en parlez pas, il est très susceptible quant à ses compétences d'éclaireur, il déteste les critiques à ce propos."
+     },
+     "npc": 2788,
+     "npc_name": "Apprenti Kryten",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Hautes-terres Arathies",
+     "map_id": null,
+     "client": "1.60.1.71139",
+     "first_seen": 1795870142,
+     "last_seen": 1795870142
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -2261,7 +2543,25 @@
    ],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Hé <nom> ! Désolé d'avoir été un peu bref, la dernière fois j'étais pris de court... euh, non ce n'est pas un jeu de mots.\n\nJ'ai découvert où le premier objet de Trelane a échoué : c'est Kor'gresh qui l'a au Hall Rochepoing. Pendant que j'y suis : il jette des éclairs de glace sur ses troupes pour qu'elles gardent leur position, ce qui prouve qu'il n'est pas loin de maîtriser tous les pouvoirs de l'objet.\n\nVous trouverez le Hall Rochepoing au sud d'ici puis à l'est du viaduc de Thandol. Trouvez cet ogre et ramenez-moi la baguette.\n\nPendant que vous serez en chemin, je vais voir ce que je peux faire pour Stromgarde.",
+      "objectives": "Trouver la Baguette d'invocation de Trelane et revenir voir Skuerto au Refuge de l'Ornière.",
+      "name": "La baguette au poing"
+     },
+     "npc": 2789,
+     "npc_name": "Skuerto",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Hautes-terres Arathies",
+     "map_id": 1417,
+     "client": "1.60.1.71139",
+     "first_seen": 1795870148,
+     "last_seen": 1795870148
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -2905,13 +3205,25 @@
   },
   "92867": {
    "id": 92867,
-   "name": null,
-   "objectives": null,
-   "description": null,
+   "name": "Une position à tenir",
+   "objectives": "Éliminez les Rochepoings, le Syndicat et les Fânécorces qui se sont introduits dans le donjon de Stromgarde, puis retournez auprès du paysagiste Lomar.",
+   "description": "Notre héritage se perd peut-être, mais nous n’avons pas perdu tout espoir. Nous avons d’autres ressources en réserve, et elles doivent rester cachées pour leur propre protection.\r\n\r\nNombreux sont ceux qui soutiennent les efforts de préservation de nos dernières sculptures et de nos lieux de sépulture sacrés. La racaille qui a pris possession de notre ancien royaume n’a pas la moindre idée de la vengeance qui s’abattra bientôt sur elle.\r\n\r\nRepoussez les Rochepoings et le Syndicat. Ils doivent comprendre que Stromgarde ne se résume pas à un poing, un aigle et des pierres.",
    "progress": null,
-   "completion": null,
-   "starters": [],
-   "enders": [],
+   "completion": "Voilà un début prometteur. Que leur sang nourrisse cette terre ravagée par la guerre, tandis que nous préparons la suite. Le temps finira par rendre ce qu’il nous a pris.\r\n\r\nPrenez ces vestiges de Stromgarde. Vous avez mérité bien plus que de simples paroles de reconnaissance.",
+   "starters": [
+    {
+     "type": "npc",
+     "id": 219,
+     "name": "Paysagiste Lomar"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 219,
+     "name": "Paysagiste Lomar"
+    }
+   ],
    "zone_id": 45,
    "level": 39,
    "reqlevel": 32,
@@ -2925,28 +3237,72 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Notre héritage se perd peut-être, mais nous n’avons pas perdu tout espoir. Nous avons d’autres ressources en réserve, et elles doivent rester cachées pour leur propre protection.\r\n\r\nNombreux sont ceux qui soutiennent les efforts de préservation de nos dernières sculptures et de nos lieux de sépulture sacrés. La racaille qui a pris possession de notre ancien royaume n’a pas la moindre idée de la vengeance qui s’abattra bientôt sur elle.\r\n\r\nRepoussez les Rochepoings et le Syndicat. Ils doivent comprendre que Stromgarde ne se résume pas à un poing, un aigle et des pierres.",
+      "objectives": "Éliminez les Rochepoings, le Syndicat et les Fânécorces qui se sont introduits dans le donjon de Stromgarde, puis retournez auprès du paysagiste Lomar.",
+      "name": "Une position à tenir"
+     },
+     "npc": 219,
+     "npc_name": "Paysagiste Lomar",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Hautes-terres Arathies",
+     "map_id": 1417,
+     "client": "1.60.1.71139",
+     "first_seen": 1795870958,
+     "last_seen": 1795870958
+    },
+    "complete": {
+     "texts": {
+      "completion": "Voilà un début prometteur. Que leur sang nourrisse cette terre ravagée par la guerre, tandis que nous préparons la suite. Le temps finira par rendre ce qu’il nous a pris.\r\n\r\nPrenez ces vestiges de Stromgarde. Vous avez mérité bien plus que de simples paroles de reconnaissance."
+     },
+     "npc": 219,
+     "npc_name": "Paysagiste Lomar",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Hautes-terres Arathies",
+     "map_id": null,
+     "client": "1.60.1.71139",
+     "first_seen": 1795874699,
+     "last_seen": 1795874699
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
-    "texts": {},
-    "origins": {}
+    "texts": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture",
+     "completion": "capture"
+    },
+    "origins": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture",
+     "completion": "capture"
+    }
    },
-   "missing": [
-    "name",
-    "objectives",
-    "description",
-    "giver"
-   ],
-   "status": "incomplete"
+   "missing": [],
+   "status": "complete"
   },
   "92872": {
    "id": 92872,
-   "name": null,
+   "name": "Les pas du devoir",
    "objectives": "Objet fourni :",
    "description": "Lors de l'achèvement de cette quête vous gagnerez :\n\nVérifiez si vous l'avez déjà terminé en tapant :",
    "progress": null,
    "completion": null,
-   "starters": [],
+   "starters": [
+    {
+     "type": "npc",
+     "id": 2782,
+     "name": "Conservateur Alaric"
+    }
+   ],
    "enders": [],
    "zone_id": 45,
    "level": 38,
@@ -2961,24 +3317,110 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Nous veillons éternellement sur ce tombeau ainsi que sur le savoir des rites funéraires destinés à honorer ces âmes tombées au combat.\r\n\r\nAprès être descendu trois niveaux sous terre, vous esquissez vos premiers pas vers un retour au monde baigné par la lumière du soleil, accompagné d’une sagesse sacrée.\r\n\r\nÀ chaque saison, nous prélevons une partie de la poussière de ce tombeau pour la disperser dans les océans d’Azeroth. Un geste symbolique qui perpétue le cycle du renouveau.\r\n\r\nPrenez cette petite sacoche. Rendez-vous sur les falaises derrière le donjon de Stromgarde et jetez-la dans la mer.",
+      "objectives": "Jetez la bourse de poussière tombale dans la Grande mer, puis retournez auprès du conservateur Alaric dans la crypte du donjon de Stromgarde.",
+      "name": "Les pas du devoir"
+     },
+     "npc": 2782,
+     "npc_name": "Conservateur Alaric",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Crypte",
+     "map_id": 1417,
+     "client": "1.60.1.71139",
+     "first_seen": 1795870985,
+     "last_seen": 1795871011
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
      "description": "wowdata",
-     "objectives": "wowdata"
+     "objectives": "wowdata",
+     "name": "capture"
     },
     "origins": {
      "description": "wowdata",
-     "objectives": "wowdata"
+     "objectives": "wowdata",
+     "name": "capture"
     },
     "wowdata": "db-1ef9f3cb9a92"
    },
-   "missing": [
-    "name",
-    "giver"
+   "missing": [],
+   "status": "complete"
+  },
+  "95315": {
+   "id": 95315,
+   "name": "Le rapport des rives Claires",
+   "objectives": "Apportez la correspondance du capitaine Nials à Demar Brant au donjon de Fort-Lointain, le long de la côte sud-est des rives Claires.",
+   "description": "Le rapport de l’un de nos éclaireurs suggère qu’un vaste contingent d’adversaires s’amasse loin au sud, bien au-delà des Paluns.\r\n\r\nPlus étrange encore, il semblerait qu’une colonie de l’Alliance s’y trouve. Fort-Lointain ? Ce nom ne m’est pas inconnu.\r\n\r\nNe prenons pas plus de retard. Mieux vaut entamer la conversation avant qu’il ne soit trop tard. Nous avons déjà bien assez de pain sur la planche ici.\r\n\r\nEmportez cette correspondance et remettez-la à quiconque prétend diriger ce détachement.",
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 2700,
+     "name": "Capitaine Nials"
+    }
    ],
-   "status": "incomplete"
+   "enders": [
+    {
+     "type": "npc",
+     "id": 257558,
+     "name": "Demar Brant"
+    }
+   ],
+   "zone_id": 45,
+   "level": 38,
+   "reqlevel": 36,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Le rapport de l’un de nos éclaireurs suggère qu’un vaste contingent d’adversaires s’amasse loin au sud, bien au-delà des Paluns.\r\n\r\nPlus étrange encore, il semblerait qu’une colonie de l’Alliance s’y trouve. Fort-Lointain ? Ce nom ne m’est pas inconnu.\r\n\r\nNe prenons pas plus de retard. Mieux vaut entamer la conversation avant qu’il ne soit trop tard. Nous avons déjà bien assez de pain sur la planche ici.\r\n\r\nEmportez cette correspondance et remettez-la à quiconque prétend diriger ce détachement.",
+      "objectives": "Apportez la correspondance du capitaine Nials à Demar Brant au donjon de Fort-Lointain, le long de la côte sud-est des rives Claires.",
+      "name": "Le rapport des rives Claires"
+     },
+     "npc": 2700,
+     "npc_name": "Capitaine Nials",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Hautes-terres Arathies",
+     "map_id": 1417,
+     "client": "1.60.1.71091",
+     "first_seen": 1795621508,
+     "last_seen": 1795621508
+    }
+   },
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture"
+    },
+    "origins": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture"
+    }
+   },
+   "status": "capture_only",
+   "missing": []
   },
   "97539": {
    "id": 97539,

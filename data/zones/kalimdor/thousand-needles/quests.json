@@ -3664,11 +3664,11 @@
   },
   "98155": {
    "id": 98155,
-   "name": null,
-   "objectives": null,
-   "description": null,
+   "name": "Fourrures pestepoil immaculées",
+   "objectives": "Apportez 5 fourrures pestepoil immaculées à Kristy Grant.",
+   "description": "Le pelage des hyènes pestepoil des Mille pointes est sans pareil. De tous mes voyages, je n’ai jamais vu une fourrure aux couleurs plus éclatantes !\r\n\r\nJe souhaite envoyer des fourrures à mes sœurs, à Hurlevent, car je suis convaincue qu’elles en feraient quelque chose d’exceptionnel.\r\n\r\nJe n’ai jamais appris à me battre, alors si vous pouviez me rapporter quelques fourrures pestepoil, je vous en serais infiniment reconnaissante.",
    "progress": null,
-   "completion": null,
+   "completion": "Merci, <nom> ! Ces peaux sont en parfait état. J’imagine qu’il n’a pas été aisé d’en obtenir autant, et vos efforts méritent toute ma gratitude.",
    "starters": [
     {
      "type": "npc",
@@ -3696,27 +3696,72 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Le pelage des hyènes pestepoil des Mille pointes est sans pareil. De tous mes voyages, je n’ai jamais vu une fourrure aux couleurs plus éclatantes !\r\n\r\nJe souhaite envoyer des fourrures à mes sœurs, à Hurlevent, car je suis convaincue qu’elles en feraient quelque chose d’exceptionnel.\r\n\r\nJe n’ai jamais appris à me battre, alors si vous pouviez me rapporter quelques fourrures pestepoil, je vous en serais infiniment reconnaissante.",
+      "objectives": "Apportez 5 fourrures pestepoil immaculées à Kristy Grant.",
+      "name": "Fourrures pestepoil immaculées"
+     },
+     "npc": 11826,
+     "npc_name": "Kristy Grant",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Feralas",
+     "map_id": 1444,
+     "client": "1.60.1.70938",
+     "first_seen": 1794896312,
+     "last_seen": 1794896312
+    },
+    "complete": {
+     "texts": {
+      "completion": "Merci, <nom> ! Ces peaux sont en parfait état. J’imagine qu’il n’a pas été aisé d’en obtenir autant, et vos efforts méritent toute ma gratitude."
+     },
+     "npc": 11826,
+     "npc_name": "Kristy Grant",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Feralas",
+     "map_id": null,
+     "client": "1.60.1.71037",
+     "first_seen": 1795378930,
+     "last_seen": 1795378930
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
-    "texts": {},
-    "origins": {}
+    "texts": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture",
+     "completion": "capture"
+    },
+    "origins": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture",
+     "completion": "capture"
+    }
    },
-   "missing": [
-    "name",
-    "objectives",
-    "description"
-   ],
-   "status": "incomplete"
+   "missing": [],
+   "status": "complete"
   },
   "98156": {
    "id": 98156,
-   "name": null,
-   "objectives": null,
-   "description": null,
+   "name": "Paquet de fourrures immaculées",
+   "objectives": "Rapportez le paquet de fourrures immaculées à Kimberly Grant.",
+   "description": "<nom>, vous m’avez déjà rendu tant de services que je déteste vous demander une nouvelle faveur. Il me faudra encore du temps avant de pouvoir rentrer à Hurlevent. Je me demandais si vous accepteriez de remettre ces fourrures à mes sœurs à ma place.\r\n\r\nJe suis certaine que vous serez de retour là-bas bien avant moi. Veuillez apporter ces fourrures à mes sœurs, Kelly et Kimberly, à Hurlevent. Vous les trouverez généralement dans le parc.",
    "progress": null,
-   "completion": null,
-   "starters": [],
+   "completion": "Ça vient de notre sœur ? Cela faisait un moment que nous étions sans nouvelles d’elle. J’espère qu’elle se porte bien.\r\n\r\nOh, ces fourrures ont un poil d’une si belle couleur ! Kelly et moi saurons en faire bon usage.\r\n\r\nMerci d’avoir fait tout ce chemin. Cela nous rassure de savoir que Kristy va bien et qu’elle pense toujours à nous.",
+   "starters": [
+    {
+     "type": "npc",
+     "id": 11826,
+     "name": "Kristy Grant"
+    }
+   ],
    "enders": [
     {
      "type": "npc",
@@ -3734,22 +3779,62 @@
     "status": null,
     "patch": null
    },
-   "placeholders": [],
+   "placeholders": [
+    "nom"
+   ],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "<nom>, vous m’avez déjà rendu tant de services que je déteste vous demander une nouvelle faveur. Il me faudra encore du temps avant de pouvoir rentrer à Hurlevent. Je me demandais si vous accepteriez de remettre ces fourrures à mes sœurs à ma place.\r\n\r\nJe suis certaine que vous serez de retour là-bas bien avant moi. Veuillez apporter ces fourrures à mes sœurs, Kelly et Kimberly, à Hurlevent. Vous les trouverez généralement dans le parc.",
+      "objectives": "Rapportez le paquet de fourrures immaculées à Kimberly Grant.",
+      "name": "Paquet de fourrures immaculées"
+     },
+     "npc": 11826,
+     "npc_name": "Kristy Grant",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Feralas",
+     "map_id": 1444,
+     "client": "1.60.1.71037",
+     "first_seen": 1795378931,
+     "last_seen": 1795378931
+    },
+    "complete": {
+     "texts": {
+      "completion": "Ça vient de notre sœur ? Cela faisait un moment que nous étions sans nouvelles d’elle. J’espère qu’elle se porte bien.\r\n\r\nOh, ces fourrures ont un poil d’une si belle couleur ! Kelly et moi saurons en faire bon usage.\r\n\r\nMerci d’avoir fait tout ce chemin. Cela nous rassure de savoir que Kristy va bien et qu’elle pense toujours à nous."
+     },
+     "npc": 11827,
+     "npc_name": "Kimberly Grant",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Hurlevent",
+     "map_id": null,
+     "client": "1.60.1.71037",
+     "first_seen": 1795381150,
+     "last_seen": 1795381150
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
-    "texts": {},
-    "origins": {}
+    "texts": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture",
+     "completion": "capture"
+    },
+    "origins": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture",
+     "completion": "capture"
+    }
    },
-   "missing": [
-    "name",
-    "objectives",
-    "description",
-    "giver"
-   ],
-   "status": "incomplete"
+   "missing": [],
+   "status": "complete"
   }
  }
 }

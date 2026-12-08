@@ -1,21 +1,21 @@
 {
  "schema": 1,
- "zone": "uncategorized",
- "zone_id": -2,
- "zone_name": "Non classés",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "uncategorized",
+ "zone_id": -2,
+ "zone_name": "Non classés",
+ "updated_at": "2026-12-08T09:32:55",
  "summary": {
-  "quests": 540,
-  "complete": 283,
-  "incomplete": 257,
+  "quests": 542,
+  "complete": 286,
+  "incomplete": 254,
   "unavailable": 0,
-  "missing_description": 248,
+  "missing_description": 152,
   "missing_giver": 108,
-  "new_in_forever": 220,
-  "gendered": 73
+  "new_in_forever": 222,
+  "gendered": 76
  },
  "quests": {
   "73": {
@@ -911,7 +911,23 @@
     "http": 200,
     "fetched_at": "2026-10-05T21:12:38"
    },
-   "capture": null,
+   "capture": {
+    "complete": {
+     "texts": {
+      "completion": "Voici votre armure, <nom>. Elle résistera au plus dur des coups ou je ne m'appelle pas Furen Longbeard !\n\nEt je dois vous remercier. J'ai beaucoup appris en travaillant les matériaux que vous m'avez apportés. Je pense que je ferai une autre découverte capitale un de ces jours !\n\nJe vais transmettre ce que j'ai appris aux autres forgerons de l'Alliance.\n\nJe leur dirai que vous m'avez été d'une grande aide, et peut-être qu'ils vous récompenseront."
+     },
+     "npc": 5413,
+     "npc_name": "Furen Longbeard",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Hurlevent",
+     "map_id": null,
+     "client": "1.60.1.71037",
+     "first_seen": 1795380605,
+     "last_seen": 1795380605
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -16412,7 +16428,7 @@
      "map_id": null,
      "client": "1.60.1.70938",
      "first_seen": 1794769111,
-     "last_seen": 1794769111
+     "last_seen": 1796019890
     }
    },
    "source": {
@@ -25502,6 +25518,75 @@
     }
    }
   },
+  "96771": {
+   "id": 96771,
+   "name": "La vengeance des Bien-nés",
+   "objectives": "Rendez-vous au bastion Krol’dok et terrassez Zalfan Lunombre.",
+   "description": "Dans la région nommée les rives Claires, au sud-est, se trouve un lieu appelé le bastion Krol’dok. Un Bien-né du nom de Zalfan Lunombre y a été aperçu, en compagnie du Marteau du crépuscule.\r\n\r\nSi vous débarrassez le monde de ce crétin à ma place, je vous paierai grassement. Il fait honte à la fière lignée des Bien-nés en frayant avec des fanatiques et en mettant à leur service un savoir arcanique volé. Nous sommes déjà si peu, inutile qu’une vermine pareille vienne traîner notre nom dans la boue.",
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 268425,
+     "name": "Ranath Foulenuit"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 268425,
+     "name": "Ranath Foulenuit"
+    }
+   ],
+   "zone_id": -2,
+   "level": 45,
+   "reqlevel": 37,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Dans la région nommée les rives Claires, au sud-est, se trouve un lieu appelé le bastion Krol’dok. Un Bien-né du nom de Zalfan Lunombre y a été aperçu, en compagnie du Marteau du crépuscule.\r\n\r\nSi vous débarrassez le monde de ce crétin à ma place, je vous paierai grassement. Il fait honte à la fière lignée des Bien-nés en frayant avec des fanatiques et en mettant à leur service un savoir arcanique volé. Nous sommes déjà si peu, inutile qu’une vermine pareille vienne traîner notre nom dans la boue.",
+      "objectives": "Rendez-vous au bastion Krol’dok et terrassez Zalfan Lunombre.",
+      "name": "La vengeance des Bien-nés"
+     },
+     "npc": 268425,
+     "npc_name": "Ranath Foulenuit",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Cité de Dalaran",
+     "map_id": 1416,
+     "client": "1.60.1.71139",
+     "first_seen": 1795782879,
+     "last_seen": 1795782879
+    }
+   },
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture"
+    },
+    "origins": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture"
+    }
+   },
+   "status": "capture_only",
+   "missing": []
+  },
   "96774": {
    "id": 96774,
    "name": null,
@@ -25551,6 +25636,75 @@
     "description"
    ],
    "status": "incomplete"
+  },
+  "97130": {
+   "id": 97130,
+   "name": "Les secrets des anciens Gurubashi",
+   "objectives": "Récupérez une idole antique des Gurubashi dans la cité Submergée.",
+   "description": "Lan’dalock et moi nous sommes entretenus d’une découverte récente dans les mers du Sud : une ruine antique des Gurubashi est soudainement apparue au large de la vallée de Strangleronce.\r\n\r\nUn tel site revêt une importance archéologique considérable. Nous souhaiterions vivement obtenir l’une des idoles que certains féticheurs des anciens Gurubashi utilisaient comme focalisateur de rituel pour leur magie du sang.\r\n\r\nPénétrez dans cette « cité Submergée » et rapportez-nous l’une de ces idoles.",
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 31439,
+     "name": "Archimage Timear"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 31439,
+     "name": "Archimage Timear"
+    }
+   ],
+   "zone_id": -2,
+   "level": 40,
+   "reqlevel": 34,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Lan’dalock et moi nous sommes entretenus d’une découverte récente dans les mers du Sud : une ruine antique des Gurubashi est soudainement apparue au large de la vallée de Strangleronce.\r\n\r\nUn tel site revêt une importance archéologique considérable. Nous souhaiterions vivement obtenir l’une des idoles que certains féticheurs des anciens Gurubashi utilisaient comme focalisateur de rituel pour leur magie du sang.\r\n\r\nPénétrez dans cette « cité Submergée » et rapportez-nous l’une de ces idoles.",
+      "objectives": "Récupérez une idole antique des Gurubashi dans la cité Submergée.",
+      "name": "Les secrets des anciens Gurubashi"
+     },
+     "npc": 31439,
+     "npc_name": "Archimage Timear",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Cité de Dalaran",
+     "map_id": 1416,
+     "client": "1.60.1.71139",
+     "first_seen": 1795782744,
+     "last_seen": 1795782927
+    }
+   },
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture"
+    },
+    "origins": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture"
+    }
+   },
+   "status": "capture_only",
+   "missing": []
   },
   "97583": {
    "id": 97583,

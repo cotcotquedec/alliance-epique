@@ -174,6 +174,20 @@ Puis la boucle texte (fiches, scripts) et les boucles audio.
 .venv/bin/python -m pipeline.captures quests ".../_forever_/WTF/Account/<compte>/SavedVariables/ForeverSpeech.lua" --dry-run
 ```
 
+**Les quêtes que seule une capture connaît** (2026-12-08) : une quête capturée qu'aucun registre ne tient (nouvelle dans
+Forever, absente de la Forever Database) est ajoutée, statut `capture_only`, si l'addon **QuestieDB** du jeu la
+connaît. Sa base (même origine que la Forever Database, en plus récent ; GPL-3.0 pour ses contributeurs listés, le
+reste sous la licence de Questie : usage personnel, rien de redistribué, §3 de CLAUDE.md) est exportée en JSON dans
+`.data/questiedb/` (jamais versionnée) par `node tools/questiedb.ts`. Elle donne la catégorie (zone QuestieDB, puis la
+chaîne des zones parentes de la base, sinon `uncategorized`), les PNJ donneurs et de rendu, les niveaux et le côté,
+jamais de description. Les textes viennent de la capture ; à défaut, le nom et les objectifs du journal de quêtes de
+QuestieDB (canal `questiedb`, remplacés par la capture suivante). Un PNJ orateur absent de la catégorie reçoit une
+fiche minimale (nom, titre, côté, sexe vu en jeu ; ni modèle 3D, ni voix du jeu). Faire l'export avant l'import :
+
+```bash
+node tools/questiedb.ts
+```
+
 **Le cache du client** (2026-11-16) : le jeu garde la réponse du serveur pour chaque quête qu'il a consultée (journal,
 suivi, liens), même sans capture de l'addon : titre, texte de début et objectifs, bruts (marqueurs `$B`, `$N`, `$G`
 gardés, donc les variantes m/f restent possibles), jamais le texte de fin. Mêmes règles que les captures (canal et

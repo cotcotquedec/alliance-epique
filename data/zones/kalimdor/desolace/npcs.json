@@ -1,21 +1,21 @@
 {
  "schema": 1,
- "zone": "kalimdor/desolace",
- "zone_id": 405,
- "zone_name": "Désolace",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "kalimdor/desolace",
+ "zone_id": 405,
+ "zone_name": "Désolace",
+ "updated_at": "2026-12-08T09:32:55",
  "summary": {
-  "npcs": 46,
+  "npcs": 48,
   "with_display_id": 40,
   "with_title": 13,
-  "new_in_forever": 0,
+  "new_in_forever": 2,
   "voices": {
    "archetype": 20,
    "unique": 3,
-   "unknown": 23
+   "unknown": 25
   }
  },
  "npcs": {
@@ -2329,6 +2329,50 @@
     "voice"
    ]
   },
+  "215643": {
+   "id": 215643,
+   "name": "Tokal",
+   "title": null,
+   "type": null,
+   "classification": null,
+   "react": {
+    "alliance": 1,
+    "horde": 1
+   },
+   "faction": null,
+   "zones": [],
+   "coords": {},
+   "levels": null,
+   "display_id": null,
+   "quests_started": [
+    79236,
+    79242
+   ],
+   "quests_ended": [
+    79235,
+    79236
+   ],
+   "forever": {
+    "status": "new"
+   },
+   "voice": {
+    "source": null,
+    "kind": "unknown",
+    "reason": "no_game_voice_data"
+   },
+   "model": null,
+   "sex": null,
+   "wowhead": null,
+   "wowhead_classic": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "capture": true
+   },
+   "missing": [
+    "display_id",
+    "voice"
+   ]
+  },
   "253066": {
    "id": 253066,
    "name": "Umarak",
@@ -2540,6 +2584,69 @@
    "wowhead_classic": null,
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
+   },
+   "missing": [
+    "display_id",
+    "voice"
+   ]
+  },
+  "255897": {
+   "id": 255897,
+   "name": "Friz Faiblétincelle",
+   "title": null,
+   "type": null,
+   "classification": null,
+   "react": {
+    "alliance": 1,
+    "horde": 1
+   },
+   "faction": null,
+   "zones": [
+    "Rives Claires"
+   ],
+   "coords": {},
+   "levels": null,
+   "display_id": null,
+   "quests_started": [
+    95059,
+    95062,
+    95219,
+    95288,
+    95293,
+    95295,
+    95296
+   ],
+   "quests_ended": [
+    93976,
+    94895,
+    94930,
+    95144,
+    95288,
+    95294,
+    93443,
+    94841,
+    94928,
+    95327,
+    95472
+   ],
+   "forever": {
+    "status": "new"
+   },
+   "voice": {
+    "source": null,
+    "kind": "unknown",
+    "reason": "no_game_voice_data"
+   },
+   "model": null,
+   "sex": {
+    "value": "female",
+    "source": "capture"
+   },
+   "wowhead": null,
+   "wowhead_classic": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "capture": true
    },
    "missing": [
     "display_id",

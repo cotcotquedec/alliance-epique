@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "kalimdor/desolace",
- "zone_id": 405,
- "zone_name": "Désolace",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "kalimdor/desolace",
+ "zone_id": 405,
+ "zone_name": "Désolace",
+ "updated_at": "2026-12-08T09:32:55",
  "summary": {
-  "quests": 80,
-  "complete": 56,
-  "incomplete": 24,
+  "quests": 82,
+  "complete": 64,
+  "incomplete": 16,
   "unavailable": 0,
-  "missing_description": 24,
-  "missing_giver": 12,
-  "new_in_forever": 0,
+  "missing_description": 14,
+  "missing_giver": 8,
+  "new_in_forever": 2,
   "gendered": 5
  },
  "quests": {
@@ -52,7 +52,25 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Je serai franc. Nous sommes en guerre contre le Fléau. C'est un mal qui corrompt notre peuple et pollue nos terres. Il faut l'arrêter avant qu'il ne nous prenne de vitesse et n'entraîne notre monde dans l'obscurité. Nous, la Croisade écarlate, avons juré de combattre le Fléau de toutes nos forces et de toute notre âme.\n\nSi vous êtes de notre bord, faites montre de votre courage et prouvez-nous votre allégeance en détruisant les Ravageurs morts-vivants de Désolace, dans la vallée des Ossements, plus au sud.\n\nFaites cela, et la Croisade vous portera en haute estime.",
+      "objectives": "Détruire 30 Ravageurs morts-vivants, puis retourner voir Frère Anton, à la Combe de Nijel.",
+      "name": "Sur le chemin écarlate"
+     },
+     "npc": 1182,
+     "npc_name": "Frère Anton",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795365191,
+     "last_seen": 1795365191
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -555,7 +573,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Lorsque nous ne sommes pas en guerre, nous chassons pour trouver de la viande. La viande nous donne la force et des ventres remplis se battent mieux que des ventres vides.\n\nC'est la même chose chez les Magram. Ils gardent la viande en trop afin de se battre plus longtemps entre leurs chasses. Si vous attaquez leur village par l'est et prenez leurs réserves de viande, leur force va diminuer.",
+      "objectives": "Rapporter 6 Sacs de viande grossièrement séchée à Uthek la Sage au village des Gelkis.",
+      "name": "Voleur de viande"
+     },
+     "npc": 5397,
+     "npc_name": "Uthek la Sage",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795494780,
+     "last_seen": 1795494780
+    },
+    "complete": {
+     "texts": {
+      "completion": "Bien ! Je peux entendre geindre les ventres des Magram depuis leur village, loin d'ici !\n\nJe vais donner cette viande aux Gelkis. Et nous allons nous battre pendant de longs jours sans repos.\n\nCe que vous avez fait est bon pour les Gelkis, <nom>."
+     },
+     "npc": 5397,
+     "npc_name": "Uthek la Sage",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": null,
+     "client": "1.60.1.71037",
+     "first_seen": 1795496542,
+     "last_seen": 1795496542
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -665,7 +716,25 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Vous avez encore à prouver des choses et votre prochaine mission vous emmènera loin, car maintenant les Gelkis vont combattre les Magram sans vous.\n\nLa terre chuchote bien des secrets à ceux qui savent écouter. Un des secrets que j'ai appris est qu'il existe un cristal rouge appelé draenéthyste, nouvellement arrivé sur notre terre. Il vient d'un endroit où les montagnes volent et où les démons règnent.\n\nApportez-moi un éclat de draenéthyste et ma magie grandira ! Le cristal se cache dans un endroit appelé le marais des Chagrins, et appartient à un Perdu, Ongeku.",
+      "objectives": "Maintenir votre réputation auprès des Gelkis et rapporter un Eclat de draenéthyste à Uthek la Sage au village des Gelkis, en Désolace.",
+      "name": "Ongeku"
+     },
+     "npc": 5397,
+     "npc_name": "Uthek la Sage",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795496546,
+     "last_seen": 1795496546
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -942,7 +1011,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Nous avons de la chance que les clans de centaures se battent entre eux, car s'ils unissaient leurs forces, rien ne pourrait les arrêter. Oui, nous sommes chanceux, et nous devrions mettre à profit cet avantage.\n\nL'un des clans de centaures, le clan Gelkis, mène une guerre acharnée au clan Magram. Si nous attaquons ce second clan, alors nous pourrions peut-être conclure une alliance avec les Gelkis.\n\nAllez parler à Uthek la Sage, aux approches des campements gelkis, au sud-ouest de Désolace. Grâce à elle, vous pourrez peut-être conclure une alliance avec le clan Gelkis.",
+      "objectives": "Obtenir que les Gelkis se montrent Amicaux, puis parler à Uthek la Sage.",
+      "name": "Une étrange alliance"
+     },
+     "npc": 5396,
+     "npc_name": "Capitaine Pentigast",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795365000,
+     "last_seen": 1795365000
+    },
+    "complete": {
+     "texts": {
+      "completion": "On murmure votre nom parmi les Gelkis. Vos mains sont trempées du sang des Magram. C'est bien.\n\nPeut-être est-ce bien aussi que nous parlions. Dites-moi ce que vous pouvez faire pour les Gelkis, et ce que les Gelkis peuvent faire pour vous."
+     },
+     "npc": 5397,
+     "npc_name": "Uthek la Sage",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": null,
+     "client": "1.60.1.71037",
+     "first_seen": 1795437335,
+     "last_seen": 1795437335
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -997,7 +1099,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Les Kolkar estiment que leur magie est puissante. Ils ne connaissent rien à la magie ! Ils ne reconnaîtraient même pas la magie si elle les frappait !\n\nVous allez leur montrer que leur magie est faible. Allez chez les centaures Kolkar au nord-est, et tuez-les. Détruisez leurs camps. Apportez-moi leurs charmes, que je les jette au feu et que je rie !",
+      "objectives": "Maintenir votre réputation auprès des Gelkis, et apporter 10 Charmes bruts à Uthek la Sage dans le village des Gelkis, en Désolace.",
+      "name": "Raid sur les Kolkar"
+     },
+     "npc": 5397,
+     "npc_name": "Uthek la Sage",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795437336,
+     "last_seen": 1795437336
+    },
+    "complete": {
+     "texts": {
+      "completion": "Vous rendez un grand service aux Gelkis. Les Kolkar sont faibles et vont mourir. Leur magie pathétique ne les sauvera pas. Vous le leur avez montré, et leur peur va les affaiblir encore plus !\n\nEt ici, celui qui est faible meurt rapidement."
+     },
+     "npc": 5397,
+     "npc_name": "Uthek la Sage",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": null,
+     "client": "1.60.1.71037",
+     "first_seen": 1795494779,
+     "last_seen": 1795494779
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -1052,7 +1187,25 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Désolace est une terre en guerre. Les centaures se font la guerre les uns les autres. Nous pensons que les vainqueurs vont surgir et menacer nos forteresses, ce que nous ne pouvons permettre.\n\nNous devons apprendre comment battre les centaures, et pour cela nous devons nous allier à l'un des clans. Les centaures Magram sont en guerre contre les Gelkis. Si vous combattez les centaures Gelkis, alors les Magram pourraient envisager une alliance.\n\nGagnez les faveurs des Magram, puis parlez à Warug, au village des Magram, au sud-est de Désolace.",
+      "objectives": "Faire en sorte que les Magram soient Amicaux à votre égard, puis aller parler à Warug.",
+      "name": "Une violente politique"
+     },
+     "npc": 5396,
+     "npc_name": "Capitaine Pentigast",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795364997,
+     "last_seen": 1795364997
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -1164,7 +1317,40 @@
    ],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Le peuple des centaures est divisé en nombreux clans. Chaque clan a son chef et ses propres buts, mais ils ont tous une « qualité » en commun : la cruauté.\n\nSi nous voulons avoir une chance de construire la paix, alors les centaures doivent être éradiqués. C'est exactement la tâche que je vous confie.\n\nPendant que vous serez en Désolace, chassez des centaures et prenez leurs oreilles. Apportez-moi de nombreuses, très nombreuses oreilles.\n\nŒuvrez au service de l'Alliance, <nom>, et nous nous rapprocherons de la fin de la guerre.",
+      "objectives": "Apporter 15 Oreilles de centaures au caporal Melkins, à la combe de Nijel, en Désolace.",
+      "name": "La prime aux centaures"
+     },
+     "npc": 5752,
+     "npc_name": "Caporal Melkins",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795365003,
+     "last_seen": 1795365003
+    },
+    "complete": {
+     "texts": {
+      "completion": "Ah, les oreilles ! Beau travail !\n\nLa qualité de vos services à l'Alliance ne peut être mise en cause, <nom>. Le sang que vous avez fait couler en Désolace épargnera, il est certain, un nombre incalculable d’autres vies."
+     },
+     "npc": 5752,
+     "npc_name": "Caporal Melkins",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": null,
+     "client": "1.60.1.71037",
+     "first_seen": 1795436689,
+     "last_seen": 1795436689
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -1221,7 +1407,40 @@
    ],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Je me nomme Vahlarriel, <nom>. Je suis ici pour retrouver deux nobles disparus, issus d'une famille marchande de Darnassus : la famille Malem. Le père craint le pire, et je dois tout tenter pour retrouver ses enfants disparus. J'ai commencé mes recherches pour retrouver Tyranis ou Dalinda, mais j'ai bon espoir que je ne serai pas ici longtemps.\n\nAux dernières nouvelles, ils passaient par les Serres-Rocheuses il y a quelques semaines.\n\nSi vous trouvez leur chariot, s'il vous plaît, veuillez revenir ici pour m'en informer.",
+      "objectives": "Rechercher le chariot de Tyranis et de Dalinda Malem en Désolace.",
+      "name": "La recherche de Vahlarriel"
+     },
+     "npc": 5642,
+     "npc_name": "Vahlarriel Demonslayer",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795364991,
+     "last_seen": 1795364991
+    },
+    "complete": {
+     "texts": {
+      "completion": "La fouille des restes du chariot révèle qu'il a été attaqué par des armes conventionnelles et des sorts. L’attaque a été rapide et unilatérale. Il n'y a ni traces de sang ni cadavres.\n\nQuel qu'ait été l'attaquant, il a été rapide et efficace."
+     },
+     "npc": 50961,
+     "npc_name": "Coffre de Malem",
+     "npc_type": "GameObject",
+     "npc_sex": null,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": null,
+     "client": "1.60.1.71037",
+     "first_seen": 1795372378,
+     "last_seen": 1795372378
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -1276,7 +1495,40 @@
    ],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Trouvez Dalinda et Tyranis si vous le pouvez, et revenez m'informer de vos progrès. Commencez vos recherches dans cette forteresse. Je vais immédiatement contacter mes supérieurs à Darnassus et les informer de la situation.\n\n<nom>, il y a quelque chose que je souhaite vous dire. Mes supérieurs ont montré quelque inquiétude à propos de Tyranis Malem et de ses raisons de venir ici. Le plus important pour eux est que Dalinda Malem soit retrouvée et ramenée en bonne santé. Nous devons... jauger Tyranis avant qu'il ne rentre chez lui.",
+      "objectives": "Trouver Dalinda Malem en Désolace.",
+      "name": "La recherche de Vahlarriel"
+     },
+     "npc": 5642,
+     "npc_name": "Vahlarriel Demonslayer",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795375663,
+     "last_seen": 1795375663
+    },
+    "complete": {
+     "texts": {
+      "completion": "Qu'Elune soit remerciée, quelqu'un est enfin venu à mon aide. S'il vous plaît, <classe>, j'ai besoin de vous. Mon frère Tyranis et moi avons été capturés et amenés ici par la Lame ardente. Je pense qu'ils comptent me sacrifier à leurs maîtres démoniaques !\n\nJe savais que venir à Désolace était une erreur, mais Tyranis a commencé depuis peu à se passionner pour tout ce qui concerne les arcanes - même contre la volonté de notre peuple. Il a décidé d'entreprendre ce périple bien qu'il ait entendu parler des démons qui infestent cette région.\n\nJe crains le pire pour lui."
+     },
+     "npc": 5644,
+     "npc_name": "Dalinda Malem",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": null,
+     "client": "1.60.1.71037",
+     "first_seen": 1795376317,
+     "last_seen": 1795376317
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -1329,7 +1581,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Nous avons été emmenés ici après le massacre de nos gardes et de nos serviteurs par les orcs. Oh ! Ils leur ont fait des choses si horribles ! J'ai cru qu'ils allaient également nous tuer, sur place, mais ils avaient visiblement d'autres plans.\n\nTyranis a essayé de leur parler. Je pense qu'il voulait les impressionner par sa connaissance des arcanes... Je ne suis pas sûre de savoir pourquoi.\n\nJe vous en prie, je ne peux pas quitter les lieux tant que j'ignore ce qu'il est advenu de mon frère. Retrouvez-le, et venez me dire quel a été son sort.",
+      "objectives": "Trouver Tyranis Malem en Désolace.",
+      "name": "À la recherche de Tyranis"
+     },
+     "npc": 5644,
+     "npc_name": "Dalinda Malem",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795376319,
+     "last_seen": 1795376319
+    },
+    "complete": {
+     "texts": {
+      "completion": "C'est terrible ! Mais je suppose que c'était nécessaire. Si cela n'avait pas été de votre main, alors c’est l'une de mon peuple qui aurait frappé. Je pense que je devrais vous remercier – veuillez me pardonner si cela n'a pas l'air sincère. Mon but n'est pas de vous offenser.\n\nMaintenant que je sais que mon frère a rencontré son destin, il semble que le temps de mon évasion soit venu. Si vous le souhaitez toujours, j'accepte volontiers votre aide pour m’échapper de cet horrible endroit.\n\nLorsque vous serez prêt, nous partirons pour un lieu sûr."
+     },
+     "npc": 5644,
+     "npc_name": "Dalinda Malem",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": null,
+     "client": "1.60.1.71037",
+     "first_seen": 1795377376,
+     "last_seen": 1795377715
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -1386,7 +1671,40 @@
    ],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Ainsi, le temps est venu ? J'apprécie vos efforts, et si la situation ne se résout pas, alors permettez-moi de vous remercier dès à présent pour tout ce que vous avez fait pour moi et ma famille. Si vous êtes prêt, rien ne me retient ici. Nous pouvons partir quand vous estimerez le bon moment arrivé.",
+      "objectives": "Escorter Dalinda Malem depuis la forteresse de Hache-Tonnerre et retourner voir Vahlarriel Demonslayer, en Désolace.",
+      "name": "Le retour vers Vahlarriel"
+     },
+     "npc": 5644,
+     "npc_name": "Dalinda Malem",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795377715,
+     "last_seen": 1795377715
+    },
+    "complete": {
+     "texts": {
+      "completion": "Merci, <nom>. Dalinda est revenue saine et sauve à la Combe de Nijel, et dans une bien meilleure condition que je n'aurais pu l'espérer. Le fait qu'elle y soit parvenue par ses propres moyens est bon signe. J'espère que vous allez bien ?\n\nCela me peine de savoir que Tyranis et Dalinda ne sont pas revenus ensemble, mais c'est à elle qu'incombe l'embarras des décisions de Tyranis. Elle devra vivre avec lorsqu'elle retournera à Darnassus."
+     },
+     "npc": 5642,
+     "npc_name": "Vahlarriel Demonslayer",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": null,
+     "client": "1.60.1.71037",
+     "first_seen": 1795378424,
+     "last_seen": 1795378424
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -1439,7 +1757,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Ma première commande concerne le mage Karnitol, une sorte de noble de Hurlevent. Il semblerait que son bateau ait été attaqué par des géants des mers tandis qu'il naviguait au large de la côte, dans le nord-ouest de Désolace. Ses serviteurs ont essayé de ramener sur la rive l'un de ses coffres les plus précieux, mais lorsque les géants ont attaqué en masse, il a préféré abandonner le coffre et se téléporter, avec ses serviteurs, en sécurité.\n\nIl veut que nous retrouvions le coffre et son contenu, et que nous le lui rapportions à Hurlevent.",
+      "objectives": "Retrouver le Coffre de Karnitol en Désolace.",
+      "name": "L'épave de Karnitol"
+     },
+     "npc": 5638,
+     "npc_name": "Kreldig Ungor",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795365015,
+     "last_seen": 1795365015
+    },
+    "complete": {
+     "texts": {
+      "completion": "Vous remarquez que le coffre ne semble pas avoir subi de dégâts dus à l’eau de mer.\n\nLa deuxième chose que vous notez est que le couvercle du coffre a été forcé et qu'il est ouvert. Quelle que soit la protection magique qui était censée le protéger, elle s'est déclenchée depuis longtemps. Les marques de brûlure sur ses bords en disent long à ce propos."
+     },
+     "npc": 35251,
+     "npc_name": "Coffre de Karnitol",
+     "npc_type": "GameObject",
+     "npc_sex": null,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": null,
+     "client": "1.60.1.71037",
+     "first_seen": 1795378057,
+     "last_seen": 1795378057
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -1492,7 +1843,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Vous prenez un moment pour comprendre comment le coffre a été ouvert, et vous remarquez, sur les côtés et le dessus du coffre, de longues et profondes entailles. Elles révèlent que quelque chose d'autre qu'un humain ou qu'un géant s'y est intéressé. Les marques ne semblent être celles d'une épée ou d'une dague.\n\nAprès avoir fouillé le coffre, vous constatez qu'il est complètement vide.\n\nN'ayant plus rien d'autre à faire, vous refermez le coffre et vous préparez à partir. Kredlig va être déçu.",
+      "objectives": "Retourner voir Kreldig Ungor en Désolace.",
+      "name": "L'épave de Karnitol"
+     },
+     "npc": 35251,
+     "npc_name": "Coffre de Karnitol",
+     "npc_type": "GameObject",
+     "npc_sex": null,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795378058,
+     "last_seen": 1795378058
+    },
+    "complete": {
+     "texts": {
+      "completion": "Soyez de nouveau le bienvenu à la Combe de Nijel, <nom>. Alors, dites-moi ce que vous avez découvert.\n\nQuoi ? Rien ? Ce n'est pas un coffre vide qui va nous payer, j'en ai bien peur. Dites-m'en plus sur les marques que vous avez vues… ces entailles."
+     },
+     "npc": 5638,
+     "npc_name": "Kreldig Ungor",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": null,
+     "client": "1.60.1.71037",
+     "first_seen": 1795378407,
+     "last_seen": 1795378407
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -1545,7 +1929,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Intriguant.\n\nBien, il se peut que tout espoir ne soit pas perdu.\n\nLe long de cette même côte, mais plus au nord, près de l'île de Ranazjar, se trouvent des ruines sous-marines datant des elfes de la nuit. Une tribu de nagas, les Ondulame, s'y est établie ! Je pense que c'est ce notre meilleure chance.\n\nSi un groupe de leurs éclaireurs a été envoyé aussi loin au sud, alors cette tribu doit être puissante. Pour retrouver les possessions de Karnitol, je m’attaquerais en priorité aux nagas les plus forts : les chasse-marées et les sorcières des mers.",
+      "objectives": "Retrouver la Sacoche de Karnitol et la rapporter à Kreldig Ungor en Désolace.",
+      "name": "L'épave de Karnitol"
+     },
+     "npc": 5638,
+     "npc_name": "Kreldig Ungor",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795378408,
+     "last_seen": 1795378408
+    },
+    "complete": {
+     "texts": {
+      "completion": "C'est parfait, <nom> ! Vous avez trouvé les possessions de Karnitol !\n\nCes fichus nagas, toujours à créer des problèmes. Je préférerais passer ma vie à faire la guerre à la Horde plutôt que d'avoir à combattre leur race. Vous avez rendu un grand service aux Récupérateurs."
+     },
+     "npc": 5638,
+     "npc_name": "Kreldig Ungor",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": null,
+     "client": "1.60.1.71139",
+     "first_seen": 1795972285,
+     "last_seen": 1795972285
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -1603,7 +2020,40 @@
    ],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Rapportez les biens de Karnitol à Roetten à Forgefer, et il vous paiera pour ce travail bien accompli.\n\nHa ! Ha ! Si vous ne faites pas attention, il sera tellement satisfait de vous qu'il vous demandera de nous rejoindre à plein temps.\n\nMais à nouveau, bon travail, <nom>.\n\nSoyez prudent sur le chemin du retour, et ne prenez pas tout votre temps ; Karnitol n'est pas le plus patient des hommes, mais il reste très généreux néanmoins.",
+      "objectives": "Apporter la Sacoche de Karnitol à Roetten Stonehammer à Forgefer.",
+      "name": "L'épave de Karnitol"
+     },
+     "npc": 5638,
+     "npc_name": "Kreldig Ungor",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71139",
+     "first_seen": 1795972286,
+     "last_seen": 1795972286
+    },
+    "complete": {
+     "texts": {
+      "completion": "Ah ! Les petites affaires de Karnitol en Désolace. Excellent !\n\nAinsi, le coffre a été détruit, mais les objets sont tous là, hein ? Bien, je le laisserai juger de cela. L'un des bons aspects de mon travail, c’est que je peux envoyer les clients balader s'ils ne sont pas satisfaits ! Notre boulot, c’est de retrouver leurs trucs perdus, pas de nettoyer ou vérifier le bon état de ce qu’on leur rend.\n\nBon travail, <nom>. On va maintenant songer à ce que vous soyez payé."
+     },
+     "npc": 5637,
+     "npc_name": "Roetten Stonehammer",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Forgefer",
+     "map_id": null,
+     "client": "1.60.1.71139",
+     "first_seen": 1795972611,
+     "last_seen": 1795972611
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -1658,7 +2108,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "L'une de mes tâches ici consiste à collecter des réactifs pour Leftwitch, un mage gnome de Kharanos. Roetten semble penser que c'est de l'argent facilement gagné puisque nous sommes déjà sur place. Il se soucie peu du fait que nous sommes si démunis.\n\nLes premiers objets de sa liste devraient être assez faciles à trouver, et ce sera de l'argent gagné pour quiconque m'aidera.\n\nJ'ai besoin de cornes et de griffes des satyres Fielfurie qui vivent à l'est d'ici. Rapportez-m'en et nous poursuivrons la liste.",
+      "objectives": "Apporter 10 Griffes de Fielfurie et 10 Cornes de Fielfurie à Kreldig Ungor en Désolace.",
+      "name": "Des réactifs pour les Récupérateurs"
+     },
+     "npc": 5638,
+     "npc_name": "Kreldig Ungor",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795365014,
+     "last_seen": 1795365014
+    },
+    "complete": {
+     "texts": {
+      "completion": "Bien, bien, <nom>. Je ne suis pas vraiment sûr qu'elles soient d'une quelconque qualité, mais si Leftwitch en voulait d'un type particulier, il aurait dû le spécifier avant d'envoyer Récupérateurs SA par ici.\n\nQue diriez-vous de continuer avec notre liste ?"
+     },
+     "npc": 5638,
+     "npc_name": "Kreldig Ungor",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": null,
+     "client": "1.60.1.71037",
+     "first_seen": 1795436701,
+     "last_seen": 1795436701
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -1713,7 +2196,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Ensuite, sur la liste de Leftwitch, on trouve… on trouve… Oh !\n\nRelativement facile, mais il faut décrypter ses directives. Il a besoin de venin de scorpashi et de peau de kodo. Mais il est précisé que le venin doit provenir de n'importe quel scorpashi, et que la peau doit être celle d'un vieux kodo, pas d'un kodo mourant ou d'un ancien kodo.\n\nLes mages, je vous dis pas, les trucs qu'ils veulent parfois... c'est tout simplement bizarre.",
+      "objectives": "Apporter 7 Fioles de venin de scorpashi et 3 Peaux de vieux kodo à Kreldig Ungor, en Désolace.",
+      "name": "Des réactifs pour les Récupérateurs"
+     },
+     "npc": 5638,
+     "npc_name": "Kreldig Ungor",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795436702,
+     "last_seen": 1795436702
+    },
+    "complete": {
+     "texts": {
+      "completion": "Votre soutien ici est une bénédiction, <nom>. Vous divisez au moins par deux le temps que j’ai à passer en Désolace. Avec votre aide, je serai de retour à Forgefer en un rien de temps et je pourrai enfin y réchauffer mes pieds.\n\nUne fois que nous nous serons occupés de cette liste, et que je serai rentré, venez me voir, je vous paierai une bonne bière, ça sera la moindre des choses.\n\nMais en attendant, occupons-nous du reste de ces réactifs."
+     },
+     "npc": 5638,
+     "npc_name": "Kreldig Ungor",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": null,
+     "client": "1.60.1.71037",
+     "first_seen": 1795497162,
+     "last_seen": 1795497162
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -1768,7 +2284,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Tandis que vous continuez à fouiller le chariot, vous découvrez non seulement un pendentif mais également des traces de pas qui se dirigent vers le sud. Au loin, vous distinguez de la fumée s'élevant d'une grande forteresse. La fumée provient d'un feu entretenu, il ne s'agit pas de bâtiments qui brûlent, et votre instinct vous dit que les Malem, si tant est qu'ils soient toujours en vie, ont été emmenés dans cette direction.\n\nVous estimez que Vahlarriel, à la Combe de Nijel, devrait voir le pendentif et savoir qu'il se trouve des signes de vie au sud.",
+      "objectives": "Rapporter le Pendentif de Malem à Vahlarriel Demonslayer en Désolace.",
+      "name": "La recherche de Vahlarriel"
+     },
+     "npc": 50961,
+     "npc_name": "Coffre de Malem",
+     "npc_type": "GameObject",
+     "npc_sex": null,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795372379,
+     "last_seen": 1795372379
+    },
+    "complete": {
+     "texts": {
+      "completion": "Exaspérant ! Fiasco total !\n\nIls savaient tous les deux que c'était dangereux de venir ici. À présent ils ont disparu… ou pire.\n\nVous dites que vous avez vu des empreintes de pas qui se dirigeaient vers un fort proche ? Il se peut que ce soit la meilleure supposition à faire.\n\nD'après les gens du coin, cette forteresse est un repaire de la Lame ardente, des orcs qui s’occupent d’affaires démoniaques. Ils ne sont peut-être pas représentatifs des croyances de la Horde, mais ils sont maléfiques et ils vous tueront s'ils vous prennent à espionner."
+     },
+     "npc": 5642,
+     "npc_name": "Vahlarriel Demonslayer",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": null,
+     "client": "1.60.1.71037",
+     "first_seen": 1795375660,
+     "last_seen": 1795375660
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -1821,7 +2370,25 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Ce sont les derniers objets à rassembler. Cela vous prendra aussi un peu plus de temps que pour les précédents.\n\nBien, assez parlé, commençons. Leftwitch dit qu'il a besoin de : dix cervelles de mange-mana, de chasseur de mage ou de chasseur ley ; dix ailes du néant prélevées sur une vierge du néant, une soeur du néant ou une ensorceleuse du néant. Et... dix fioles de sang de garde funeste provenant d'un capitaine ou seigneur de la garde funeste.\n\nC'est assez simple, non ? Non, sérieusement, si vous laissez tomber cette quête, je comprendrai.",
+      "objectives": "Apporter 10 Cervelles de gangrechiens, 10 Ailes du Néant et 10 Fioles de Sang de garde funeste à Kreldig Ungor, en Désolace.",
+      "name": "Des réactifs pour les Récupérateurs"
+     },
+     "npc": 5638,
+     "npc_name": "Kreldig Ungor",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795497163,
+     "last_seen": 1795497163
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -2376,7 +2943,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Nous sommes assis sur une mine d'or ici, je vous le dis ! Une mine d'or ! Les os de kodos changeront la face du monde pour toujours… J'ai des clients qui en font des meubles, des instruments de musique, et même des poudres explosives.\n\nUne caravane passe, ramasse les os et les vend à Proie-de-l'Ombre. Si vous pouvez voyager jusqu'au Cimetière des kodos au sud et m'apporter dix Os de kodos, je vous donnerai quelque chose en contrepartie. C'est d'accord ?",
+      "objectives": "Apporter à Bibbly F'utzbuckle à la Hutte de Kormek 10 Os de kodo provenant du Cimetière des kodos.",
+      "name": "Collectionneur d'os"
+     },
+     "npc": 11438,
+     "npc_name": "Bibbly F'utzbuckle",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795460203,
+     "last_seen": 1795460203
+    },
+    "complete": {
+     "texts": {
+      "completion": "Ah, superbe ! Mes os !\n\nJe frémis d'impatience à l'idée que les gars de chez nous vont voir mon visage en première page de \"Valeurs gobelines\". Je serai le gobelin le plus riche du monde… et mon professeur d'éducation physique qui pensait que je n'arriverais jamais à rien."
+     },
+     "npc": 11438,
+     "npc_name": "Bibbly F'utzbuckle",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": null,
+     "client": "1.60.1.71037",
+     "first_seen": 1795497093,
+     "last_seen": 1795497093
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -2431,7 +3031,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Bibbly pense être le seul gobelin de Désolace à savoir comment faire de l'argent. Peuh… Moi, je suis responsable de la seule caravane suffisamment courageuse pour voyager dans ces contrées. Depuis que j'ai appris à rajeunir et à contrôler les kodos âgés et mourants avec mon Kombobulateur kodo, les propriétaires de la caravane, Cork, Rigger et moi, nous nous sommes associés.\n\nPrenez le Kombobulateur et utilisez-le sur des kodos âgés ou mourants. Cela secouera la bête et la rendra docile, prête à vous suivre. Une fois que vous aurez un kodo docile, ramenez-le-moi.",
+      "objectives": "Ramener cinq Kodos domptés et le Kombobulateur kodo à Smeed Scrabblescrew au camp de Scrabblescrew.",
+      "name": "Le rassemblement des kodos"
+     },
+     "npc": 11596,
+     "npc_name": "Smeed Scrabblescrew",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795437043,
+     "last_seen": 1795437043
+    },
+    "complete": {
+     "texts": {
+      "completion": "<Smeed Scrabblescrew commence à compter.>\n\nTrois, quatre et cinq… Excellent, je demande cinq kodos apprivoisés et j'en reçois cinq apprivoisés… Je vais être riche... Oui, très riche ! J'aimerais voir la tête de Bibbly lorsqu'il aura connaissance de ma réussite !"
+     },
+     "npc": 11596,
+     "npc_name": "Smeed Scrabblescrew",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": null,
+     "client": "1.60.1.71037",
+     "first_seen": 1795495558,
+     "last_seen": 1795495558
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -2543,7 +3176,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "D'après ce qu'on dit, les sectateurs de la Lame ardente, dans la forteresse de Hache-Tonnerre, à l'est, aurait réussi à obtenir le Sceptre de lumière des nagas. La légende dit que ce sceptre est capable d'engloutir des villes entières sous la mer. On ne doit pas permettre à la Lame ardente de posséder une telle puissance.\n\nC'est pour cela que vous devez récupérer le sceptre ! Il est détenu par le Prophète de la Lame ardente, qui l’étudie sous la protection des gardiens de la tour de Hache-Tonnerre.",
+      "objectives": "Prendre le Sceptre de lumière et le rapporter à Azore Aldamort, dans la tour d’Ethel Rethor.",
+      "name": "Sceptre de lumière"
+     },
+     "npc": 11863,
+     "npc_name": "Azore Aldamort",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71139",
+     "first_seen": 1795962882,
+     "last_seen": 1795962882
+    },
+    "complete": {
+     "texts": {
+      "completion": "L'insaisissable Sceptre de lumière ! De l'avoir récupéré permet d'écarter une grande menace de la face du monde. Bien joué, <classe>, bien joué."
+     },
+     "npc": 11863,
+     "npc_name": "Azore Aldamort",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": null,
+     "client": "1.60.1.71139",
+     "first_seen": 1795967407,
+     "last_seen": 1795967407
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -2655,7 +3321,40 @@
    ],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "En temps normal, Rigger et moi conduirions nos kodos à travers le territoire des centaures Kolkar. Mais depuis quelque temps, nous entendons résonner les tambours de guerre des centaures. Comme il n’est jamais bon pour les affaires d’être mort, nous préférons ne pas nous aventurer plus avant sur leurs terres !\n\nSi vous acceptiez de nous protéger, <classe>, et nous aidiez à passer au-delà du village des Kolkar, nous vous récompenserions en conséquence.\n\nCela ne représente pas une si grande distance ; vous devrez simplement sécuriser la caravane, puis vous pourrez toucher votre dû des mains de Smeed Scrabblescrew, qui est un peu plus bas sur la route. Nous faisons souvent des affaires ensemble.",
+      "objectives": "Escorter la Caravane de Gizelton et l’aider à passer le village des centaures Kolkar. Parler à Smeed, au camp de Scrabblescrew, pour toucher la récompense.",
+      "name": "On engage : gardes du corps"
+     },
+     "npc": 11625,
+     "npc_name": "Cork Gizelton",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795493986,
+     "last_seen": 1795493986
+    },
+    "complete": {
+     "texts": {
+      "completion": "Vous savez, ça ne paraît pas très intéressant de payer quelqu'un comme vous pour escorter la caravane de Gizelton. Guerrier, si j'étais plus grand, je pourrais aussi m'installer sur mon kodo avec le plus gros fusil que ma main puisse tenir, et j'apprendrais à ces satanés centaures qui est le maître."
+     },
+     "npc": 11596,
+     "npc_name": "Smeed Scrabblescrew",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": null,
+     "client": "1.60.1.71037",
+     "first_seen": 1795495199,
+     "last_seen": 1795495199
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -2769,7 +3468,40 @@
    ],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "<nom>, je vous confie la Gemme du serpent. Placez cette gemme dans la main de la Statue du serpent qui se trouve sur l'île de Ranazjar, une petite île au nord-ouest d'ici. En même temps, vous appellerez celui qui protège le Livre des Anciens. Ce livre contient les secrets des nagas, des secrets qui ont été gardés pendant des siècles. Apportez-moi ce livre et nous en apprendrons beaucoup sur nos adversaires !",
+      "objectives": "Obtenir le Livre des Anciens, puis le rapporter à Azore Aldamort, dans la tour d’Ethel Rethor.",
+      "name": "Le Livre des Anciens"
+     },
+     "npc": 11863,
+     "npc_name": "Azore Aldamort",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71139",
+     "first_seen": 1795967408,
+     "last_seen": 1795967408
+    },
+    "complete": {
+     "texts": {
+      "completion": "Le Livre des anciens, perdu depuis si longtemps ! Je vais faire en sorte que ce livre soit apporté au haut conseil. Vous avez fait du bon travail aujourd'hui, et pour cela je vous remercie... comme tous les héros devraient être remerciés !"
+     },
+     "npc": 11863,
+     "npc_name": "Azore Aldamort",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": null,
+     "client": "1.60.1.71139",
+     "first_seen": 1795967900,
+     "last_seen": 1795967900
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -2881,7 +3613,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Au sud-est se trouve une vallée, la vallée des Ossements, qui est hantée par des fantômes de Centaures. Effrayant, n’est-ce pas ? Eh bien, imaginez un peu la frousse que ça fiche aux Centaures !\n\nPrenez cette caisse d’aimants fantômes. Si vous en placez un entre les deux grands squelettes de la vallée, les Goliaths morts, les fantômes s’y rendront. Attaquez-les et prenez leur fantôm-o-plasme.\r\n\r\nJ’ai comme l’intuition que cette substance intéresse TRÈS fortement les Magram. Je compte la leur vendre.",
+      "objectives": "Apporter 8 Fantôm-o-plasmes et la Caisse d'aimants fantômes à Hornizz Brimbuzzle, en Désolace.",
+      "name": "Chasse à l'ectoplasme"
+     },
+     "npc": 6019,
+     "npc_name": "Hornizz Brimbuzzle",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795463368,
+     "last_seen": 1795463384
+    },
+    "complete": {
+     "texts": {
+      "completion": "Le voilà ! On dirait que vous en avez un peu sur vos habits aussi. Gluant, n'est-ce pas ?\n\nBien, merci beaucoup pour tous les problèmes endurés, <nom>. Ce matériel va valoir une fortune... Si je peux convaincre les centaures de ce que c'est !"
+     },
+     "npc": 6019,
+     "npc_name": "Hornizz Brimbuzzle",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": null,
+     "client": "1.60.1.71139",
+     "first_seen": 1795971935,
+     "last_seen": 1795971935
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -3103,7 +3868,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Le journal de Rackmore explique comment son bateau a été attaqué par des créatures marines alors qu'il naviguait vers le bastion de Feathermoon. Pour empêcher son trésor de tomber dans des mains ennemies, il a caché son coffre sur l'île de Ranazjar.\n\nPour l'ouvrir, il faut deux clés, une en argent et une en or. Elles ont été perdues, mais un trésor attend celui qui retrouvera les clés et le coffre !",
+      "objectives": "Trouver la Clé d'argent de Rackmore. Trouver la Clé d'or de Rackmore. Trouver et ouvrir le Coffre de Rackmore.",
+      "name": "Revendiquer le trésor de Rackmore !"
+     },
+     "npc": 177787,
+     "npc_name": "Journal de Rackmore",
+     "npc_type": "GameObject",
+     "npc_sex": null,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795378063,
+     "last_seen": 1795378063
+    },
+    "complete": {
+     "texts": {
+      "completion": "Le coffre ouvert révèle le trésor de Rackmore !"
+     },
+     "npc": 177786,
+     "npc_name": "Coffre de Rackmore",
+     "npc_type": "GameObject",
+     "npc_sex": null,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": null,
+     "client": "1.60.1.71037",
+     "first_seen": 1795378346,
+     "last_seen": 1795378346
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
@@ -3183,7 +3981,7 @@
   },
   "79229": {
    "id": 79229,
-   "name": null,
+   "name": "Crime de grand chemin",
    "objectives": "Trouvez quelqu’un à Désolace qui connaît ce campement pillé.",
    "description": "Le campement sous vos yeux présente une scène macabre. À en juger par les dépouilles, les victimes sont deux êtres humains et un nain. Des marques sur leurs os révèlent la brutalité de l’attaque, mais les marchandises pillées indiquent qu’il ne s’agit pas d’un animal sauvage. Les blessures ne correspondent pas non plus à l’arsenal des centaures.\n\nUne personne connaissant bien ce terrain pourrait sans doute vous aider à y voir plus clair.",
    "progress": null,
@@ -3195,7 +3993,13 @@
      "name": "#417353"
     }
    ],
-   "enders": [],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 11438,
+     "name": "Bibbly F'utzbuckle"
+    }
+   ],
    "zone_id": 405,
    "level": 40,
    "reqlevel": null,
@@ -3209,25 +4013,129 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Le campement sous vos yeux présente une scène macabre. À en juger par les dépouilles, les victimes sont deux êtres humains et un nain. Des marques sur leurs os révèlent la brutalité de l’attaque, mais les marchandises pillées indiquent qu’il ne s’agit pas d’un animal sauvage. Les blessures ne correspondent pas non plus à l’arsenal des centaures.\r\n\r\nUne personne connaissant bien ce terrain pourrait sans doute vous aider à y voir plus clair.",
+      "objectives": "Trouvez quelqu’un à Désolace qui connaît ce campement pillé.",
+      "name": "Crime de grand chemin"
+     },
+     "npc": 417353,
+     "npc_name": "Feu de camp éteint",
+     "npc_type": "GameObject",
+     "npc_sex": null,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795496863,
+     "last_seen": 1795496863
+    },
+    "complete": {
+     "texts": {
+      "completion": "Ah, vous en avez trouvé un autre…"
+     },
+     "npc": 11438,
+     "npc_name": "Bibbly F'utzbuckle",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": null,
+     "client": "1.60.1.71037",
+     "first_seen": 1795497094,
+     "last_seen": 1795497094
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
     "texts": {
      "description": "wowdata",
      "objectives": "wowdata",
-     "completion": "wowdata"
+     "completion": "wowdata",
+     "name": "capture"
     },
     "origins": {
      "description": "wowdata",
      "objectives": "wowdata",
-     "completion": "wowdata"
+     "completion": "wowdata",
+     "name": "capture"
     },
     "wowdata": "db-1ef9f3cb9a92"
    },
-   "missing": [
-    "name"
+   "missing": [],
+   "status": "complete"
+  },
+  "79235": {
+   "id": 79235,
+   "name": "En cavale",
+   "objectives": "Trouvez un membre des maraudeurs de Désolace.",
+   "description": "Je suis tombée sur plusieurs scènes dans le même genre, <nom>. À chaque fois, des camps d’Humains et de Nains. Dans les caravanes, la rumeur court que les maraudeurs de la Horde seraient derrière tout ça. C’est pas impossible vu les victimes et vu la violence de l’attaque.\r\n\r\nApparemment, les bandits auraient fui Désolace après qu’un maréchal de l’Alliance se soit lancé à leurs trousses.\r\n\r\nSi vous voulez les trouver, essayez à Baie-du-Butin. On croise toujours les gens les plus louches dans les ports. Vous trouverez peut-être quelqu’un qui essaierait de partir en bateau.",
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 11438,
+     "name": "Bibbly F'utzbuckle"
+    }
    ],
-   "status": "incomplete"
+   "enders": [
+    {
+     "type": "npc",
+     "id": 215643,
+     "name": "Tokal"
+    }
+   ],
+   "zone_id": 405,
+   "level": 40,
+   "reqlevel": 30,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [
+    "nom"
+   ],
+   "not_french": [],
+   "wowhead": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Je suis tombée sur plusieurs scènes dans le même genre, <nom>. À chaque fois, des camps d’Humains et de Nains. Dans les caravanes, la rumeur court que les maraudeurs de la Horde seraient derrière tout ça. C’est pas impossible vu les victimes et vu la violence de l’attaque.\r\n\r\nApparemment, les bandits auraient fui Désolace après qu’un maréchal de l’Alliance se soit lancé à leurs trousses.\r\n\r\nSi vous voulez les trouver, essayez à Baie-du-Butin. On croise toujours les gens les plus louches dans les ports. Vous trouverez peut-être quelqu’un qui essaierait de partir en bateau.",
+      "objectives": "Trouvez un membre des maraudeurs de Désolace.",
+      "name": "En cavale"
+     },
+     "npc": 11438,
+     "npc_name": "Bibbly F'utzbuckle",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795497095,
+     "last_seen": 1795497095
+    }
+   },
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture"
+    },
+    "origins": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture"
+    }
+   },
+   "status": "capture_only",
+   "missing": []
   },
   "92743": {
    "id": 92743,
@@ -3314,12 +4222,18 @@
   },
   "92755": {
    "id": 92755,
-   "name": null,
-   "objectives": null,
-   "description": null,
+   "name": "Mysticisme mystérieux",
+   "objectives": "Maintenez votre réputation auprès des Gelkis et rapportez 3 essences mystiques supérieures à Haléa au village des Gelkis, en Désolace.",
+   "description": "À chaque jour qui passe, nos pillards reviennent avec de moins en moins d’armements récupérés sur des aventuriers défunts.\r\n\r\nBien que nous ne puissions pas utiliser ces pièces directement, elles sont néanmoins recyclées pour leurs matériaux. Les pièces les plus imprégnées de magie me sont envoyées, afin que je les désenchante et que je me serve de ces mystérieux composants pour enchanter nos armes, en particulier celles des chasse-vents.\r\n\r\nJ’ai besoin d’essences mystiques supérieures si je veux fournir à notre prochaine expédition un équipement digne de ce nom.",
    "progress": null,
    "completion": null,
-   "starters": [],
+   "starters": [
+    {
+     "type": "npc",
+     "id": 253096,
+     "name": "Haléa"
+    }
+   ],
    "enders": [
     {
      "type": "npc",
@@ -3340,19 +4254,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "À chaque jour qui passe, nos pillards reviennent avec de moins en moins d’armements récupérés sur des aventuriers défunts.\r\n\r\nBien que nous ne puissions pas utiliser ces pièces directement, elles sont néanmoins recyclées pour leurs matériaux. Les pièces les plus imprégnées de magie me sont envoyées, afin que je les désenchante et que je me serve de ces mystérieux composants pour enchanter nos armes, en particulier celles des chasse-vents.\r\n\r\nJ’ai besoin d’essences mystiques supérieures si je veux fournir à notre prochaine expédition un équipement digne de ce nom.",
+      "objectives": "Maintenez votre réputation auprès des Gelkis et rapportez 3 essences mystiques supérieures à Haléa au village des Gelkis, en Désolace.",
+      "name": "Mysticisme mystérieux"
+     },
+     "npc": 253096,
+     "npc_name": "Haléa",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795496642,
+     "last_seen": 1795496642
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
-    "texts": {},
-    "origins": {}
+    "texts": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture"
+    },
+    "origins": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture"
+    }
    },
-   "missing": [
-    "name",
-    "objectives",
-    "description",
-    "giver"
-   ],
-   "status": "incomplete"
+   "missing": [],
+   "status": "complete"
   },
   "92811": {
    "id": 92811,
@@ -3443,12 +4378,18 @@
   },
   "92814": {
    "id": 92814,
-   "name": null,
-   "objectives": null,
-   "description": null,
+   "name": "J’ai besoin d’un tailleur",
+   "objectives": "Maintenez votre réputation auprès des Gelkis et rapportez un masque blanc de bandit à Molkar au village des Gelkis, en Désolace.",
+   "description": "Ma compagne, Haléa, est chargée de s’assurer que nos équipements soient imprégnés de l’énergie magique appropriée.\r\n\r\nTout le concept d’enchantement est bien au-delà de ma compréhension, mais en tant que Centaure chargé de maintenir l’approvisionnement de notre village, je sais qu’Haléa est souvent en retard sur ses tâches… bien que cela ne soit pas de sa faute.\r\n\r\nJ’aimerais lui faire don de vêtements simples sur lesquels elle pour exercer ses talents. Je vois que des aventuriers traversent les tempêtes de sable avec de simples masques sur le visage. Pourriez-vous en obtenir quelques-uns ?",
    "progress": null,
    "completion": null,
-   "starters": [],
+   "starters": [
+    {
+     "type": "npc",
+     "id": 253140,
+     "name": "Molkar"
+    }
+   ],
    "enders": [],
    "zone_id": 405,
    "level": 35,
@@ -3463,28 +4404,55 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Ma compagne, Haléa, est chargée de s’assurer que nos équipements soient imprégnés de l’énergie magique appropriée.\r\n\r\nTout le concept d’enchantement est bien au-delà de ma compréhension, mais en tant que Centaure chargé de maintenir l’approvisionnement de notre village, je sais qu’Haléa est souvent en retard sur ses tâches… bien que cela ne soit pas de sa faute.\r\n\r\nJ’aimerais lui faire don de vêtements simples sur lesquels elle pour exercer ses talents. Je vois que des aventuriers traversent les tempêtes de sable avec de simples masques sur le visage. Pourriez-vous en obtenir quelques-uns ?",
+      "objectives": "Maintenez votre réputation auprès des Gelkis et rapportez un masque blanc de bandit à Molkar au village des Gelkis, en Désolace.",
+      "name": "J’ai besoin d’un tailleur"
+     },
+     "npc": 253140,
+     "npc_name": "Molkar",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795496631,
+     "last_seen": 1795496631
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
-    "texts": {},
-    "origins": {}
+    "texts": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture"
+    },
+    "origins": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture"
+    }
    },
-   "missing": [
-    "name",
-    "objectives",
-    "description",
-    "giver"
-   ],
-   "status": "incomplete"
+   "missing": [],
+   "status": "complete"
   },
   "92817": {
    "id": 92817,
-   "name": null,
-   "objectives": null,
-   "description": null,
+   "name": "Technique du cuir",
+   "objectives": "Maintenez votre réputation auprès des Gelkis et rapportez un harnais barbare à Talra au village des Gelkis, en Désolace.",
+   "description": "Malgré les nombreuses pertes que nous avons subies du fait de lames ou de carreaux dans la poitrine, il m’est presque impossible de convaincre les membres du clan Gelkis de revêtir une armure.\r\n\r\nOn m’a demandé de concevoir un gilet qui offre une protection raisonnable, sans les prétendues « irritations » dont ils se plaignent. Les fournitures sont rares, aussi je n’ose pas gaspiller un cuir précieux sur des objets sans valeur.\r\n\r\nÉtranger, pourriez-vous me rapporter un harnais susceptible de convenir à un rude Centaure ? J’aimerais apprendre de votre technique.",
    "progress": null,
    "completion": null,
-   "starters": [],
+   "starters": [
+    {
+     "type": "npc",
+     "id": 253166,
+     "name": "Talra"
+    }
+   ],
    "enders": [],
    "zone_id": 405,
    "level": 35,
@@ -3499,19 +4467,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Malgré les nombreuses pertes que nous avons subies du fait de lames ou de carreaux dans la poitrine, il m’est presque impossible de convaincre les membres du clan Gelkis de revêtir une armure.\r\n\r\nOn m’a demandé de concevoir un gilet qui offre une protection raisonnable, sans les prétendues « irritations » dont ils se plaignent. Les fournitures sont rares, aussi je n’ose pas gaspiller un cuir précieux sur des objets sans valeur.\r\n\r\nÉtranger, pourriez-vous me rapporter un harnais susceptible de convenir à un rude Centaure ? J’aimerais apprendre de votre technique.",
+      "objectives": "Maintenez votre réputation auprès des Gelkis et rapportez un harnais barbare à Talra au village des Gelkis, en Désolace.",
+      "name": "Technique du cuir"
+     },
+     "npc": 253166,
+     "npc_name": "Talra",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795496601,
+     "last_seen": 1795496601
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
-    "texts": {},
-    "origins": {}
+    "texts": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture"
+    },
+    "origins": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture"
+    }
    },
-   "missing": [
-    "name",
-    "objectives",
-    "description",
-    "giver"
-   ],
-   "status": "incomplete"
+   "missing": [],
+   "status": "complete"
   },
   "92818": {
    "id": 92818,
@@ -3676,11 +4665,11 @@
   },
   "93224": {
    "id": 93224,
-   "name": null,
-   "objectives": null,
-   "description": null,
+   "name": "Totems centaures sculptés",
+   "objectives": "Récupérez 5 totems centaures sculptés en tuant des Centaures de n’importe quel clan un peu partout en Désolace, puis rapportez-les au capitaine Pentigast à la combe de Nijel.",
+   "description": "Vous ne serez probablement pas surpris d’entendre que les deux clans centaures hésitent à accepter l’aide de quiconque n’appartient pas à leur peuple. C’est notamment vrai pour les individus tels que vous et moi, vous savez, les non-Centaures.\r\n\r\nL’une des notions que nous avons en commun, c’est le fait de savoir que la fortune fait la puissance. Or, nous avons appris que les Centaures de la région troquent des morceaux de bois sculptés. Si vous m’apportez quelques échantillons de ces derniers, je pourrais placer une commande urgente de gravures similaires. Peut-être pourrions-nous nous assurer un avantage de la sorte ?",
    "progress": null,
-   "completion": null,
+   "completion": "Je ne suis pas un Centaure, mais voilà qui ressemble à un nombre suffisant de totems. Si j’étais à leur place, je serais enchanté de recevoir ces objets en cadeau. J’ai même réussi à en récupérer quelques autres pendant votre absence.\r\n\r\nParlez-moi lorsque vous serez prêt à assurer la livraison. Je suis certain que vous ferez le bon choix quant au clan avec lequel nous allier.",
    "starters": [
     {
      "type": "npc",
@@ -3708,18 +4697,57 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Vous ne serez probablement pas surpris d’entendre que les deux clans centaures hésitent à accepter l’aide de quiconque n’appartient pas à leur peuple. C’est notamment vrai pour les individus tels que vous et moi, vous savez, les non-Centaures.\r\n\r\nL’une des notions que nous avons en commun, c’est le fait de savoir que la fortune fait la puissance. Or, nous avons appris que les Centaures de la région troquent des morceaux de bois sculptés. Si vous m’apportez quelques échantillons de ces derniers, je pourrais placer une commande urgente de gravures similaires. Peut-être pourrions-nous nous assurer un avantage de la sorte ?",
+      "objectives": "Récupérez 5 totems centaures sculptés en tuant des Centaures de n’importe quel clan un peu partout en Désolace, puis rapportez-les au capitaine Pentigast à la combe de Nijel.",
+      "name": "Totems centaures sculptés"
+     },
+     "npc": 5396,
+     "npc_name": "Capitaine Pentigast",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795365001,
+     "last_seen": 1795365001
+    },
+    "complete": {
+     "texts": {
+      "completion": "Je ne suis pas un Centaure, mais voilà qui ressemble à un nombre suffisant de totems. Si j’étais à leur place, je serais enchanté de recevoir ces objets en cadeau. J’ai même réussi à en récupérer quelques autres pendant votre absence.\r\n\r\nParlez-moi lorsque vous serez prêt à assurer la livraison. Je suis certain que vous ferez le bon choix quant au clan avec lequel nous allier."
+     },
+     "npc": 5396,
+     "npc_name": "Capitaine Pentigast",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": null,
+     "client": "1.60.1.71037",
+     "first_seen": 1795436681,
+     "last_seen": 1795436681
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
-    "texts": {},
-    "origins": {}
+    "texts": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture",
+     "completion": "capture"
+    },
+    "origins": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture",
+     "completion": "capture"
+    }
    },
-   "missing": [
-    "name",
-    "objectives",
-    "description"
-   ],
-   "status": "incomplete"
+   "missing": [],
+   "status": "complete"
   },
   "93225": {
    "id": 93225,
@@ -3806,11 +4834,11 @@
   },
   "93227": {
    "id": 93227,
-   "name": null,
-   "objectives": null,
-   "description": null,
+   "name": "Acheter leur amitié : les Gelkis",
+   "objectives": "Apportez le sac totémique à l’intendant du village des Gelkis en Désolace, afin d’augmenter considérablement votre réputation auprès de ce clan. Vous devez avoir un niveau de réputation Neutre ou supérieur auprès des Centaures du clan Gelkis.",
+   "description": "À première vue, je dirais que les Gelkis sont en difficulté. Ils sont bien moins nombreux que les Magram, et nos éclaireurs les signalent rarement en mouvement.\r\n\r\nPourtant, ils comptent toujours parmi les clans dominants de la Désolace et ont survécu jusqu’à ce jour, donc ils doivent savoir ce qu’ils font.\r\n\r\nSi vous souhaitez conclure la paix avec les Gelkis, emportez ce sac totémique jusqu’au village des Gelkis, tout au sud-ouest. Aussi primitifs soient-ils, ils doivent bien avoir un trésorier ou un intendant.",
    "progress": null,
-   "completion": null,
+   "completion": "<Molkar jette un œil dans le sac. Un sourire satisfait point sur ses lèvres, pour se figer un bref instant lorsqu’il repère un totem manifestement contrefait. Il prétend ne pas le voir.>\r\n\r\nJe ne sais pas quelle mouche a piqué un étranger pour apporter un tel cadeau à notre clan. C’est une grande faveur envers notre peuple, car le clan Magram s’est montré inhabituellement vicieux ces derniers temps.\r\n\r\nVous n’avez plus besoin de rester sur vos gardes dans notre village. Je vais en informer Uthek, qui parlera ensuite au khan.",
    "starters": [
     {
      "type": "npc",
@@ -3838,18 +4866,57 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "À première vue, je dirais que les Gelkis sont en difficulté. Ils sont bien moins nombreux que les Magram, et nos éclaireurs les signalent rarement en mouvement.\r\n\r\nPourtant, ils comptent toujours parmi les clans dominants de la Désolace et ont survécu jusqu’à ce jour, donc ils doivent savoir ce qu’ils font.\r\n\r\nSi vous souhaitez conclure la paix avec les Gelkis, emportez ce sac totémique jusqu’au village des Gelkis, tout au sud-ouest. Aussi primitifs soient-ils, ils doivent bien avoir un trésorier ou un intendant.",
+      "objectives": "Apportez le sac totémique à l’intendant du village des Gelkis en Désolace, afin d’augmenter considérablement votre réputation auprès de ce clan. Vous devez avoir un niveau de réputation Neutre ou supérieur auprès des Centaures du clan Gelkis.",
+      "name": "Acheter leur amitié : les Gelkis"
+     },
+     "npc": 5396,
+     "npc_name": "Capitaine Pentigast",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795436684,
+     "last_seen": 1795436684
+    },
+    "complete": {
+     "texts": {
+      "completion": "<Molkar jette un œil dans le sac. Un sourire satisfait point sur ses lèvres, pour se figer un bref instant lorsqu’il repère un totem manifestement contrefait. Il prétend ne pas le voir.>\r\n\r\nJe ne sais pas quelle mouche a piqué un étranger pour apporter un tel cadeau à notre clan. C’est une grande faveur envers notre peuple, car le clan Magram s’est montré inhabituellement vicieux ces derniers temps.\r\n\r\nVous n’avez plus besoin de rester sur vos gardes dans notre village. Je vais en informer Uthek, qui parlera ensuite au khan."
+     },
+     "npc": 253140,
+     "npc_name": "Molkar",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": null,
+     "client": "1.60.1.71037",
+     "first_seen": 1795437410,
+     "last_seen": 1795437410
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
-    "texts": {},
-    "origins": {}
+    "texts": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture",
+     "completion": "capture"
+    },
+    "origins": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture",
+     "completion": "capture"
+    }
    },
-   "missing": [
-    "name",
-    "objectives",
-    "description"
-   ],
-   "status": "incomplete"
+   "missing": [],
+   "status": "complete"
   },
   "93465": {
    "id": 93465,
@@ -3926,6 +4993,92 @@
     "giver"
    ],
    "status": "incomplete"
+  },
+  "94841": {
+   "id": 94841,
+   "name": "Caisse perdue",
+   "objectives": "Rapportez la caisse perdue à Friz Faiblétincelle au port de Poudremèche, sur les rives Claires.",
+   "description": "<Une étiquette manuscrite est collée sur le côté de la caisse. Sur le côté droit se trouve une carte sur laquelle figure un grand cercle rouge le long d’un rivage au sud-est, au nord d’un temple mal dessiné entouré d’eau et d’une sorte de créatures ailées. Sur le côté gauche se trouve une note écrite en majuscules.>\r\n\r\nPROPRIÉTÉ DE FRIZ FAIBLÉTINCELLE\r\n\r\nPORT DE POUDREMÈCHE\r\n\r\nATTENTION : NE PAS toucher, NE PAS ouvrir sans supervision.\r\n\r\n<Une remarque supplémentaire figure au bas de l’étiquette.>\r\n\r\nEn cas de perte, rapportez la caisse à Friz Faiblétincelle, au port de Poudremèche, sur les rives Claires.",
+   "progress": null,
+   "completion": "Où est-ce que vous avez trouvé ça, déjà ? Je suis surprise que vous soyez encore en un seul morceau. Merci à vous.\r\n\r\nVous savez quoi ? Si vous avez l’habitude de rendre service, je parie que bien des gens du coin auraient besoin de vous. Pourquoi ne pas rester un peu dans les parages ?",
+   "starters": [
+    {
+     "type": "object",
+     "id": 656789,
+     "name": null
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 255897,
+     "name": "Friz Faiblétincelle"
+    }
+   ],
+   "zone_id": 405,
+   "level": 38,
+   "reqlevel": 36,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "<Une étiquette manuscrite est collée sur le côté de la caisse. Sur le côté droit se trouve une carte sur laquelle figure un grand cercle rouge le long d’un rivage au sud-est, au nord d’un temple mal dessiné entouré d’eau et d’une sorte de créatures ailées. Sur le côté gauche se trouve une note écrite en majuscules.>\r\n\r\nPROPRIÉTÉ DE FRIZ FAIBLÉTINCELLE\r\n\r\nPORT DE POUDREMÈCHE\r\n\r\nATTENTION : NE PAS toucher, NE PAS ouvrir sans supervision.\r\n\r\n<Une remarque supplémentaire figure au bas de l’étiquette.>\r\n\r\nEn cas de perte, rapportez la caisse à Friz Faiblétincelle, au port de Poudremèche, sur les rives Claires.",
+      "objectives": "Rapportez la caisse perdue à Friz Faiblétincelle au port de Poudremèche, sur les rives Claires.",
+      "name": "Caisse perdue"
+     },
+     "npc": 656789,
+     "npc_name": "Caisse perdue",
+     "npc_type": "GameObject",
+     "npc_sex": null,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795465070,
+     "last_seen": 1795465070
+    },
+    "complete": {
+     "texts": {
+      "completion": "Où est-ce que vous avez trouvé ça, déjà ? Je suis surprise que vous soyez encore en un seul morceau. Merci à vous.\r\n\r\nVous savez quoi ? Si vous avez l’habitude de rendre service, je parie que bien des gens du coin auraient besoin de vous. Pourquoi ne pas rester un peu dans les parages ?"
+     },
+     "npc": 255897,
+     "npc_name": "Friz Faiblétincelle",
+     "npc_type": "Creature",
+     "npc_sex": 3,
+     "player_sex": 2,
+     "zone": "Rives Claires",
+     "map_id": null,
+     "client": "1.60.1.71139",
+     "first_seen": 1796244161,
+     "last_seen": 1796244161
+    }
+   },
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture",
+     "completion": "capture"
+    },
+    "origins": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture",
+     "completion": "capture"
+    }
+   },
+   "status": "capture_only",
+   "missing": []
   },
   "94872": {
    "id": 94872,
@@ -4023,9 +5176,9 @@
   },
   "96222": {
    "id": 96222,
-   "name": null,
-   "objectives": null,
-   "description": null,
+   "name": "Khan Hratha",
+   "objectives": "Rapportez le fragment de clé des Maraudines à Umarak, en Désolace.",
+   "description": "Alors que la guerre fait rage dans toute la région, les Centaures maraudines règnent sans opposition sur la vallée des Lances. Je crains qu’à la longue ils ne gagnent en arrogance et n’attisent davantage les tensions si les autres clans continuent d’ignorer leur présence.\r\n\r\nLe khan Hratha possède un fragment de clé des Maraudines, et je tiens à m’en emparer afin de m’en servir comme monnaie d’échange lors des négociations. Récupérez une embouchure de cor de guerre sur l’un des Centaures, puis utilisez-le pour défier Hratha au sommet du plus haut pic.\r\n\r\nRapportez-moi la clé, et j’aurai une proposition à vous faire.",
    "progress": null,
    "completion": null,
    "starters": [
@@ -4049,18 +5202,40 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Alors que la guerre fait rage dans toute la région, les Centaures maraudines règnent sans opposition sur la vallée des Lances. Je crains qu’à la longue ils ne gagnent en arrogance et n’attisent davantage les tensions si les autres clans continuent d’ignorer leur présence.\r\n\r\nLe khan Hratha possède un fragment de clé des Maraudines, et je tiens à m’en emparer afin de m’en servir comme monnaie d’échange lors des négociations. Récupérez une embouchure de cor de guerre sur l’un des Centaures, puis utilisez-le pour défier Hratha au sommet du plus haut pic.\r\n\r\nRapportez-moi la clé, et j’aurai une proposition à vous faire.",
+      "objectives": "Rapportez le fragment de clé des Maraudines à Umarak, en Désolace.",
+      "name": "Khan Hratha"
+     },
+     "npc": 253066,
+     "npc_name": "Umarak",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795437283,
+     "last_seen": 1795437283
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
-    "texts": {},
-    "origins": {}
+    "texts": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture"
+    },
+    "origins": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture"
+    }
    },
-   "missing": [
-    "name",
-    "objectives",
-    "description"
-   ],
-   "status": "incomplete"
+   "missing": [],
+   "status": "complete"
   },
   "97265": {
    "id": 97265,
@@ -4105,13 +5280,25 @@
   },
   "97284": {
    "id": 97284,
-   "name": null,
-   "objectives": null,
-   "description": null,
+   "name": "La vengeance de Vahlarriel",
+   "objectives": "Éliminez des Orcs de la Lame ardente à la forteresse de Hache-Tonnerre, en Désolace, puis retournez auprès de Vahlarriel Tueur-de-démons à la combe de Nijel.",
+   "description": "Si Malem est encore en vie, je soupçonne les orcs de la Lame ardente de s’attendre à ce que quelqu’un parte bientôt à sa recherche. Ils seront assurément prêts à livrer bataille.\r\n\r\nJe préférerais que vous fassiez profil bas et évitiez de croiser leur route, mais il est bien plus probable qu’ils cherchent à vous affronter à la moindre occasion, lame contre Lame ardente.\r\n\r\nAlors, autant commencer à tenir les comptes dès maintenant. Tuez-en autant que vous le pourrez, et je saurai récompenser vos efforts.",
    "progress": null,
-   "completion": null,
-   "starters": [],
-   "enders": [],
+   "completion": "Beau travail. Avec tous les coups que vous avez portés à ces imbéciles de Hache-Tonnerre, ils réfléchiront à deux fois avant de piller une nouvelle caravane de passage.\r\n\r\nAvec un peu de chance, ils resteront terrés derrière leurs palissades assez longtemps pour finir par disparaître d’eux-mêmes.",
+   "starters": [
+    {
+     "type": "npc",
+     "id": 5642,
+     "name": "Vahlarriel Demonslayer"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 5642,
+     "name": "Vahlarriel Demonslayer"
+    }
+   ],
    "zone_id": 405,
    "level": 33,
    "reqlevel": 30,
@@ -4125,19 +5312,57 @@
    "placeholders": [],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Si Malem est encore en vie, je soupçonne les orcs de la Lame ardente de s’attendre à ce que quelqu’un parte bientôt à sa recherche. Ils seront assurément prêts à livrer bataille.\r\n\r\nJe préférerais que vous fassiez profil bas et évitiez de croiser leur route, mais il est bien plus probable qu’ils cherchent à vous affronter à la moindre occasion, lame contre Lame ardente.\r\n\r\nAlors, autant commencer à tenir les comptes dès maintenant. Tuez-en autant que vous le pourrez, et je saurai récompenser vos efforts.",
+      "objectives": "Éliminez des Orcs de la Lame ardente à la forteresse de Hache-Tonnerre, en Désolace, puis retournez auprès de Vahlarriel Tueur-de-démons à la combe de Nijel.",
+      "name": "La vengeance de Vahlarriel"
+     },
+     "npc": 5642,
+     "npc_name": "Vahlarriel Demonslayer",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": 1443,
+     "client": "1.60.1.71037",
+     "first_seen": 1795375663,
+     "last_seen": 1795375663
+    },
+    "complete": {
+     "texts": {
+      "completion": "Beau travail. Avec tous les coups que vous avez portés à ces imbéciles de Hache-Tonnerre, ils réfléchiront à deux fois avant de piller une nouvelle caravane de passage.\r\n\r\nAvec un peu de chance, ils resteront terrés derrière leurs palissades assez longtemps pour finir par disparaître d’eux-mêmes."
+     },
+     "npc": 5642,
+     "npc_name": "Vahlarriel Demonslayer",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Désolace",
+     "map_id": null,
+     "client": "1.60.1.71037",
+     "first_seen": 1795378431,
+     "last_seen": 1795378431
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
-    "texts": {},
-    "origins": {}
+    "texts": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture",
+     "completion": "capture"
+    },
+    "origins": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture",
+     "completion": "capture"
+    }
    },
-   "missing": [
-    "name",
-    "objectives",
-    "description",
-    "giver"
-   ],
-   "status": "incomplete"
+   "missing": [],
+   "status": "complete"
   }
  }
 }

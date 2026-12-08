@@ -10,7 +10,13 @@ registry holds (data/zones/**/quests.json):
   `capture` (`source.texts`, `source.origins`); the base import keeps it (pipeline/foreverdb/importer.py);
 - a text the registry already has is never replaced (D13): when the capture differs from it (a quest Forever
   rewrote), it is listed, redoing it is a human decision;
-- a quest with no giver (or ender) NPC in the registry gets the captured one, if the game said it is a creature.
+- a quest with no giver (or ender) NPC in the registry gets the captured one, if the game said it is a creature;
+- a captured quest no registry holds (new in Forever, absent from the Forever Database) is added, status
+  `capture_only`, when the QuestieDB addon of the game knows it (`node tools/questiedb.ts` exports it to
+  .data/questiedb/forever.json): its category comes from QuestieDB's zone (else `uncategorized`), its givers, enders,
+  levels and side too; its texts from the capture, else its quest log name and objectives from QuestieDB (channel
+  `questiedb`, replaced by the next capture). Its speaker NPCs missing from the category get a minimal record
+  (name, title, side, sex from the capture; no 3D model, no game voice).
 
 The captured text is the one the player saw: their name, class and race were put in by the game. The name becomes
 `<nom>` (always a form of address, pipeline/narration.py); the class and the race only when they are a form of
@@ -33,7 +39,12 @@ from pipeline.quests import registry as quest_registry
 from pipeline.text import looks_english
 from pipeline.wowhead.parse import placeholders
 
-FILLED_BY_US = ("capture", "client_cache", "wowdata")  # texts filled from the game side: no difference listed
+CAPTURE_ONLY = "capture_only"
+QUESTIEDB = storage.REPO_ROOT / ".data" / "questiedb" / "forever.json"  # tools/questiedb.ts
+FALLBACK_ZONE = "uncategorized"
+NPC_SEX = {2: "male", 3: "female"}  # UnitSex
+FILLED_BY_US = ("capture", "client_cache", "wowdata", "questiedb")  # texts filled by us: no difference listed
+UNDER_CAPTURE = ("questiedb",)  # channels whose text a capture replaces (QuestieDB: the quest log's name, objectives)
 SAME = 0.85  # word similarity at or above which a captured text is the registry's (punctuation, spacing, names)
 FILLS = {"detail": {"description": "text", "objectives": "objectives"}, "complete": {"completion": "text"}}
 SPEAKERS = {"detail": ("starters", "giverID", "giverName", "giverType"),
@@ -111,6 +122,8 @@ def fill(record: dict, texts: dict[str, str | None], channel: str, result: dict)
         if not value:
             continue
         current = record.get(field)
+        if current and channel == "capture" and channels.get(field) in UNDER_CAPTURE:
+            current = None
         if current:
             if channels.get(field) not in FILLED_BY_US and field != "name":
                 score = similarity(current, value)
@@ -125,11 +138,12 @@ def fill(record: dict, texts: dict[str, str | None], channel: str, result: dict)
 
 
 def refresh(record: dict) -> None:
-    """Placeholders, missing fields and status after texts changed."""
+    """Placeholders, missing fields and status after texts changed (a quest known only from captures stays so)."""
     record["placeholders"] = sorted(set(placeholders(record.get("description")) +
                                         placeholders(record.get("objectives"))))
     record["missing"] = quest_registry.missing_fields(record)
-    record["status"] = "incomplete" if record["missing"] else "complete"
+    if record.get("status") != CAPTURE_ONLY:
+        record["status"] = "incomplete" if record["missing"] else "complete"
 
 
 def apply(record: dict, kind: str, cap: dict) -> dict:
@@ -151,14 +165,147 @@ def apply(record: dict, kind: str, cap: dict) -> dict:
     return result
 
 
-def import_captures(captures: dict, zones_dir: Path | None = None, dry_run: bool = False) -> dict:
+# --- quests no registry holds -------------------------------------------------------------------
+
+def load_questiedb(path: Path | None = None) -> dict | None:
+    """The QuestieDB export (tools/questiedb.ts), or None when it was never made."""
+    data = storage.read_json(path or QUESTIEDB)
+    return data if data and data.get("quests") else None
+
+
+def questiedb_stamp(qdb: dict) -> str:
+    meta = qdb.get("meta") or {}
+    return f"questiedb {meta.get('version')} {(meta.get('commit') or '')[:7]}".strip()
+
+
+def category_of(zone: int | None, catalog: dict, parents: dict | None = None) -> str:
+    """Catalogue key of a QuestieDB zone (AreaTable ID, or QuestSort ID < 0): the category with that ID, else the
+    first one up the zone's parent chain (the Forever Database's zones.json), else uncategorized."""
+    by_id = {int(z["id"]): key for key, z in catalog["zones"].items()}
+    seen = 0
+    while zone is not None and seen < 12:
+        if int(zone) in by_id:
+            return by_id[int(zone)]
+        zone = ((parents or {}).get(str(zone)) or {}).get("parent")
+        seen += 1
+    return FALLBACK_ZONE
+
+
+def _speakers(refs: dict, npcs: dict, kinds: tuple[str, ...]) -> list[dict]:
+    out = []
+    for kind in kinds:
+        for sid in refs.get(kind) or []:
+            npc = (npcs.get(str(sid)) or {}) if kind == "npc" else {}
+            out.append({"type": kind, "id": sid, "name": npc.get("name_fr") or npc.get("name")})
+    return out
+
+
+def new_record(qid: int, quest: dict, npcs: dict, zone_id: int | None, stamp: str) -> dict:
+    """A quest seen in game that no registry holds, from QuestieDB's facts (no text: the captures bring them)."""
+    record = {"id": qid, **dict.fromkeys(quest_registry.TEXT_FIELDS),
+              "starters": _speakers(quest.get("starters") or {}, npcs, ("npc", "object", "item")),
+              "enders": _speakers(quest.get("enders") or {}, npcs, ("npc", "object")),
+              "zone_id": zone_id, "level": quest.get("level"), "reqlevel": quest.get("reqlevel"),
+              "side": quest.get("side") if quest.get("side") in ("alliance", "horde", "both") else None,
+              "xp": None, "money": None, "forever": {"status": "new", "patch": None}, "placeholders": [],
+              "not_french": [], "wowhead": None, "capture": None,
+              "source": {"questiedb": stamp, "texts": {}, "origins": {}}, "status": CAPTURE_ONLY}
+    record["missing"] = quest_registry.missing_fields(record)
+    return record
+
+
+def new_npc(nid: int, npc: dict, caps: list[dict], stamp: str) -> dict:
+    """A speaker NPC of a new quest: QuestieDB's name, title and side, the capture's name and sex."""
+    name = next((c.get("name") for c in caps if c.get("name")), None)
+    sex = next((NPC_SEX.get(c.get("sex")) for c in caps if NPC_SEX.get(c.get("sex"))), None)
+    react = npc.get("react") or ""
+    record = {
+        "id": nid, "name": name or npc.get("name_fr") or npc.get("name"), "title": npc.get("title_fr"),
+        "type": None, "classification": None,
+        "react": {"alliance": 1 if "A" in react else None, "horde": 1 if "H" in react else None} if react else None,
+        "faction": None, "zones": sorted({c["zone"] for c in caps if c.get("zone")}), "coords": {}, "levels": None,
+        "display_id": None, "quests_started": npc.get("starts") or [], "quests_ended": npc.get("ends") or [],
+        "forever": {"status": "new"},
+        "voice": {"source": None, "kind": "unknown", "reason": "no_game_voice_data"}, "model": None,
+        "sex": {"value": sex, "source": "capture"} if sex else None,
+        "wowhead": None, "wowhead_classic": None, "source": {"questiedb": stamp, "capture": True},
+    }
+    record["missing"] = [f for f in ("name", "display_id") if not record[f]] + ["voice"]
+    return record
+
+
+def add_unknown(by_quest: dict[int, list], qdb: dict, zones_dir: Path, dry_run: bool, report: dict) -> None:
+    """The captured quests no registry holds, into the category QuestieDB gives them (status capture_only)."""
+    from pipeline.foreverdb.importer import DATA_DIR
+    from pipeline.npcs import registry as npc_registry
+    catalog = storage.read_json(storage.DATA_DIR / "zones.json") or {"zones": {}}
+    parents = (storage.read_json(DATA_DIR / "zones.json") or {}).get("zones") or {}
+    stamp = questiedb_stamp(qdb)
+    qdb_npcs = qdb.get("npcs") or {}
+    by_category: dict[str, list[int]] = collections.defaultdict(list)
+    for qid in report["unknown"]:
+        quest = (qdb.get("quests") or {}).get(str(qid))
+        if quest is None:
+            report["not_in_questiedb"].append(qid)
+            continue
+        by_category[category_of(quest.get("zone"), catalog, parents)].append(qid)
+    for key, qids in sorted(by_category.items()):
+        zone = catalog["zones"].get(key) or {}
+        folder = zones_dir / key
+        quests_file = storage.read_json(folder / "quests.json") or {}
+        npcs_file = storage.read_json(folder / "npcs.json") or {}
+        quests, npcs = quests_file.get("quests") or {}, npcs_file.get("npcs") or {}
+        heard: dict[int, list[dict]] = collections.defaultdict(list)
+        for qid in qids:
+            record = new_record(qid, qdb["quests"][str(qid)], qdb_npcs, zone.get("id"), stamp)
+            for kind, cap in sorted(by_quest[qid], key=lambda kc: kc[0] != "detail"):
+                apply(record, kind, cap)
+                _, id_key, name_key, type_key = SPEAKERS[kind]
+                if cap.get(type_key) == "Creature" and isinstance(cap.get(id_key), int):
+                    heard[cap[id_key]].append({"name": cap.get(name_key), "sex": cap.get("npcSex"),
+                                               "zone": cap.get("zone")})
+            # no start capture: the name the turn-in showed, else QuestieDB's quest log name and objectives
+            result = {"filled": [], "differs": []}
+            fill(record, {"name": next((convert_text(c.get("title")) for _, c in by_quest[qid] if c.get("title")),
+                                       None)}, "capture", result)
+            quest = qdb["quests"][str(qid)]
+            fill(record, {"name": quest.get("name_fr"),
+                          "objectives": "\n".join(quest.get("objectives_fr") or []) or None}, "questiedb", result)
+            refresh(record)
+            quests[str(qid)] = record
+            report["added"].append({"quest": qid, "zone": key, "title": record.get("name"),
+                                    "kinds": sorted(k for k, _ in by_quest[qid]), "missing": record["missing"]})
+            for speaker in record["starters"] + record["enders"]:
+                if speaker.get("type") == "npc":
+                    heard.setdefault(speaker["id"], [])
+        for nid, caps in sorted(heard.items()):
+            if str(nid) in npcs:
+                continue
+            npcs[str(nid)] = new_npc(nid, qdb_npcs.get(str(nid)) or {}, caps, stamp)
+            report["npcs_added"].append({"npc": nid, "zone": key, "name": npcs[str(nid)]["name"]})
+        if dry_run:
+            continue
+        header = {"zone": key, "zone_id": zone.get("id"), "zone_name": zone.get("name"), "updated_at": storage.now()}
+        quests = {int(k): v for k, v in quests.items()}
+        npcs = {int(k): v for k, v in npcs.items()}
+        storage.write_json(folder / "quests.json", {"schema": quest_registry.SCHEMA, "source": {}, **quests_file,
+                                                    **header, "summary": quest_registry.summarize(quests),
+                                                    "quests": storage.by_id(quests)})
+        storage.write_json(folder / "npcs.json", {"schema": npc_registry.SCHEMA, "source": {}, **npcs_file, **header,
+                                                  "summary": npc_registry.summarize(npcs),
+                                                  "npcs": storage.by_id(npcs)})
+
+
+def import_captures(captures: dict, zones_dir: Path | None = None, dry_run: bool = False,
+                    questiedb: dict | None = None) -> dict:
     zones_dir = zones_dir or storage.ZONES_DIR
     by_quest = collections.defaultdict(list)
     wanted = latest(captures)
     for (qid, kind), cap in wanted.items():
         by_quest[qid].append((kind, cap))
     report: dict = {"captures": len(wanted), "matched": 0, "unknown": [], "filled": [], "differs": [],
-                    "speakers": [], "zones": collections.Counter()}
+                    "speakers": [], "zones": collections.Counter(), "added": [], "npcs_added": [],
+                    "not_in_questiedb": []}
     seen: set[int] = set()
     for path in sorted(zones_dir.glob("**/quests.json")):
         data = storage.read_json(path) or {}
@@ -186,6 +333,8 @@ def import_captures(captures: dict, zones_dir: Path | None = None, dry_run: bool
             storage.write_json(path, data)
     report["unknown"] = sorted(qid for qid in by_quest if qid not in seen)
     report["zones"] = dict(report["zones"])
+    if report["unknown"] and questiedb:
+        add_unknown(by_quest, questiedb, zones_dir, dry_run, report)
     return report
 
 
@@ -201,6 +350,12 @@ def summary(report: dict) -> list[str]:
     lines.append(f"differs from the registry (kept, human decision): {len(report['differs'])}")
     lines += [f"  {r['quest']} {r['kind']} {r['field']} {r['score']:.2f} {r['title']} ({r['zone']})"
               for r in report["differs"]]
-    if report["unknown"]:
-        lines.append(f"quests no registry holds: {report['unknown']}")
+    if report["added"]:
+        lines.append(f"added from captures (capture_only, facts from QuestieDB): {len(report['added'])}")
+        lines += [f"  {zone}: {n}" for zone, n in collections.Counter(r["zone"] for r in report["added"]).most_common()]
+        lines.append(f"speaker NPCs added: {len(report['npcs_added'])}")
+    if report["not_in_questiedb"]:
+        lines.append(f"quests no registry holds, unknown to QuestieDB (left out): {report['not_in_questiedb']}")
+    elif report["unknown"] and not report["added"]:
+        lines.append(f"quests no registry holds (no QuestieDB export: node tools/questiedb.ts): {report['unknown']}")
     return lines

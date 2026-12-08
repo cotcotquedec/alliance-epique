@@ -427,9 +427,9 @@
   },
   "96800": {
    "id": 96800,
-   "name": null,
-   "objectives": null,
-   "description": null,
+   "name": "Retard de retour",
+   "objectives": "Récupérez La Magie perdue des maîtres des runes au monastère Écarlate.",
+   "description": "Vous, là, <classe>. J’aurais une affaire pour laquelle un coup de main ne serait pas de refus.\r\n\r\nIl se trouve que je rédige justement une thèse sur les anciens maîtres des runes marteaux-hardis de Grim Batol, et il me manque un certain tome pour achever mes recherches. D’après nos registres, un mage du nom de Doan a emprunté ce livre à l’ancienne bibliothèque de Dalaran avant la Troisième guerre et ne l’a jamais rendu !\r\n\r\nL’arcaniste Doan se terre désormais au monastère Écarlate, dans les clairières de Tirisfal. Rapportez-moi ce livre et vous recevrez une généreuse récompense.",
    "progress": null,
    "completion": null,
    "starters": [
@@ -456,21 +456,45 @@
     "status": null,
     "patch": null
    },
-   "placeholders": [],
+   "placeholders": [
+    "classe"
+   ],
    "not_french": [],
    "wowhead": null,
-   "capture": null,
+   "capture": {
+    "detail": {
+     "texts": {
+      "description": "Vous, là, <classe>. J’aurais une affaire pour laquelle un coup de main ne serait pas de refus.\r\n\r\nIl se trouve que je rédige justement une thèse sur les anciens maîtres des runes marteaux-hardis de Grim Batol, et il me manque un certain tome pour achever mes recherches. D’après nos registres, un mage du nom de Doan a emprunté ce livre à l’ancienne bibliothèque de Dalaran avant la Troisième guerre et ne l’a jamais rendu !\r\n\r\nL’arcaniste Doan se terre désormais au monastère Écarlate, dans les clairières de Tirisfal. Rapportez-moi ce livre et vous recevrez une généreuse récompense.",
+      "objectives": "Récupérez La Magie perdue des maîtres des runes au monastère Écarlate.",
+      "name": "Retard de retour"
+     },
+     "npc": 264265,
+     "npc_name": "Magus Olvek",
+     "npc_type": "Creature",
+     "npc_sex": 2,
+     "player_sex": 2,
+     "zone": "Cité de Dalaran",
+     "map_id": 1416,
+     "client": "1.60.1.70959",
+     "first_seen": 1794974901,
+     "last_seen": 1794974901
+    }
+   },
    "source": {
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)",
-    "texts": {},
-    "origins": {}
+    "texts": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture"
+    },
+    "origins": {
+     "description": "capture",
+     "objectives": "capture",
+     "name": "capture"
+    }
    },
-   "missing": [
-    "name",
-    "objectives",
-    "description"
-   ],
-   "status": "incomplete"
+   "missing": [],
+   "status": "complete"
   }
  }
 }
