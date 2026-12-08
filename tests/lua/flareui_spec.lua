@@ -168,11 +168,8 @@ describe("FlareUI's quest tracker", function()
     local list = PlayerFrame.ListPanel()
     assert.truthy(rawget(list, "ForeverSpeechFlare")) -- the play list's box
     assert.is_false(list.NineSlice:IsShown())
-    ForeverSpeech.Companions.Open()
-    assert.truthy(rawget(ForeverSpeech.Companions.Window(), "ForeverSpeechFlare"))
     local trace = table.concat(ForeverSpeechDB.trace, "\n")
     assert.truthy(trace:find("style: FlareUI look on the main window", 1, true))
-    assert.truthy(trace:find("style: FlareUI look on the companions window", 1, true))
 
     setup({ portrait = true, look = false }) -- a FlareUI without its window style: the game's frames
     PlayerFrame = ForeverSpeech.PlayerFrame

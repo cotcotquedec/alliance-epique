@@ -77,7 +77,6 @@ local QUEST_ICON = "Interface\\GossipFrame\\AvailableQuestIcon"
 -- Lines of Elise (2026-10-11), in the list and, without her portrait, in place of the NPC model: a map for a zone
 -- introduction, a holy light for a level-up line (unverified on Forever: icons of the Classic client).
 local LINE_ICON = { zone = "Interface\\Icons\\INV_Misc_Map_01", level = "Interface\\Icons\\Spell_Holy_HolyBolt",
-  companion = "Interface\\Icons\\Spell_Holy_PrayerOfFortitude", -- companion: a friendship tier (D18, 2026-10-15)
   book = "Interface\\Icons\\INV_Misc_Book_09", gossip = "Interface\\GossipFrame\\GossipGossipIcon" } -- 2026-10-21
 -- Portraits of the addon's own speakers, in place of a model (2026-10-15): Elise (D9), painted for the addon
 -- (docs/elise/), a 256 x 256 uncompressed TGA like the other media, cropped to the model's frame. Unverified on
@@ -637,7 +636,6 @@ local function listRow(panel, i)
     if (self.questID or self.line) and GameTooltip then
       GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
       GameTooltip:SetText(self.line == "zone" and L.PART_ZONE or self.line == "level" and L.PART_LEVEL
-        or self.line == "companion" and L.PART_COMPANION
         or self.line == "book" and L.PART_BOOK or self.line == "gossip" and L.PART_GOSSIP
         or self.part == "complete" and L.PART_COMPLETE or L.PART_DETAIL)
       GameTooltip:AddLine(L.PLAYLIST_HINT, 0.8, 0.8, 0.8)
@@ -704,7 +702,7 @@ local function questHeight()
   return h
 end
 
--- (2026-10-21: the quest tab is the window's only tab; the companions, its other panel, have their own window)
+-- (2026-10-21: the quest tab is the window's only tab)
 local function tabHeight()
   -- the quest panel starts under the title bar (HEADER_HEIGHT, forgotten by the third pass: 34 pixels short)
   return frame.headerExtra + HEADER_HEIGHT + (rawget(frame, "questFit") or questHeight())
@@ -1056,7 +1054,7 @@ local function buildOptionsButton(f, close)
   f.optionsButton = b
 end
 
--- Buttons in the title bar, left of the options gear (2026-10-21; the companions' side tab moved here): def = { key,
+-- Buttons in the title bar, left of the options gear (2026-10-21): def = { key,
 -- icon, tooltip(fn(tooltip)), isOn(fn), onClick(fn) }; registered at load time, built with the window, lit while on.
 function updateHeaderButtons()
   for _, b in ipairs(headerButtons) do
@@ -1890,9 +1888,9 @@ end
 
 -- Puts a line of Elise in the quest tab (2026-10-11): its name (the zone, the level), Elise, its icon in place of a
 -- model, her text (option showText); no objectives, no rewards.
-local SUMMARY = { zone = "ZONE_SUMMARY", level = "LEVEL_SUMMARY", companion = "COMPANION_SUMMARY",
+local SUMMARY = { zone = "ZONE_SUMMARY", level = "LEVEL_SUMMARY",
   book = "BOOK_SUMMARY", gossip = "GOSSIP_SUMMARY" }
-local HEADER = { zone = "EXPLORATION", level = "LEVEL_HEADER", companion = "COMPANIONS", book = "BOOK_HEADER",
+local HEADER = { zone = "EXPLORATION", level = "LEVEL_HEADER", book = "BOOK_HEADER",
   gossip = "GOSSIP_HEADER" }
 
 local function fillLine(kind, id)

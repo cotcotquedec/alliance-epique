@@ -1,4 +1,4 @@
-"""Generate addon/ForeverSpeech/data/index.lua (index contract v9, CLAUDE.md section 8).
+"""Generate addon/ForeverSpeech/data/index.lua (index contract v10, CLAUDE.md section 8).
 
 Inputs:
 - the zone registries data/zones/**/{quests,npcs}.json: quest -> giver and ender NPCs, NPC -> display ID
@@ -13,8 +13,7 @@ ID, French and English names, her text (the client's speech synthesis reads it w
 audio entry once made (data/zones/<group>/@intros/{scripts,audio}.json). v6 (2026-10-11): her level-up lines, by
 level, the same way (data/zones/@elise/levels/). v7 (2026-10-14): the level of each quest (the registries'), for the
 player window's level badge when the quest is not in the quest log. v8 (2026-10-15): the companion journal's
-friendship tiers and Elise's lines for each tier (D18, data/zones/@elise/companions/), by line ID (tier place x 100
-+ variant). v9 (2026-10-21): the books read by Elise (D19, data/zones/@books/), by the key of their French title
+friendship tiers and Elise's lines (D18; removed in v10, 2026-12-08, with the journal). v9 (2026-10-21): the books read by Elise (D19, data/zones/@books/), by the key of their French title
 (pipeline/match.py fs_key), page by page, each page a list of {fp, intro} (fp: fs_fp of the page's text, to tell two
 books of the same title apart); and the NPCs' dialogue pages that have an audio (D14, D15: a refused take still
 plays), by NPC: {page, words, intro} (words: the fs_norm tokens of the base text, for the addon's matching in game).
@@ -28,14 +27,13 @@ import argparse
 import json
 from pathlib import Path
 
-from pipeline import books as book_pages, companion_lines, narrator
+from pipeline import books as book_pages, narrator
 from pipeline.match import from_markup, fs_key, words
 
-INDEX_VERSION = 9  # v3 (2026-10-06): kind "complete" and the ender of each quest; v4 (2026-10-10): the narrator;
+INDEX_VERSION = 10  # v3 (2026-10-06): kind "complete" and the ender of each quest; v4 (2026-10-10): the narrator;
 # v5 (2026-10-11): zones, Elise's zone introductions; v6 (2026-10-11): levels, her level-up lines;
 # v7 (2026-10-14): the level of each quest; v8 (2026-10-15): companions, the friendship tiers and Elise's lines;
-# v9 (2026-10-21): books (D19) and dialogues (D14)
-COMPANION_TIER_FIELDS = ("key", "name", "nameF", "from", "rank")
+# v9 (2026-10-21): books (D19) and dialogues (D14); v10 (2026-12-08): no more companions (the journal is removed)
 FIELD_ORDER = ("npc", "voice", "file", "fileF", "dur", "src")
 NPC_FIELD_ORDER = ("display", "name")
 KINDS = ("detail", "complete")  # acceptance (D6) and turn-in texts; never the progress text
@@ -105,12 +103,11 @@ def _fields(lines: list[str], indent: str, entry: dict, order: tuple[str, ...]) 
 def render_index(quests: dict[int, dict[str, dict]], givers: dict[int, int] | None = None,
                  npcs: dict[int, dict] | None = None, enders: dict[int, int] | None = None,
                  zones: dict[int, dict] | None = None, levels: dict[int, dict] | None = None,
-                 quest_levels: dict[int, int] | None = None, companions: dict | None = None,
+                 quest_levels: dict[int, int] | None = None,
                  books: dict | None = None, dialogues: dict | None = None) -> str:
     """quests: questID -> {kind -> audio entry}; givers / enders: questID -> giver / ender NPC id;
     npcs: NPC id -> {display, name}; zones: map ID -> {area, name, nameEn, text, intro: audio entry or None};
-    quest_levels: questID -> quest level (v7); companions: load_companions (v8); books: load_books, dialogues:
-    load_dialogues (v9)."""
+    quest_levels: questID -> quest level (v7); books: load_books, dialogues: load_dialogues (v9)."""
     givers = givers or {}
     enders = enders or {}
     npcs = npcs or {}
@@ -156,21 +153,7 @@ def render_index(quests: dict[int, dict[str, dict]], givers: dict[int, int] | No
             _fields(lines, "        ", entry["intro"], INTRO_FIELD_ORDER)
             lines.append("      },")
         lines.append("    },")
-    lines += ["  },", "  companions = {", "    tiers = {"]
-    for tier in (companions or {}).get("tiers", []):
-        fields = ", ".join(f"{k} = {lua_value(tier[k])}" for k in COMPANION_TIER_FIELDS if tier.get(k) is not None)
-        lines.append(f"      {{ {fields} }},")
-    lines += ["    },", "    lines = {"]
-    for line_id in sorted((companions or {}).get("lines", {})):
-        entry = companions["lines"][line_id]
-        lines.append(f"      [{int(line_id)}] = {{")
-        _fields(lines, "        ", entry, ("tier", "text"))
-        if entry.get("intro"):
-            lines.append("        intro = {")
-            _fields(lines, "          ", entry["intro"], INTRO_FIELD_ORDER)
-            lines.append("        },")
-        lines.append("      },")
-    lines += ["    },", "  },", "  books = {"]
+    lines += ["  },", "  books = {"]
     for key in sorted(books or {}):
         book = books[key]
         lines += [f"    [{lua_string(key)}] = {{", f"      title = {lua_string(book['title'])},", "      pages = {"]
@@ -289,24 +272,6 @@ def load_levels(zones_dir: Path) -> dict[int, dict]:
             for level, s in scripts.items() if s.get("text")}
 
 
-def load_companions(zones_dir: Path) -> dict:
-    """Elise's companion lines (D18, data/zones/@elise/companions/, pipeline/companion_lines/): {"tiers": [...],
-    "lines": {ID: {tier, text, intro}}}, the tiers in order; empty without the scripts. Audio: audio.json, section
-    "companion", by line ID (tier place x 100 + variant, as the Elise loop writes it)."""
-    folder = zones_dir / companion_lines.KEY
-    if not (folder / "scripts.json").exists():
-        return {}
-    scripts = json.loads((folder / "scripts.json").read_text(encoding="utf-8"))
-    audio = (json.loads((folder / "audio.json").read_text(encoding="utf-8")).get("companion") or {}) \
-        if (folder / "audio.json").exists() else {}
-    tiers = [{"key": t["key"], "name": t["name_m"], "nameF": t["name_f"], "from": int(t["from_seconds"]),
-              "rank": t.get("rank")} for t in scripts["tiers"]]
-    lines = {line["id"]: {"tier": line["tier"], "text": line["text"],
-                          "intro": _intro((audio.get(str(line["id"])) or {}).get("m"))}
-             for line in companion_lines.lines(scripts)}
-    return {"tiers": tiers, "lines": lines}
-
-
 def _voiced(item: dict | None, npc: int, src: str, female: dict | None = None) -> dict | None:
     """An index audio entry (v9) from an audio.json variant entry (and the female one, if any)."""
     if not item:
@@ -383,20 +348,18 @@ def main(argv: list[str] | None = None) -> None:
     voices = json.loads(voices_file.read_text(encoding="utf-8"))["npcs"] if voices_file.exists() else {}
     entries = {**load_audio(args.zones, voices), **load_entries(args.entries)}
     zones, levels = load_zones(args.zones), load_levels(args.zones)
-    quest_levels, companions = load_quest_levels(args.zones), load_companions(args.zones)
+    quest_levels = load_quest_levels(args.zones)
     books, dialogues = load_books(args.zones), load_dialogues(args.zones, voices)
-    if zones or levels or companions or books \
+    if zones or levels or books \
             or any(narrator.is_narrator(e.get("npc")) for kinds in entries.values() for e in kinds.values()):
         npcs[narrator.NARRATOR_ID] = {"name": (voices.get(str(narrator.NARRATOR_ID)) or {}).get("name", narrator.NAME)}
-    args.out.write_text(render_index(entries, givers, npcs, enders, zones, levels, quest_levels, companions, books,
+    args.out.write_text(render_index(entries, givers, npcs, enders, zones, levels, quest_levels, books,
                                      dialogues), encoding="utf-8")
     kinds = {k: sum(1 for e in entries.values() if k in e) for k in KINDS}
     print(f"wrote {args.out}: {len(givers)} quest givers, {len(enders)} enders, {len(npcs)} NPCs, "
           f"{len(quest_levels)} quest levels, "
           f"audio {kinds}, zones {len(zones)} ({sum(1 for z in zones.values() if z['intro'])} with audio), "
           f"levels {len(levels)} ({sum(1 for v in levels.values() if v['intro'])} with audio), "
-          f"companion lines {len(companions.get('lines', {}))} "
-          f"({sum(1 for v in companions.get('lines', {}).values() if v['intro'])} with audio), "
           f"books {len(books)} ({sum(1 for b in books.values() for p in b['pages'].values() for e in p if e['intro'])} "
           f"pages with audio), dialogues {sum(len(v) for v in dialogues.values())} pages of {len(dialogues)} NPCs; "
           f"{args.out.stat().st_size} bytes")

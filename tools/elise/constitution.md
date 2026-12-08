@@ -16,12 +16,8 @@ catégorie par catégorie, dans l'ordre des niveaux, sur ce que le lancement cou
 sont dans aucune catégorie : avec `--all`, ou `--group G` sans `--category`), ou `--group G [--category C]…`.
 Aussi **ses répliques de niveau** (2026-10-11) : une par niveau gagné (2 à 60), qui racontent une seule histoire
 (`pipeline/level_lines/`, `data/zones/@elise/levels/`, section `levels`, audio dans la section `level` ; avec
-`--all` seulement). Aussi **ses répliques de compagnon** (D18, 2026-10-15) : dix par palier d'amitié, l'une d'elles
-dite quand un compagnon franchit ce palier, écrites à la main (`pipeline/companion_lines/`,
-`data/zones/@elise/companions/`, section `lines`, audio dans la section `companion`, fichier
-`1000000/<ID>_companion.ogg`, ID = place du palier × 100 + variante ; avec `--all` seulement). `--kind zone` ne fait
-que les présentations de zone, `--kind level` que les répliques de niveau, `--kind companion` que les répliques de
-compagnon, `--kind quest` que les répliques de quête. En jeu, sa voix remplace la synthèse vocale au `/reload`
+`--all` seulement). `--kind zone` ne fait que les présentations de zone, `--kind level` que les répliques de niveau,
+`--kind quest` que les répliques de quête. En jeu, sa voix remplace la synthèse vocale au `/reload`
 suivant.
 
 L'oracle dit oui quand aucune réplique couverte n'attend dans cette exécution : chacune est en place, ou n'a pas été

@@ -151,7 +151,7 @@ def test_index_v9_books_and_dialogues(tmp_path, registry):
                                 "intro": {"npc": 197, "voice": "npc197@q1234567", "file": voiced["file"],
                                           "fileF": None, "dur": 3.0, "src": "qwen"}}]}
     lua = build_index.render_index({}, books=books, dialogues=dialogues)
-    assert "version = 9," in lua
+    assert "version = 10," in lua
     assert '["chronique"] = {\n      title = "Chronique",' in lua
     assert 'page = "7590", words = "hé vous avez l air"' in lua
     assert 'src = "qwen" }' in lua and "fileF" not in lua.split("dialogues = {")[1]

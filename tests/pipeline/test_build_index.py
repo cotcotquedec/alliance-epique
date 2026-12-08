@@ -8,7 +8,7 @@ from pipeline.build_index import load_audio, load_registries, main, render_index
 def test_empty_index():
     out = render_index({})
     assert out.startswith("-- GENERATED")
-    assert "version = 9," in out
+    assert "version = 10," in out
     assert "quests = {\n  }," in out
     assert "npcs = {\n  }," in out
 
@@ -107,7 +107,7 @@ def test_the_narrator_is_named_in_the_index_without_a_giver(tmp_path):
     out = tmp_path / "index.lua"
     main(["--zones", str(zones), "--out", str(out)])
     lua = out.read_text(encoding="utf-8")
-    assert "version = 9," in lua
+    assert "version = 10," in lua
     assert "giver =" not in lua and "ender =" not in lua
     assert "npc = 1000000," in lua and '[1000000] = {\n      name = "Elise",' in lua and "display" not in lua
 
@@ -168,27 +168,3 @@ def test_quest_levels_in_the_index(tmp_path):
     assert "    [6] = {\n      level = 5,\n      giver = 823," in lua
     assert "    [8] = {\n      level = 12,\n    }," in lua
     assert "[7]" not in lua  # no level known and nothing else: not in the index
-
-
-def test_companion_tiers_and_lines_in_the_index(tmp_path):
-    zones = tmp_path / "zones"
-    folder = zones / "@elise" / "companions"
-    folder.mkdir(parents=True)
-    (folder / "scripts.json").write_text(json.dumps({"npc_id": 1000000, "tiers": [
-        {"key": "encounter", "name_m": "Rencontre", "name_f": "Rencontre", "from_seconds": 300},
-        {"key": "best_friend", "name_m": "Meilleur ami", "name_f": "Meilleure amie", "from_seconds": 36000,
-         "rank": 1}],
-        "lines": {
-            "encounter-01": {"tier": "encounter", "variant": 1, "text": "Un visage nouveau."},
-            "best_friend-02": {"tier": "best_friend", "variant": 2, "text": "Une place, dans un cœur."}}}))
-    take = {"file": "Interface\\AddOns\\ForeverSpeech\\audio\\1000000\\202_companion.ogg", "dur": 5.0,
-            "stamp": {"voice": "G6INpmIspgFpsST79Psc"}}
-    (folder / "audio.json").write_text(json.dumps({"companion": {"202": {"npc": 1000000, "m": take}}}))
-    out = tmp_path / "index.lua"
-    main(["--zones", str(zones), "--out", str(out)])
-    lua = out.read_text(encoding="utf-8")
-    assert '      { key = "encounter", name = "Rencontre", nameF = "Rencontre", from = 300 },' in lua
-    assert '{ key = "best_friend", name = "Meilleur ami", nameF = "Meilleure amie", from = 36000, rank = 1 },' in lua
-    assert '      [101] = {\n        tier = "encounter",\n        text = "Un visage nouveau.",\n      },' in lua
-    assert '      [202] = {\n        tier = "best_friend",' in lua and 'src = "elise",' in lua
-    assert '[1000000] = {\n      name = "Elise",' in lua

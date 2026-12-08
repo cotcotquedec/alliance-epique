@@ -109,20 +109,12 @@ local PAGES = {
   { key = "elise", title = L.OPT_PAGE_ELISE, icon = "Interface\\Icons\\Spell_Holy_ElunesGrace", items = {
     { kind = "check", label = L.OPT_ZONE_INTROS, db = { "zoneIntros" } },
     { kind = "check", label = L.OPT_LEVEL_LINES, db = { "levelLines" } },
-    { kind = "check", label = L.OPT_COMPANION_LINES, db = { "companionLines" } },
     { kind = "action", label = L.OPT_FORGET_ZONES, run = function()
       H.Zones.Forget()
       mapButton()
       return L.OPT_FORGET_DONE
     end },
   } },
-  { key = "companions", title = L.OPT_PAGE_COMPANIONS, icon = "Interface\\Icons\\Spell_Holy_PrayerOfFortitude",
-    items = {
-      { kind = "check", label = L.OPT_COMPANIONS_TRACK,
-        on = { "companionsTrack", function() H.Companions.Update() end } },
-      { kind = "check", label = L.OPT_COMPANIONS_TOOLTIP, on = { "companionsTooltip" } },
-      { kind = "check", label = L.OPT_COMPANIONS_CHAT, on = { "companionsChat" } },
-    } },
   { key = "comfort", title = L.OPT_PAGE_COMFORT, icon = "Interface\\Icons\\Trade_Fishing", items = {
     { kind = "check", label = L.OPT_FISHING_TAB, on = { "fishingTab", sideTabs } },
     { kind = "check", label = L.OPT_EMOTE_WHEEL, on = { "emoteWheel" } },
@@ -647,7 +639,7 @@ function Options.Refresh()
   end
 end
 
--- Shows a theme ("general", "reading", "window", "elise", "companions", "comfort", "advanced"; default: the last one).
+-- Shows a theme ("general", "reading", "window", "elise", "comfort", "advanced"; default: the last one).
 function Options.Show(key)
   if settings then
     return openSettings(key)

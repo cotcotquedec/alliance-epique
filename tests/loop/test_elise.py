@@ -168,36 +168,8 @@ def test_her_level_up_lines_are_lines_of_hers(world, monkeypatch):
     assert item["file"].endswith("\\audio\\1000000\\12_level.ogg")
 
 
-def test_her_companion_lines_are_lines_of_hers(world, monkeypatch):
-    from pipeline import build_index, companion_lines
-    folder = world / "data" / "zones" / companion_lines.KEY
-    folder.mkdir(parents=True)
-    (folder / "scripts.json").write_text(json.dumps({"npc_id": narrator.NARRATOR_ID, "tiers": [
-        {"key": "encounter", "name_m": "Rencontre", "name_f": "Rencontre", "from_seconds": 300},
-        {"key": "good_friend", "name_m": "Bon ami", "name_f": "Bonne amie", "from_seconds": 36000}],
-        "lines": {"good_friend-03": {"tier": "good_friend", "variant": 3, "text": "Une route partagée."},
-                  "encounter-01": {"tier": "encounter", "variant": 1, "text": "Un visage nouveau."}}}))
-    assert companion_lines.keys(world / "data" / "zones") == [companion_lines.KEY]
-    monkeypatch.setenv("FS_ELISE_KIND", "companion")
-    todo = oracle.zone_lines(companion_lines.KEY, "V1", {}, zones=world / "data" / "zones", root=world)["todo"]
-    assert [(u["id"], u["kind"], u["quest"], u["name"]) for u in todo] == [
-        ("101_companion", "companion", 101, "Rencontre 1"), ("203_companion", "companion", 203, "Bon ami 3")]
-    monkeypatch.setenv("FS_ELISE_KIND", "level")
-    assert oracle.zone_lines(companion_lines.KEY, "V1", {}, zones=world / "data" / "zones", root=world)["todo"] == []
-    monkeypatch.setenv("FS_ELISE_KIND", "companion")
-    assert act.main([companion_lines.KEY], client=Client()) == 0
-    audio = json.loads((folder / "audio.json").read_text())["companion"]
-    assert sorted(audio) == ["101", "203"]
-    assert audio["203"]["m"]["file"].endswith("\\audio\\1000000\\203_companion.ogg")
-    assert oracle.zone_lines(companion_lines.KEY, "V1", judge._read(judge.STATE, {}), zones=world / "data" / "zones",
-                             root=world) == {"todo": [], "ok": 2, "not_found": 0, "no_voice": 0}
-    loaded = build_index.load_companions(world / "data" / "zones")
-    assert loaded["lines"][203]["intro"]["file"].endswith("203_companion.ogg")
-    assert loaded["lines"][101]["intro"]["src"] == "elise"
-
-
-def test_companion_kind_is_accepted(capsys):
+def test_companion_kind_is_refused(capsys):  # the companion lines are removed (2026-12-08)
     from tools.loop.__main__ import main
     with pytest.raises(SystemExit):
-        main(["check", "readings", "--all", "--kind", "companion"])
-    assert "--kind: the elise pass only" in capsys.readouterr().err
+        main(["check", "elise", "--all", "--kind", "companion"])
+    assert "invalid choice: 'companion'" in capsys.readouterr().err

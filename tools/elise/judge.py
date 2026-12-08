@@ -33,8 +33,8 @@ GAME_AUDIO = ROOT / "addon" / "ForeverSpeech" / "audio"
 MASTERS = ROOT / "data" / "audio"
 TRIES_LOG = ROOT / "data" / "cache" / "loops" / "elise" / "tries.jsonl"
 # audio.json section of each kind; "zone": her zone introductions, in the intro folders (data/zones/<group>/@intros/)
-# "level": her level-up lines (data/zones/@elise/levels/); "companion": her companion lines (data/zones/@elise/companions/)
-SECTION = {"detail": "audio", "complete": "complete", "zone": "zone", "level": "level", "companion": "companion"}
+# "level": her level-up lines (data/zones/@elise/levels/)
+SECTION = {"detail": "audio", "complete": "complete", "zone": "zone", "level": "level"}
 ENGINE = "elevenlabs"
 REASONS = voice_judge.REASONS
 verdict = voice_judge.verdict

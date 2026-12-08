@@ -53,10 +53,9 @@ de Blizzard, ce qui s'ajoute t'accompagne sans te distraire.
   à son âge et à son rôle. Le début d'une quête quand tu l'acceptes, sa fin quand tu la rends, avec les fenêtres du jeu
   comme avec Dialogue UI. Les dialogues des PNJ aussi.
 - **Elise, la narratrice** : une sentinelle elfe de la nuit qui présente chaque zone, a un mot à chaque niveau gagné
-  (une seule histoire du niveau 2 au niveau 60), lit les livres et les plaques du monde, et salue tes compagnons de route.
+  (une seule histoire du niveau 2 au niveau 60), et lit les livres et les plaques du monde.
 - **La fenêtre de quête** : le PNJ, les objectifs suivis en direct, l'avancement de chaque membre de ton groupe, les
   récompenses, une liste de lecture.
-- **Le journal des compagnons** : les joueurs avec qui tu as le plus groupé.
 - **Du confort** : l'interface qui s'efface quand tu marches (la mini-carte reste), les quêtes triées par niveau, la
   roue d'émotes, le sac d'un seul tenant avec les métiers en onglets, l'annonce au groupe des quêtes terminées.
 

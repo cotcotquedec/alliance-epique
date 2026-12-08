@@ -62,8 +62,6 @@ def _audio(path: Path | str | None) -> str | None:
 def zone_name(key: str) -> str:
     if key == "@elise/levels":  # Elise's level-up lines (pipeline/level_lines/)
         return "Répliques de niveau"
-    if key == "@elise/companions":  # Elise's companion lines (pipeline/companion_lines/)
-        return "Répliques des compagnons"
     if key.endswith("/@intros"):  # Elise's zone introductions (pipeline/zone_intros/)
         return "Présentations des zones (" + ("Kalimdor" if key.startswith("kalimdor") else "Royaumes de l'Est") + ")"
     return (_read(oracle.zones_dir() / key / "npcs.json", {}) or {}).get("zone_name") or key
@@ -214,9 +212,8 @@ class Bench:
         voice = elise_judge.voice_id(voices)
         state = _read(elise_judge.STATE, {"lines": {}})
         rows, waiting = [], decisions()
-        from pipeline import companion_lines, level_lines, zone_intros
-        for key in zone_intros.keys(oracle.zones_dir()) + level_lines.keys(oracle.zones_dir()) \
-                + companion_lines.keys(oracle.zones_dir()) + self.order:
+        from pipeline import level_lines, zone_intros
+        for key in zone_intros.keys(oracle.zones_dir()) + level_lines.keys(oracle.zones_dir()) + self.order:
             folder = oracle.zones_dir() / key
             units = elise_frame.units(_read(folder / "scripts.json"))
             if not units:

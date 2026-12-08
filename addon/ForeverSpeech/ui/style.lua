@@ -286,7 +286,7 @@ end
 -- windows look like its own (its settings window). The game's frame art is hidden: the border and title bar
 -- (NineSlice), the rock background (Bg) and its streaks. Then the tooltip edge in FlareUI's bronze
 -- (FlareUI.WINDOW_STYLE.border), the collections tile under a black wash, a muted bronze line under the title bar, the
--- title on the left, the close button in the corner. An inset box (the play list, a companion's details) gets a light
+-- title on the left, the close button in the corner. An inset box (the play list) gets a light
 -- black wash in a muted bronze line instead of the game's sunken frame. Without FlareUI (or with a FlareUI that has no
 -- WINDOW_STYLE), the game's frames as before. FlareUI's names are read in _G: a third-party addon, never listed by the
 -- game check. Unverified on Forever: T64 (H39).
@@ -565,7 +565,7 @@ end
 
 -- FlareUI's own icons (its chat and damage meter headers): the addon's title bar uses them in its theme.
 local FLARE_MEDIA = "Interface\\AddOns\\FlareUI\\Media\\Icons\\"
-Style.FLARE_ICONS = { settings = FLARE_MEDIA .. "DMSettings.tga", social = FLARE_MEDIA .. "ChatSocial.tga" }
+Style.FLARE_ICONS = { settings = FLARE_MEDIA .. "DMSettings.tga" }
 
 local function bronzeIcon()
   local flare = Style.Flare() and _G["FlareUI"]

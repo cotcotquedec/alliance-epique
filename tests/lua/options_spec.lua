@@ -32,10 +32,10 @@ describe("options window", function()
     Options = ForeverSpeech.Options
   end)
 
-  it("seven themes; a theme shows its settings; the last one is kept", function()
+  it("six themes; a theme shows its settings; the last one is kept", function()
     Options.Open()
     assert.equals("general", Options.Page())
-    for _, key in ipairs({ "general", "reading", "window", "elise", "companions", "comfort", "advanced" }) do
+    for _, key in ipairs({ "general", "reading", "window", "elise", "comfort", "advanced" }) do
       Options.Show(key)
       assert.equals(key, Options.Page())
       assert.is_true(#Options.Widgets(key) > 0)
@@ -61,7 +61,6 @@ describe("options window", function()
     widget("window", "texte de la quête")
     widget("elise", "présente chaque zone")
     widget("elise", "chaque niveau gagné")
-    widget("elise", "palier d'amitié")
     widget("advanced", "Mode debug")
   end)
 
@@ -90,20 +89,6 @@ describe("options window", function()
     assert.equals("Visage", zoom.button:GetText())
     zoom.button:Click()
     assert.equals(0, ForeverSpeechDB.modelZoom)
-  end)
-
-  it("companions: tooltip lines and counting can be turned off", function()
-    local guid = "Player-1-0000AAAA"
-    ForeverSpeechDB.companions = { ["?-?"] = { groupSeconds = 0, bags = {}, list = {
-      [guid] = { name = "Arthas", seconds = 4000, groups = 2, longest = 2000, tier = 2 } } } }
-    _G.UnitGUID = function() return guid end
-    local tooltip = { GetUnit = function() return "Arthas", "mouseover" end, AddLine = function() end }
-    assert.is_true(ForeverSpeech.Companions.AddTooltipLines(tooltip))
-    Options.Open("companions")
-    toggle(widget("companions", "infobulle"))
-    assert.is_false(ForeverSpeech.Companions.AddTooltipLines(tooltip))
-    toggle(widget("companions", "Compter le temps"))
-    assert.is_false(ForeverSpeechDB.companionsTrack)
   end)
 
   it("Elise: hear every zone again", function()
@@ -169,7 +154,7 @@ describe("options in the game's own panel (Settings API)", function()
   it("registers the addon's category (its title) and a subcategory per other theme", function()
     setupSettings()
     assert.is_true(ForeverSpeech.Options.InGameOptions())
-    assert.equals(7, #registered)
+    assert.equals(6, #registered)
     assert.equals("Alliance Épique", registered[1].name)
     assert.equals(ForeverSpeech.L.OPT_PAGE_ELISE, registered[4].name)
     assert.is_true(#ForeverSpeech.Options.Widgets("comfort") > 0)

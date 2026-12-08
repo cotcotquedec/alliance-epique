@@ -10,7 +10,7 @@
 -- line of Elise (2026-10-11): a zone introduction (core/zones.lua) or a level-up line (core/levels.lua),
 -- { key = "z1429" | "l12", line = "zone" | "level", lineID = mapID | level }. Since 2026-10-21 also a book page
 -- (core/books.lua, read by Elise) or an NPC's dialogue page (core/dialogues.lua, its voice): line = "book" | "gossip",
--- lineID = an ID of the session. An item started by the addon itself (zone, level, companion, auto reading) is
+-- lineID = an ID of the session. An item started by the addon itself (zone, level, auto reading) is
 -- { auto = true }: none starts in a battleground or an arena (core/silence.lua), where entering drops them.
 -- Verified on Forever 1.60.1 (docs/spikes): PlaySoundFile returns (true, handle) or nothing for a
 -- missing file; SOUNDKIT_FINISHED never fires for PlaySoundFile, so the end is detected by polling
@@ -43,7 +43,7 @@ end
 Player.KeyOf = keyOf
 
 -- Lines of Elise: list key prefix of each kind.
-Player.LINES = { zone = "z", level = "l", companion = "c", -- companion: D18, 2026-10-15
+Player.LINES = { zone = "z", level = "l",
   book = "b", gossip = "g" } -- 2026-10-21
 
 -- Options of the Play* functions for what the addon starts by itself.

@@ -6,7 +6,7 @@ essai de l'étape 1 (la faction comme paramètre du pipeline et des boucles, jam
 ## Objectif
 
 Un personnage de la Horde a la même expérience qu'un personnage de l'Alliance : ses quêtes, ses dialogues et ses
-livres lus par les voix des PNJ, et **Benjamin** comme compagnon et narrateur, en miroir d'Elise (D9, D16, D17, D18,
+livres lus par les voix des PNJ, et **Benjamin** comme compagnon et narrateur, en miroir d'Elise (D9, D16, D17,
 D19). **La voix de Benjamin est ElevenLabs**, comme celle d'Elise (décidé le 2026-10-22).
 
 ## Volumes mesurés (registres et base du 2026-10-22)
@@ -85,7 +85,6 @@ Chaque étape = un petit incrément testable, commité sur `main`.
   section `zones_horde` ou un dossier `@intros-horde`, à trancher à l'implémentation).
 - **Niveaux** : `pipeline/level_lines/prompt_horde_v1.md`, une seule histoire du niveau 2 au niveau 60, son fil propre
   (B3), même crescendo mesuré, vision finale identique (Ragnaros… Naxxramas), `data/zones/@benjamin/levels/`.
-- **Paliers des compagnons** : 60 répliques écrites à la main, comme celles d'Elise, `data/zones/@benjamin/companions/`.
 - Relecture humaine avant tout audio.
 
 ### 5. Données Horde (Qwen, PC)
@@ -103,10 +102,11 @@ Chaque étape = un petit incrément testable, commité sur `main`.
 
 ### 7. Addon : narrateur selon la faction (index v10)
 
-- `UnitFactionGroup("player")` choisit le narrateur : présentations de zone, répliques de niveau et de palier, portrait,
+- `UnitFactionGroup("player")` choisit le narrateur : présentations de zone, répliques de niveau, portrait,
   nom. Un personnage neutre (pandaren non concerné en Classic) : Elise par défaut.
-- Index v10 : `zones[mapID].intro` et `introHorde` (ou `intros = { Alliance = …, Horde = … }`), même chose pour
-  `levels` et `companions.lines` ; `npcs[1000001] = { name = "Benjamin" }`. L'addon accepte encore un index v9.
+- Index v11 (la v10, le 2026-12-08, a retiré les compagnons) : `zones[mapID].intro` et `introHorde` (ou
+  `intros = { Alliance = …, Horde = … }`), même chose pour `levels` ; `npcs[1000001] = { name = "Benjamin" }`. L'addon
+  accepte encore un index v10.
 - Tests busted : choix du narrateur et du fichier selon la faction ; repli sur Elise si Benjamin n'a pas d'audio.
 - Options : rien à ajouter (le narrateur suit le personnage).
 

@@ -125,12 +125,9 @@ function M.reset(opts)
   M.layout = nil
   -- quest level (ui_spec sets them)
   _G.UnitLevel, _G.GetQuestDifficultyColor, _G.QuestDifficultyColors, _G.C_QuestLog = nil, nil, nil, nil
-  -- time played (ui_spec sets them)
-  _G.RequestTimePlayed, _G.NUM_CHAT_WINDOWS, _G.ChatFrame1, _G.GetMaxPlayerLevel = nil, nil, nil, nil
-  -- companion journal (companions_spec sets them)
-  _G.IsInGroup, _G.IsInRaid, _G.GetNumGroupMembers, _G.GetNumSubgroupMembers = nil, nil, nil, nil
-  _G.GetRaidRosterInfo, _G.UnitIsUnit, _G.UnitClass, _G.UnitIsConnected = nil, nil, nil, nil
-  _G.GetInstanceInfo, _G.RAID_CLASS_COLORS, _G.GameTooltip = nil, nil, nil
+  _G.GetMaxPlayerLevel = nil
+  -- group (announce_spec, ui_spec set them)
+  _G.IsInGroup, _G.IsInRaid, _G.GetNumSubgroupMembers, _G.UnitClass, _G.GameTooltip = nil, nil, nil, nil, nil
   _G.SendChatMessage, _G.LE_PARTY_CATEGORY_INSTANCE = nil, nil -- quest announcements (announce_spec sets them)
   _G.InCinematic, _G.CinematicFrame, _G.MovieFrame = nil, nil, nil -- zones_spec sets them
   -- secret values, ducking, books, dialogues (2026-10-21: secret_spec, ducking_spec, books_spec, dialogues_spec)

@@ -2,7 +2,7 @@
 local H = ForeverSpeech
 
 -- Bumped when a saved setting must be reset once (see migrate).
-local SETTINGS_VERSION = 4
+local SETTINGS_VERSION = 5
 
 local DB_DEFAULTS = {
   enabled = true, -- audio on; off: nothing plays and the game UI gets no button (captures go on)
@@ -15,7 +15,6 @@ local DB_DEFAULTS = {
   pageSound = true, -- quest page sound when a quest starts
   muteGameVoices = true, -- mute the game's own NPC greetings and farewells with quest NPCs (GameVoices)
   levelLines = true, -- Elise's line 2 s after each level gained (core/levels.lua)
-  companionLines = true, -- Elise's line when a companion reaches a friendship tier (core/companions.lua, D18)
   zoneIntros = true, -- Elise introduces each zone the first time the character sets foot in it (core/zones.lua)
   gap = 2, -- seconds of silence between two quests of the play list
   showList = true, -- play list panel next to the main window
@@ -28,9 +27,6 @@ local DB_DEFAULTS = {
   modelZoom = 0.6, -- NPC model framing, PlayerModel:SetPortraitZoom: 0 = full body, 1 = face
   -- switches of the options window (2026-10-15): features that were always on
   showQuestLevel = true, -- "[12] Title" in its difficulty color in the quest window
-  companionsTrack = true, -- the companion journal counts the time in group (core/companions.lua)
-  companionsTooltip = true, -- two lines in a companion's tooltip
-  companionsChat = true, -- a chat line when a companion reaches a tier
   fishingTab = true, -- the fishing side tab (shown anyway while fishing mode is on)
   disenchantTab = true, -- the backpack's disenchant side tab (shown anyway while disenchant mode is on)
   professionTabs = true, -- the backpack's Cooking and Tailoring side tabs (ui/bag_tabs.lua)
@@ -184,6 +180,12 @@ local function migrate(db)
   if from < 4 then
     db.autoplay = true
     db.readOnTurnIn = nil
+  end
+  if from < 5 then -- 2026-12-08: the companion journal is removed (the player uses another addon for it)
+    for _, key in ipairs({ "companions", "companionsPos", "companionLines", "companionsTrack", "companionsTooltip",
+                          "companionsChat" }) do
+      db[key] = nil
+    end
   end
   db.settingsVersion = SETTINGS_VERSION
 end

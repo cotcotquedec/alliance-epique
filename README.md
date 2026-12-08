@@ -24,12 +24,9 @@ Les quêtes prennent vie : chaque texte est lu à voix haute, en français, par 
     du lieu, avec une peinture de la zone.
   - Elle a un mot à chaque niveau gagné : une seule histoire, du niveau 2 au niveau 60.
   - Elle lit les livres, les lettres et les plaques du monde (945 pages).
-  - Elle salue tes liens avec tes compagnons de groupe.
 - **La fenêtre de lecture** : le PNJ en médaillon, le titre et la difficulté de la quête, ses objectifs suivis en
   direct, ses récompenses, une liste de lecture ; un bouton ▶ dans le suivi des objectifs et dans le journal pour
   réécouter une quête.
-- **Le journal des compagnons** : les joueurs avec qui tu as groupé, classés au temps passé ensemble, de la rencontre
-  au frère d'armes.
 - **Le confort, sans bouleverser le jeu** :
   - le son du jeu baisse pendant une lecture, et les voix d'origine des PNJ à quête se taisent ;
   - les quêtes triées par niveau, et celles dont tu es dans la zone en doré ;
@@ -60,12 +57,12 @@ Alliance Épique marche seul.
 
 ## L'audio
 
-Tout l'audio de l'addon a été généré : 10 632 fichiers, 3,1 Go.
+Tout l'audio de l'addon a été généré : 10 562 fichiers, 3,1 Go.
 
 - **Les PNJ** : 1 545 voix, une par PNJ, créées puis clonées en local avec Qwen3-TTS ; 2 654 débuts de quête,
   2 877 fins de quête et 3 396 pages de dialogue.
 - **Elise** : sa voix ElevenLabs, pour 365 débuts et 209 fins de quête, 50 présentations de zone, 59 répliques de
-  niveau, 950 pages de livres et 70 répliques sur les compagnons.
+  niveau et 950 pages de livres.
 
 **L'audio n'est pas dans ce dépôt** : il est distribué à part, dans une archive des voix (0,9 Go) partagée par lien.
 L'addon publié marche sans elle : la synthèse vocale du jeu lit alors les textes.

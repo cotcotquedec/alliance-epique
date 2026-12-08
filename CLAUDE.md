@@ -79,7 +79,7 @@ Usage cible :
 | D14 | **Dialogues des PNJ** (2026-10-10) : le texte de la fenêtre de discussion d'un PNJ (icône de bulle), page après page, **seulement le texte du PNJ** (jamais les lignes que le joueur clique), lu par sa voix. Importés de VMaNGOS (`gossip_menu` → `npc_text` → `broadcast_text`, français ; `pipeline/foreverdb/dialogues.py`, `tools/zone.sh dialogues`, aussi par l'import) dans `data/zones/<groupe>/<catégorie>/dialogues.json`, avec les quêtes qui les conditionnent ; PNJ amicaux envers l'Alliance ; un PNJ qui n'a que des dialogues est ajouté au `npcs.json` (`dialogue_only`) pour avoir sa fiche (consigne v4) et sa voix. Scripts : section `dialogues` de `scripts.json`. **Boucle dialogues** (`tools/dialogues/`, Qwen comme les lectures, ses propres fichiers `dialogue_audio.json` et `dialogue_readings.json`). Texte de Classic ; S11 fait le 2026-10-21 : `C_GossipInfo.GetText` lit chaque page, 92 % des captures retrouvées dans la base, les PNJ de Forever n'y sont pas (captures). **Lus en jeu depuis le 2026-10-21** (§9.18, index v9). | 876 PNJ, 3 182 pages en français (Alliance) ; 359 PNJ ajoutés. Les paroles déjà sonores du jeu (cris, escortes) ne sont pas concernées. |
 | D16 | **Elise présente chaque zone** (2026-10-11) : la première fois que le personnage pose le pied dans une zone, **au sol** (jamais en griffon : à l'atterrissage, la zone d'arrivée), **après 2 minutes passées dans la zone** (2026-10-15 : à la première connexion, la cinématique du jeu la couvrait ; une cinématique encore en cours la repousse à sa fin), sa présentation passe dans la liste de lecture, icône de carte (exploration). 48 zones des deux continents, villes et zones de la Horde comprises (`pipeline/zone_intros/zones.py` : zones de premier niveau de la Forever Database, nom français, **identifiant de carte** `uiMapId`, celui de `C_Map.GetBestMapForUnit`, non vérifié : S12). Textes écrits par Claude (`python -m pipeline.zone_intros generate`, consigne `prompt_v2.md`, Opus, 60 à 90 mots, lore + dossier des registres ; **toujours du point de vue de l'Alliance** : Elise est la narratrice de l'Alliance, une terre de la Horde est racontée par son lore et son danger, sans rien à y faire), dans `data/zones/<groupe>/@intros/scripts.json` (section `zones`) ; audio par **la boucle Elise** (`--all` seulement : les présentations ne sont dans aucune catégorie), section `zone` de `audio.json`. Lecture automatique **seulement avec son audio** ; une zone entendue est retenue par personnage (`ForeverSpeechDB.zonesSeen`) ; `/fs zone [where\|reset\|on\|off]` ; **bouton lecture en haut à droite de la carte du monde** pour réécouter la présentation de la zone affichée (2026-10-12, `ui/map_button.lua`). **Récit du lieu** (2026-10-21, `ui/map_panel.lua`, idée de Spoken) : une page de parchemin contre le bord droit de la carte, nom de la zone, texte d'Elise, **une peinture de la zone** (Codex, `tools/zone_pictures.ts`, `media/zones/<mapID>.tga`, non versionnées, refaites depuis `data/icons/zones/`), bouton rond de lecture ; zone non découverte : texte et voix gardés pour plus tard ; pas de sous-zones (décidé le 2026-10-21) ; non vérifié : T44. Index v5. | Elise devient la compagne du joueur (D9) ; idées suivantes : `docs/ideas.md`. |
 | D17 | **Elise à chaque niveau gagné** (2026-10-11) : une réplique par niveau (2 à 60), **une seule histoire** qui mène des premiers pas à la vision de la fin du jeu (Ragnaros, Onyxia, Nefarian, Ahn'Qiraj, Naxxramas) ; fil propre à Elise (sentinelle au Mur du scarabée, révélé peu à peu) ; positive, valorise le joueur, **en crescendo, sans jamais en faire trop** ; côté Alliance. Claude écrit l'arc et les 59 répliques d'un coup (`python -m pipeline.level_lines generate`, `prompt_v1.md`, Opus ; `again <niveau>` pour en refaire une dans la même histoire), dans `data/zones/@elise/levels/scripts.json` ; audio par la boucle Elise (`--kind level`, `--all`). En jeu : `PLAYER_LEVEL_UP` (non vérifié), **2 s après**, la réplique passe dans la liste de lecture, icône de lumière sacrée ; automatique seulement avec son audio ; `/fs level [n\|on\|off]`. Index v6. | Idée I1 de `docs/ideas.md`, demandée le 2026-10-11. |
-| D18 | **Journal des compagnons** (2026-10-14, critères validés ; codé le 2026-10-15, `core/companions.lua`, `ui/companions_panel.lua`, index v8 ; non vérifié : T27) : les joueurs avec qui le personnage a groupé (sous-groupe en raid, champs de bataille exclus, membres connectés, 5 min au moins), table de 100 par personnage, top 10 affiché ; **paliers** par temps cumulé (Rencontre, Compagnon de route 30 min, Camarade 3 h, Bon ami 10 h, Ami proche 30 h, Frère d'armes 75 h ; Meilleur ami : le n° 1 avec 10 h au moins) ; statistiques (part du temps de jeu, groupes, première rencontre…) ; infobulle du joueur et icône dans la barre de titre de la fenêtre (onglet sur le côté jusqu'au 2026-10-21) (insigne sur les cadres de groupe plus tard). **Elise à chaque palier franchi** : une de ses 10 répliques du palier, au hasard sans redite (`data/zones/@elise/companions/scripts.json`, écrites à la main, versionnées ; audio par la boucle Elise). Tout : [docs/companions.md](docs/companions.md). **Le détail d'un compagnon à la place de la liste de lecture** (2026-10-18 ; depuis le 2026-10-21, dans la fenêtre à part des compagnons) : dans la vue Compagnons, le cadre de droite (celui de la liste de lecture, même place, même aspect) montre le compagnon cliqué (nom dans la couleur de sa classe, palier, une statistique par ligne) ; sans compagnon choisi, une invite ; toujours ouvert dans cette vue (pas de flèche) ; la ligne choisie est surlignée et le reste. La liste des compagnons a toute la hauteur. De retour à la quête, la liste de lecture revient, ouverte ou fermée comme avant. Mécanisme : `PlayerFrame.RegisterPanel(nom, { …, side = { height, build } })`. Non vérifié : T37. | Idée demandée le 2026-10-14 : savoir avec qui l'on joue le plus. |
+| D18 | **Journal des compagnons : retiré le 2026-12-08** (demande du joueur : un autre addon le fait). Il comptait le temps passé en groupe avec chaque joueur, avec des paliers d'amitié salués par Elise (codé le 2026-10-15 : `core/companions.lua`, `ui/companions_panel.lua`, `core/played.lua`, `pipeline/companion_lines/`, `data/zones/@elise/companions/`, index v8). Tout est retiré : code, fenêtre, réglages, `/fs friends`, répliques d'Elise et leur type dans sa boucle, section `companions` de l'index (v10). La migration v5 des réglages efface `ForeverSpeechDB.companions`. Les 70 audios `audio/1000000/*_companion.ogg` restent sur le disque, hors index, donc hors de l'archive des voix. À remettre au besoin depuis le commit qui le retire (`git log -- addon/ForeverSpeech/core/companions.lua`). | Le marché a changé : un autre addon tient ce journal. |
 | D19 | **Livres lus par Elise** (2026-10-21) : tout texte qu'on lit dans le monde (livres, lettres, plaques, stèles : `page_text`), **jamais le courrier**, lu page par page par Elise avec sa voix ElevenLabs (D9). **Extraction** (`pipeline/books/extract.py` : VMaNGOS `page_text` + `locales_page_text`, objets de type TEXTE et objets d'inventaire avec page ; courrier et objets périmés exclus ; français seulement, D5) → `data/zones/@books/books.json` ; **scripts**, module à part (`pipeline/books/scripts.py` : lu tel qu'écrit, HTML en paragraphes, `$N` d'apostrophe retiré, dans la phrase « l'aventurier/l'aventurière », `$g` deux variantes, D8) → `scripts.json` section `pages` ; `tools/zone.sh books`. Périmètre Alliance (côté Alliance, neutre ou inconnu, signalé). **Boucle livres** (`tools/books/`, ElevenLabs `eleven_v4`, **sans juge depuis le 2026-11-01** (chaque prise ElevenLabs est gardée, validée par la règle « ElevenLabs est fiable » ; Whisper ne juge que Qwen, boucle Elise comprise), `--budget N` caractères, `--dry-run` hors ligne ; jamais en même temps que la boucle Elise ; **à sceller** après relecture : `tools/loop/seal.sh books`), audio `audio/1000000/book_<page>[_f].ogg`, section `book` de `audio.json`, cycle D15. En jeu : §9.17, index v9. Bilan : 314 livres dans le périmètre, 945 pages, 368 140 caractères (≈ 519 000 crédits avec les refus). **Sur le Mac** (API, comme toute boucle ElevenLabs ; le PC ne sert qu'à Qwen). Scellée le 2026-10-21 ; **toutes les pages faites le 2026-11-02** (950 lectures, 945 pages de 275 livres dans l'index ; forfait Pro, environ 177 000 crédits). Les livres propres à Forever viendront des captures (`ForeverSpeechCaptures.books`). | Demande du 2026-10-21 ; idée reprise de Spoken (sans son code ni ses données). |
 | D15 | **Un cycle pour tout audio généré** (2026-10-10 ; lectures, répliques d'Elise, dialogues, voix modèles) : `todo` → `in_progress` → `refused` \| `validated` (par le juge ou à la main ; `pipeline/review.py`). **Un audio refusé est joué en jeu quand même** (son meilleur essai, marqué `refused`) jusqu'à ce qu'un essai passe. Décisions de la page de contrôle : **Valider** (un refusé), **Refuser** (un validé : refait à la prochaine passe), **Supprimer** (l'audio retiré entièrement, refait à la prochaine passe ; pour une voix modèle : `redo`). File `data/review/decisions.json`, appliquée quand aucune boucle n'écrit les mêmes fichiers. Valider et Refuser attendent la mise à jour des oracles (scellés, boucles arrêtées, décision humaine). | Les voix refusées valent mieux que la synthèse du client ; l'humain tranche ce que le juge ne sait pas juger. |
 
@@ -135,8 +135,7 @@ addon/ForeverSpeech/
   ForeverSpeech.toc
   core/        events.lua, capture.lua, autoplay.lua (lecture automatique, §9.1), index.lua (lookup), player.lua (son), game_voices.lua (voix du jeu coupées),
                zones.lua (présentations de zone d'Elise, D16), levels.lua (répliques de niveau, D17),
-               fishing.lua (mode pêche, §9.10), played.lua (niveau et temps de jeu total, pour les compagnons), companions.lua
-               (journal des compagnons, D18), announce.lua (annonce au groupe des quêtes terminées, §9.11),
+               fishing.lua (mode pêche, §9.10), announce.lua (annonce au groupe des quêtes terminées, §9.11),
                quest_area.lua (quêtes dont je suis dans la zone, §9.12), disenchant.lua (désenchantement, §9.13),
                text.lua (normalisation commune avec pipeline/match.py), books.lua (§9.17), dialogues.lua (§9.18),
                ducking.lua (§9.14), silence.lua (§9.16), bindings.lua (§9.15), check.lua (vérification du jeu, §2,
@@ -180,7 +179,7 @@ tools/qwen_voices/ le cadre des voix modèles (frame.py, scellé), backend.py (M
 
 ```lua
 ForeverSpeechIndex = {
-  version = 9,
+  version = 10,                      -- v10 (2026-12-08) : sans la section companions (D18 retiré)
   quests = {
     [783] = {
       level = 1,                     -- v7 (2026-10-14) : niveau de la quête (registres), si connu
@@ -210,13 +209,6 @@ ForeverSpeechIndex = {
   levels = {                         -- v6 (2026-10-11) : répliques de niveau d'Elise (D17), par niveau gagné
     [12] = { text = "Je m'appelle Elise…", intro = { npc = 1000000, …, file = "…\\1000000\\12_level.ogg" } },
   },
-  companions = {                     -- v8 (2026-10-15) : journal des compagnons (D18)
-    tiers = { { key = "encounter", name = "Rencontre", nameF = "Rencontre", from = 300 }, …,
-              { key = "best_friend", name = "Meilleur ami", nameF = "Meilleure amie", from = 36000, rank = 1 } },
-    lines = {                        -- ID = place du palier × 100 + variante (401 : bon ami, réplique 1)
-      [401] = { tier = "good_friend", text = "C'est plus qu'une route partagée…", intro = { npc = 1000000, … } },
-    },
-  },
   books = {                          -- v9 (2026-10-21) : livres lus par Elise (D19), clé fs_key(titre)
     ["tombedeliza"] = { title = "Tombe d'Eliza", pages = {
       [1] = { { fp = "<fs_fp(texte de la page)>", intro = { npc = 1000000, voice = "npc1000000@G6INpmIs",
@@ -236,7 +228,7 @@ blancs ASCII, `’ « » … – —` et espaces insécables comme séparateurs 
 `fs_fp` = ses 48 premiers octets (empreinte de page). Livre : `books[fs_key(ItemTextGetItem())].pages[ItemTextGetPage()]`,
 l'entrée dont `fp` correspond (seule entrée sinon). Dialogue : mêmes mots (après retrait du nom, de la classe et de
 la race du personnage comme suites de jetons ; une page coupée à 40 jetons se compare aux 40 premiers), sinon le
-meilleur score ≥ 0,7. L'addon accepte encore un index v8.
+meilleur score ≥ 0,7. L'addon accepte encore un index v8 ou v9 (sa section `companions` est ignorée).
 
 `build_index.py` lit les registres `data/zones/**` (donneur et modèle) et, en option, un fichier d'entrées audio.
 Le lecteur prend le donneur de la capture, sinon `giver` ; puis `npcs[id].display` pour le modèle 3D et `name`
@@ -275,11 +267,11 @@ Entrée absente → fallback **et** capture enregistrée pour génération ulté
      uniquement (capture, sinon journal ; pour une fin, le texte de rendu capturé), jamais les registres ; fermeture
      par la croix en haut à droite. **Les options sont dans le menu du jeu** (2026-10-21 : Échap > Options > AddOns >
      ForeverSpeech, une sous-catégorie par thème, API Settings ; non vérifié : T46), sinon **leur propre fenêtre** (2026-10-15, `ui/options_frame.lua`) :
-     sept thèmes à gauche (Général, Lecture des quêtes, Fenêtre de quête, Elise, Compagnons, Confort, Avancé), leurs
+     six thèmes à gauche (Général, Lecture des quêtes, Fenêtre de quête, Elise, Confort, Avancé ; Compagnons jusqu'au 2026-12-08), leurs
      réglages à droite ; ouverte par l'engrenage, le clic droit sur l'icône de la minimap ou `/fs options [thème]`, et
      à la place de la fenêtre principale quand l'audio est coupé ; position et dernier thème retenus. Interrupteurs
      ajoutés pour ce qui était toujours actif : niveau de la quête dans le titre, bandeau du bas, cadrage du modèle
-     (4 cadrages), suivi, infobulle et annonces des compagnons, onglet de pêche, émotes, bouton de la carte ; boutons
+     (4 cadrages), onglet de pêche, émotes, bouton de la carte ; boutons
      « Réentendre toutes les zones » et « Réinitialiser les options » (deux clics ; la place de l'icône de la minimap
      est gardée). Non vérifié : T29 ;
    - boutons **Lecture** (toujours depuis le début), **Avancer** (quête suivante de la liste), **Stop** ;
@@ -302,8 +294,7 @@ Entrée absente → fallback **et** capture enregistrée pour génération ulté
        (`PortraitFrameTemplate`, sans portrait) ; plus d'onglets : un
        engrenage à gauche de la croix ouvre la fenêtre d'options, recliqué il la ferme ; en bas, le bandeau du sac à
        dos avec l'or et le niveau du personnage (2026-10-14, **retiré le 2026-11-05** à la demande du joueur ; le temps
-       de jeu à ce niveau l'était depuis le 2026-10-18 : l'addon sert à profiter de l'histoire, pas à compter le temps) ; `core/played.lua` demande le temps de jeu total à l'entrée en jeu, pour le journal des
-       compagnons (`RequestTimePlayed`, réponse `TIME_PLAYED_MSG` gardée hors du chat ; T26) ;
+       de jeu à ce niveau l'était depuis le 2026-10-18 : l'addon sert à profiter de l'histoire, pas à compter le temps)) ;
      - bouton **Vider** en haut de la liste et `/fs reset` : tout s'arrête, la liste est vide ;
        `/fs clear` arrête tout et retire les quêtes pas encore lues ;
    - fin de lecture : sondage de `C_Sound.IsPlaying(handle)`. `SOUNDKIT_FINISHED` ne se déclenche pas
@@ -317,7 +308,7 @@ Entrée absente → fallback **et** capture enregistrée pour génération ulté
 6. **Commande** `/fs` : `test`, `play [questID]`, `show [questID]`, `stop`, `next`, `clear`, `queue`, `debug on|off` (désactivé par défaut),
    `reset`, `zoom [0-1]` (cadrage du modèle 3D), `captures`, `channel`, `fallback tts|test|none`, `autoplay on|off`,
    `npcvoices on|off`, `zone [mapID|where|reset|on|off]` (D16), `level [n|on|off]` (D17),
-   `fish` (mode pêche, §9.10), `options [thème]` (fenêtre d'options), `friends [on|off|say <palier>]` (journal des compagnons, D18),
+   `fish` (mode pêche, §9.10), `options [thème]` (fenêtre d'options),
    `announce [questID|on|off|party|say]` (annonce au groupe, §9.11), `area` (quêtes dont je suis dans la zone, §9.12),
    `disenchant` (objets à désenchanter, §9.13), `duck on|off` (baisse du
    son du jeu, §9.14), `books [on|off]` (livres lus par Elise, §9.17), `gossip [on|off]` (dialogues des PNJ, §9.18), `sort [on|off|probe]` (quêtes triées par niveau, §9.20), `check` (vérification du jeu, §2).
@@ -406,7 +397,7 @@ Entrée absente → fallback **et** capture enregistrée pour génération ulté
    ForeverSpeech : Lecture / Stop (la quête affichée), Avancer, Stop. `Bindings.xml` est lu par le client sans ligne
    dans le TOC (redémarrage complet). Non vérifié : T41.
 16. **Silence en champ de bataille et en arène** (2026-10-21, `core/silence.lua`) : l'addon n'y lance rien de lui-même
-   (zone, niveau, compagnons, lecture automatique des quêtes, livres, dialogues :
+   (zone, niveau, lecture automatique des quêtes, livres, dialogues :
    `Player.AUTO`) ; ce que le joueur demande est lu ; en entrant, ce que l'addon avait mis lui-même dans la liste en est
    retiré. Réglage `readInBattleground` (Options > Général, désactivé). **Valeurs secrètes** : en donjon et en combat,
    Forever rend secrets le nom et le GUID du PNJ, `GetTitleText`, `GetQuestID` (fait relevé par Spoken) ; l'addon les
@@ -441,8 +432,7 @@ Entrée absente → fallback **et** capture enregistrée pour génération ulté
    - **proportions** : 450 px de large, échelle d'espacement 4 / 8 / 12 / 16 ; hauteur **mesurée sur la vraie mise en
      page** une image après l'affichage, jamais moins que ce qu'il faut aux onglets du côté (`SideTabs.MinHeight`) ;
    - **liste de lecture** dans le cadre creusé du jeu (`InsetFrameTemplate`), croix rouge du jeu, barre dorée sur la
-     ligne affichée ; **les Compagnons dans leur propre fenêtre** (icône de la barre de titre, à gauche de l'engrenage,
-     ou `/fs friends`) ; le côté gauche est vide depuis la roue d'émotes (§9.21) ;
+     ligne affichée ; le côté gauche est vide depuis la roue d'émotes (§9.21) ;
    - **la fenêtre ouverte le reste** (`ForeverSpeechDB.windowShown`) : rouverte à la connexion et après un `/reload` ;
      **la quête cliquée s'affiche** (journal de la carte, titre dans le suivi : sur Forever un clic ne « suit » pas la
      quête) ;
@@ -503,10 +493,10 @@ Entrée absente → fallback **et** capture enregistrée pour génération ulté
    qui que ce soit qui le déplace (`ui/side_tabs.lua` compare sa place à chaque image). Son suivi éteint, rien ne
    change. Vérifié en jeu le 2026-11-05 (T63, H38).
    **Les fenêtres de l'addon à l'apparence de FlareUI** (2026-11-05, demande du joueur) : quand FlareUI tourne, la
-   fenêtre principale, les options et les Compagnons prennent l'apparence de sa fenêtre d'options
+   fenêtre principale et les options prennent l'apparence de sa fenêtre d'options
    (`FlareUI.WINDOW_STYLE`). Le cadre du jeu est caché (bordure, barre de titre, fond de pierre). À sa place : le bord
    d'infobulle teinté de son bronze, le fond en tuiles des collections sous un voile noir, un filet bronze sous la barre
-   de titre, le titre à gauche, la croix dans le coin. Les cadres creusés (liste de lecture, détail d'un compagnon)
+   de titre, le titre à gauche, la croix dans le coin. Les cadres creusés (la liste de lecture)
    deviennent un voile noir léger dans un filet bronze, et le séparateur des options passe en bronze (`ui/style.lua` :
    `Style.FlareWindow`, `Style.FlareInset`). Sans FlareUI, les cadres du jeu, comme avant. La page du récit du lieu
    (sur la carte du monde) et la roue d'émotes gardent leur apparence. Vérifié en jeu le 2026-11-05 (T64, H39).
@@ -527,7 +517,7 @@ Entrée absente → fallback **et** capture enregistrée pour génération ulté
    reste ; contour et ombre compris, tailles de l'addon gardées ; `Style.FlareFonts`, refait à chaque ouverture) ; son
    bronze (titres de section, filets, anneau du médaillon) ; son bronze frappé (`FlareUI.BronzeIcon.Apply` : l'icône
    blanche, une copie sombre dessous, une claire dessus ; `Paint` ensuite), plus clair au survol ou allumé, sur **ses
-   propres icônes** dans la barre de titre (engrenage `DMSettings`, compagnons `ChatSocial`, de son dossier `Media/Icons`)
+   propres icônes** dans la barre de titre (engrenage `DMSettings`, de son dossier `Media/Icons`)
    et sur **nos pictogrammes en blanc** (`media/ui/glyph_<nom>_white.tga`, `tools/white_glyphs.ts` ; dorés et grisés,
    le bronze ne prenait pas : premier essai du 2026-11-05) pour les boutons ronds (sans leur anneau), ceux du suivi
    (sans leur case) et le bouton « remettre en place » ; **la croix en bouton carré de FlareUI** (celui de son suivi :

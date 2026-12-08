@@ -1,5 +1,5 @@
 -- ForeverSpeech: side tabs (2026-10-13), small square buttons stuck to the left edge of the main window, outside it,
--- (2026-10-21: the companions moved to the window's header, the quick emotes to the emote wheel: the main window's
+-- (2026-10-21: the quick emotes moved to the emote wheel; 2026-12-08: the companions removed: the main window's
 -- edge is empty, the mechanism stays for the backpack's bar)
 -- as the spellbook's side tabs; its tooltip says what a click does. Two kinds: a switch (isOn), greyed while off,
 -- lit with a golden frame while on, at the top of the edge; an action (no isOn: a quick emote), always lit, at the

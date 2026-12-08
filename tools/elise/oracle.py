@@ -3,9 +3,8 @@
 It only reads: the intro folders of her zone introductions first (data/zones/<group>/@intros/, 2026-10-11; in a run
 with --all, or --group G without --category: they are in no category), then the categories in level order
 (`tools/zone.sh order`, as the readings oracle), each folder's scripts.json (her lines, tools/elise/frame.py),
-audio.json, data/elise/state.json and her voice in data/voices.json. `--kind zone|level|companion|quest` (environment FS_ELISE_KIND)
-keeps only one kind of line to do (`level`: her level-up lines, data/zones/@elise/levels/, with --all only;
-`companion`: her companion lines, data/zones/@elise/companions/, with --all only).
+audio.json, data/elise/state.json and her voice in data/voices.json. `--kind zone|level|quest` (environment FS_ELISE_KIND)
+keeps only one kind of line to do (`level`: her level-up lines, data/zones/@elise/levels/, with --all only).
 A line is settled when its audio.json entry is hers (engine "elevenlabs", her current voice ID), for this very text
 (`text_hash`), its game file exists and its recorded scores pass the judge (checked again here, without Whisper) or
 the user validated it by hand, unless the user refused it by hand (pipeline/review.py, 2026-10-10);
@@ -23,7 +22,7 @@ import json
 import os
 from pathlib import Path
 
-from pipeline import companion_lines, level_lines, zone_intros
+from pipeline import level_lines, zone_intros
 from tools.elise import frame, judge
 from tools.readings import oracle as reading_oracle
 
@@ -50,12 +49,12 @@ def settled(unit: dict, audio: dict, state: dict, voice: str | None, root: Path 
     return None
 
 
-KINDS = {"zone": ("zone",), "level": ("level",), "companion": ("companion",),
+KINDS = {"zone": ("zone",), "level": ("level",),
          "quest": ("detail", "complete")}  # --kind of a run (environment FS_ELISE_KIND)
 
 
 def only_kinds() -> tuple[str, ...] | None:
-    """The kinds of lines the run is limited to (`--kind zone|level|companion|quest`), or None: all."""
+    """The kinds of lines the run is limited to (`--kind zone|level|quest`), or None: all."""
     return KINDS.get(os.environ.get("FS_ELISE_KIND", ""))
 
 
@@ -83,7 +82,7 @@ def ask(run=None, voices_file: Path | None = None, zones: Path | None = None, ro
     voices = _read(voices_file or reading_oracle.voice_oracle.judge.VOICES_FILE, {"npcs": {}})["npcs"]
     voice = judge.voice_id(voices)
     state = _read(judge.STATE, {"lines": {}})
-    order = zone_intros.keys(zones) + level_lines.keys(zones) + companion_lines.keys(zones) \
+    order = zone_intros.keys(zones) + level_lines.keys(zones) \
         + (reading_oracle.zones_in_order(run) if run else reading_oracle.zones_in_order())
     todo, totals = [], {"remaining": 0, "lines_ok": 0, "not_found": 0, "no_voice": 0}
     for key in order:

@@ -5,10 +5,9 @@
 # takes (tools/elise/reopen.py). Waits when the ElevenLabs credits are spent. Never beside the readings loop: both
 # write the categories' audio.json.
 #   tools/elise/run.sh (--all | --group eastern-kingdoms [--category elwynn-forest]...) [--kind zone|quest]
-#       [--max-attempts 1000] [--reset-ratchet]   (--kind zone|level|companion|quest)
+#       [--max-attempts 1000] [--reset-ratchet]   (--kind zone|level|quest)
 #   --kind zone: only her zone introductions (--all, or --group G: that continent's); --kind quest: only her quest
 #   lines; --kind level: only her level-up lines (--all only). Each run also writes her level-up story if missing.
-#   --kind companion: only her companion lines (D18, written by hand: nothing to write before the run; --all only).
 # Follow it: tools/loop/dashboard.sh elise ; tools/loop/status.sh elise
 set -euo pipefail
 cd "$(dirname "$0")/../.."

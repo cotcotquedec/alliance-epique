@@ -23,7 +23,7 @@ read_globals = {
   "GetObjectiveText", "GetQuestID", "GetQuestItemInfo", "GetQuestText", "GetRewardMoney",
   "GetRewardXP", "GetSubZoneText", "GetTime", "GetTitleText", "GetZoneText", "LoadAddOn",
   "PlaySoundFile", "QuestFrame", "QuestFrameDetailPanel", "Screenshot", "StopSound", "UIParent",
-  "UnitClass", "UnitClassification", "UnitCreatureType", "UnitExists", "UnitGUID", "UnitIsUnit",
+  "UnitClass", "UnitClassification", "UnitCreatureType", "UnitExists", "UnitGUID",
   "UnitName", "UnitRace", "UnitSex", "WOW_PROJECT_ID", "date", "hooksecurefunc", "time",
   -- phase 1 UI (S4 names; quest log reward functions are probed at runtime, see QuestData)
   "C_CurrencyInfo", "C_QuestLog", "GameTooltip", "GetNumQuestLogChoices", "GetNumQuestLogRewards",
@@ -50,19 +50,13 @@ read_globals = {
   "C_TradeSkillUI",
   "GetQuestDifficultyColor",
   "QuestDifficultyColors",
-  "RequestTimePlayed",
   "GetMaxPlayerLevel",
   "IsInGroup",
   "IsInRaid",
   "LE_PARTY_CATEGORY_INSTANCE",
   "SendChatMessage",
-  "GetNumGroupMembers",
   "GetNumSubgroupMembers",
-  "GetRaidRosterInfo",
-  "UnitIsConnected",
-  "GetInstanceInfo",
   "InCinematic",
-  "NUM_CHAT_WINDOWS",
   -- money footer (2026-10-13)
   -- turn-in (2026-10-06, unverified on Forever: spike S9; every call is probed or wrapped)
   "GetQuestReward", "GetRewardText", "QuestFrameCompleteQuestButton",

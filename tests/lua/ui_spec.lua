@@ -359,19 +359,6 @@ describe("player window", function()
     assert.is_true(heights[#heights] >= 166)
   end)
 
-  it("the companions are a title bar button left of the options gear, opening their own window", function()
-    local PlayerFrame = ForeverSpeech.PlayerFrame
-    questDetail(18)
-    PlayerFrame.ShowQuest(18)
-    assert.is_nil(ForeverSpeech.SideTabs.Tab("companions"))
-    local b = PlayerFrame.HeaderButton("companions")
-    assert.is_not_nil(b)
-    b:Click()
-    assert.is_true(ForeverSpeech.Companions.WindowShown()) -- its own window (2026-10-21)
-    b:Click()
-    assert.is_false(ForeverSpeech.Companions.WindowShown())
-  end)
-
   it("shows the quest the player opens in the quest log, while the window is open", function()
     local PlayerFrame = ForeverSpeech.PlayerFrame
     questDetail(18)
@@ -1041,29 +1028,12 @@ describe("main window", function()
     assert.same({ "TOPLEFT", UIParent, "BOTTOMLEFT", 175, 600 }, points[#points])
   end)
 
-  it("asks the total time played once, out of the chat (the companion journal); shows no level nor money", function()
-    _G.UnitLevel = function() return 12 end
-    local requests = 0
-    _G.RequestTimePlayed = function() requests = requests + 1 end
-    _G.NUM_CHAT_WINDOWS = 1
-    _G.ChatFrame1 = wow.newRegion("Frame")
-    _G.ChatFrame1:RegisterEvent("TIME_PLAYED_MSG")
+  it("shows no level nor money band (2026-11-05)", function()
     local PlayerFrame = ForeverSpeech.PlayerFrame
     PlayerFrame.ShowQuest(1)
     local f = PlayerFrame.ListPanel():GetParent()
-    assert.is_nil(rawget(f, "played")) -- the level and money band is gone (2026-11-05)
+    assert.is_nil(rawget(f, "played"))
     assert.is_nil(rawget(f, "money"))
-    wow.fire("PLAYER_ENTERING_WORLD")
-    assert.equals(1, requests)
-    assert.is_false(_G.ChatFrame1:IsEventRegistered("TIME_PLAYED_MSG")) -- the addon's own request: not in the chat
-    wow.fire("TIME_PLAYED_MSG", 90000, 3725)
-    assert.equals(90000, ForeverSpeech.Played.Total())
-    wow.advance(0)
-    assert.is_true(_G.ChatFrame1:IsEventRegistered("TIME_PLAYED_MSG")) -- back for a /played of the player
-    wow.fire("PLAYER_ENTERING_WORLD") -- a zone change: no new request
-    wow.fire("PLAYER_LEVEL_UP", 13) -- UnitLevel still says 12
-    assert.equals(13, ForeverSpeech.Played.Level())
-    assert.equals(1, requests) -- a level gained asks nothing
   end)
 
   it("the Vider button empties the play list", function()

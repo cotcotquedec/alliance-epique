@@ -85,7 +85,7 @@ describe("addon loading", function()
     wow.loadAddon()
     wow.fire("ADDON_LOADED", "ForeverSpeech")
     assert.is_false(ForeverSpeechDB.debug)
-    assert.equals(4, ForeverSpeechDB.settingsVersion)
+    assert.equals(5, ForeverSpeechDB.settingsVersion)
 
     wow.reset()
     _G.ForeverSpeechDB = { debug = true, settingsVersion = 2 }
@@ -107,6 +107,20 @@ describe("addon loading", function()
     wow.loadAddon()
     wow.fire("ADDON_LOADED", "ForeverSpeech")
     assert.is_false(ForeverSpeechDB.autoplay)
+  end)
+
+  it("drops the companion journal's data and settings once (v5: the journal is removed)", function()
+    wow.reset()
+    _G.ForeverSpeechDB = { settingsVersion = 4, companions = { ["A-B"] = {} }, companionsPos = {},
+                           companionLines = true, companionsTrack = false, companionsTooltip = true,
+                           companionsChat = true }
+    wow.loadAddon()
+    wow.fire("ADDON_LOADED", "ForeverSpeech")
+    for _, key in ipairs({ "companions", "companionsPos", "companionLines", "companionsTrack", "companionsTooltip",
+                           "companionsChat" }) do
+      assert.is_nil(ForeverSpeechDB[key])
+    end
+    assert.equals(5, ForeverSpeechDB.settingsVersion)
   end)
 
   it("says it is loaded in one short chat line, nothing else", function()

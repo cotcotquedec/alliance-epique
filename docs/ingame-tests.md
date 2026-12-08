@@ -723,6 +723,8 @@ haut et du bas de la fenêtre, `/dump GetQuestDifficultyColor ~= nil, QuestDiffi
 
 ## T27 — Journal des compagnons (2026-10-15, D18)
 
+**Retiré le 2026-12-08** avec tout le journal des compagnons (le joueur en a un autre addon) : à ne pas faire.
+
 **Livré** (branche `session/2026-10-14-companions`) : le temps passé en groupe avec chaque joueur (groupe, ou son
 sous-groupe en raid ; jamais en champ de bataille ; seulement connecté ; compté après 5 min ensemble), une table de
 100 par personnage, un palier d'amitié, des statistiques ; un **onglet sur le côté** (icône de Prière de robustesse)
@@ -965,6 +967,8 @@ désenchanté ».
 infobulle) et `disenchantCheckSource` ; une capture du sac pendant la visée, les erreurs (BugSack).
 
 ## T37 — Le détail des compagnons à la place de la liste de lecture (2026-10-18)
+
+**Retiré le 2026-12-08** avec tout le journal des compagnons (le joueur en a un autre addon) : à ne pas faire.
 
 **Livré** (branche `session/2026-10-18-disenchant-tab`) : dans la vue Compagnons, le cadre de droite (celui de la liste
 de lecture) montre le compagnon cliqué ; la liste des compagnons a toute la hauteur ; de retour à la quête, la liste de

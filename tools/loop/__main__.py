@@ -1,12 +1,12 @@
 """python -m tools.loop run|check|seal|status|oracle base|text|voices|readings|elise|dialogues|books
 
-    run <pass> (--all | --group G [--category C]...) [--npc N]... [--kind zone|level|companion|quest]
+    run <pass> (--all | --group G [--category C]...) [--npc N]... [--kind zone|level|quest]
         [--parallel N] [--round N]
         [--max-attempts N] [--reset-ratchet]           the loop (tools/<pass>/run.sh) on every group, or a group, or some
                                     categories of a group (tools/loop/scope.py); --reset-ratchet: the ratchet
                                     starts again from the level at launch; --npc (voices, readings): only these
                                     NPCs (environment FS_NPCS, read by the oracle and the actor); --kind (elise):
-                                    only her zone introductions, her level-up lines, her companion lines (D18)
+                                    only her zone introductions, her level-up lines
                                     or her quest lines (environment
                                     FS_ELISE_KIND; with --group G, the zone introductions of G are in the scope
                                     unless --category is given); --parallel
@@ -52,9 +52,9 @@ def main(argv: list[str] | None = None) -> None:
     ap.add_argument("--max-attempts", type=int, default=1000, help="safety limit of run (default 1000)")
     scope.add_arguments(ap)
     ap.add_argument("--npc", action="append", help="run, oracle (voices, readings): only this NPC (repeatable)")
-    ap.add_argument("--kind", choices=("zone", "level", "companion", "quest"),
-                    help="run, oracle (elise): only her zone introductions, her level-up lines, her companion "
-                         "lines or her quest lines")
+    ap.add_argument("--kind", choices=("zone", "level", "quest"),
+                    help="run, oracle (elise): only her zone introductions, her level-up lines "
+                         "or her quest lines")
     ap.add_argument("--parallel", type=int, metavar="N",
                     help="run (voices, readings): takes generated together on the GPU (default: 8 on CUDA, else 1)")
     ap.add_argument("--round", type=int, metavar="N",

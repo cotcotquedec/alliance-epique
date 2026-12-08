@@ -4,11 +4,11 @@ local H = ForeverSpeech
 local Index = {}
 H.Index = Index
 
-local SUPPORTED_VERSION = 9 -- v3 (2026-10-06): part "complete" and the ender; v4 (2026-10-10): the narrator;
+local SUPPORTED_VERSION = 10 -- v3 (2026-10-06): part "complete" and the ender; v4 (2026-10-10): the narrator;
 -- v5 (2026-10-11): zones, the zone introductions of Elise; v6 (2026-10-11): levels, her level-up lines;
 -- v7 (2026-10-14): the level of each quest; v8 (2026-10-15): companions, the friendship tiers and Elise's lines;
--- v9 (2026-10-21): books (pages read by Elise, D19) and dialogues (the NPCs' gossip pages, D14)
--- v9 only adds sections: a v8 index still works, without books and dialogues.
+-- v9 (2026-10-21): books (pages read by Elise, D19) and dialogues (the NPCs' gossip pages, D14); v10 (2026-12-08):
+-- no more companions (the journal is removed). A v8 or v9 index still works (its companions are ignored).
 local OLDEST_VERSION = 8
 
 function Index.IsValid()
@@ -143,31 +143,6 @@ function Index.Level(level)
   return entry
 end
 
--- Companions (v8, 2026-10-15, D18) -------------------------------------------------------------------------------
-
--- The friendship tiers in order: { {key, name, nameF, from, rank}, ... } (from: seconds together; rank 1: the best
--- friend, the first of the table), or an empty list.
-function Index.CompanionTiers()
-  if not Index.IsValid() or type(ForeverSpeechIndex.companions) ~= "table" then
-    return {}
-  end
-  return ForeverSpeechIndex.companions.tiers or {}
-end
-
--- { tier, text, intro = audio entry or nil } of Elise's companion line by its ID (tier place x 100 + variant), with
--- name: the companion and the tier it reached when one was announced (H.Companions), else the tier's name.
-function Index.Companion(id)
-  if not Index.IsValid() or type(ForeverSpeechIndex.companions) ~= "table" then
-    return nil
-  end
-  local entry = (ForeverSpeechIndex.companions.lines or {})[tonumber(id) or -1]
-  if entry then
-    local tier = Index.CompanionTiers()[math.floor((tonumber(id) or 0) / 100)]
-    entry.name = H.Companions and H.Companions.Announced(id) or (tier and tier.name) or entry.tier
-  end
-  return entry
-end
-
 -- Books and dialogues (v9, 2026-10-21) --------------------------------------------------------------------------
 
 -- { title, pages = { [page] = { {fp, intro}, ... } } } of a book by its key (H.Text.Key of its title), or nil.
@@ -186,15 +161,13 @@ function Index.Dialogues(npcID)
   return ForeverSpeechIndex.dialogues[tonumber(npcID) or -1]
 end
 
--- A line by kind: Elise's "zone" (map ID), "level" or "companion" (line ID); a "book" page or a "gossip" page (the
+-- A line by kind: Elise's "zone" (map ID) or "level"; a "book" page or a "gossip" page (the
 -- session's line IDs of core/books.lua and core/dialogues.lua).
 function Index.Line(kind, id)
   if kind == "zone" then
     return Index.Zone(id)
   elseif kind == "level" then
     return Index.Level(id)
-  elseif kind == "companion" then
-    return Index.Companion(id)
   elseif kind == "book" then
     return H.Books and H.Books.Line(id)
   elseif kind == "gossip" then
