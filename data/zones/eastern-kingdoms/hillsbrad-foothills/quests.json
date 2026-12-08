@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "eastern-kingdoms/hillsbrad-foothills",
- "zone_id": 267,
- "zone_name": "Contreforts de Hautebrande",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "eastern-kingdoms/hillsbrad-foothills",
+ "zone_id": 267,
+ "zone_name": "Contreforts de Hautebrande",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 56,
-  "complete": 54,
-  "incomplete": 2,
+  "quests": 59,
+  "complete": 56,
+  "incomplete": 3,
   "unavailable": 0,
-  "missing_description": 2,
+  "missing_description": 3,
   "missing_giver": 0,
-  "new_in_forever": 0,
+  "new_in_forever": 3,
   "gendered": 5
  },
  "quests": {
@@ -3356,6 +3356,110 @@
    "missing": [],
    "status": "complete"
   },
+  "95787": {
+   "id": 95787,
+   "name": "Cap sur les eaux troubles",
+   "objectives": "Utilisez la peau et le charbon pour créer des reproductions des tablettes trouvées dans la cité Submergée.",
+   "description": "<Les mains du maître des traditions Dibbs tremblent tandis qu’il parcourt le rapport de reconnaissance et les récits trolls.>\n\nSerait-ce possible ? D’après ce rapport, la cité trolle perdue d’I’lalai aurait émergé au large des côtes de Strangleronce ! Nous devons enquêter sans plus tarder. Si mes recherches sont exactes, il pourrait bien s’agir de la découverte archéologique du siècle !\n\nJe vous en prie, je sais que le voyage jusqu’à Strangleronce est long, mais si vos pas vous mènent dans cette cité Submergée, rassemblez toutes les légendes que vous pourrez y trouver et rapportez-les-moi.",
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 2277,
+     "name": "Maître des traditions Dibbs"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 2277,
+     "name": "Maître des traditions Dibbs"
+    }
+   ],
+   "zone_id": 267,
+   "level": 40,
+   "reqlevel": 30,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "origins": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
+   },
+   "status": "complete",
+   "missing": []
+  },
+  "95788": {
+   "id": 95788,
+   "name": "Les magies de la cité Submergée",
+   "objectives": "Récupérez 5 fétiches d’I’lalai sur des Trolls de la cité Submergée.",
+   "description": "Les fétiches casse-crânes que frère Nimetz vous a confiés sont bel et bien puissants. Toutefois, je ne pense pas qu’ils soient à l’origine de l’état de Kurzen, du moins pas directement.\n\nCela dit, si les rumeurs disent vrai et que la cité trolle perdue d’I’lalai a réellement émergé de sa tombe aquatique, les sombres magies employées pour ramener cette cité maudite à la surface pourraient être liées à cette affaire.\n\nSi vous osez vous aventurer dans la cité Submergée d’I’lalai, je vous prie de rassembler tous les fétiches trolls que vous y trouverez et de me les rapporter afin que je puisse les étudier plus en profondeur.",
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 2277,
+     "name": "Maître des traditions Dibbs"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 2277,
+     "name": "Maître des traditions Dibbs"
+    }
+   ],
+   "zone_id": 267,
+   "level": 40,
+   "reqlevel": 30,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "origins": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
+   },
+   "status": "complete",
+   "missing": []
+  },
   "98059": {
    "id": 98059,
    "name": "Les réserves de Hautebrande",
@@ -3477,6 +3581,48 @@
    },
    "missing": [],
    "status": "complete"
+  },
+  "99326": {
+   "id": 99326,
+   "name": null,
+   "objectives": null,
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 2357,
+     "name": "Merideth Carlson"
+    }
+   ],
+   "enders": [],
+   "zone_id": 267,
+   "level": 40,
+   "reqlevel": 40,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {},
+    "origins": {}
+   },
+   "status": "incomplete",
+   "missing": [
+    "name",
+    "objectives",
+    "description",
+    "completion"
+   ]
   }
  }
 }

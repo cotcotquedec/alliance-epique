@@ -18,7 +18,7 @@ registry holds (data/zones/**/quests.json):
   `questiedb`, replaced by the next capture). Its speaker NPCs missing from the category get a minimal record
   (name, title, side, sex from the capture; no 3D model, no game voice). A zone the catalogue does not know takes the
   zone of the quest's NPCs.
-- `add_area`: the QuestieDB quests of one zone that nobody captured yet (Alliance or both sides), added status
+- `add_missing`: the QuestieDB quests that nobody captured yet (Alliance or both sides; all, or one zone's), added status
   `incomplete`: name, objectives, givers, enders, level, side; description and completion missing until a capture.
   The sync keeps them (no `foreverdb` source: "other source", pipeline/foreverdb/sync.py).
 
@@ -28,7 +28,7 @@ address (", guerrier." / "brave voleur !"), never in a sentence ("un guerrier sa
 those of the capturing character: no `<m/f>` variant can be rebuilt (D8), the capture records `player_sex`.
 
     python -m pipeline.captures quests "<SavedVariables>/ForeverSpeech.lua" [--zones DIR] [--dry-run] [--json]
-    python -m pipeline.captures questiedb --area 16591 [--zones DIR] [--dry-run] [--json]
+    python -m pipeline.captures questiedb (--all | --area 16591) [--zones DIR] [--dry-run] [--json]
 """
 
 from __future__ import annotations
@@ -49,7 +49,7 @@ QUESTIEDB = storage.REPO_ROOT / ".data" / "questiedb" / "forever.json"  # tools/
 FALLBACK_ZONE = "uncategorized"
 NPC_SEX = {2: "male", 3: "female"}  # UnitSex
 FILLED_BY_US = ("capture", "client_cache", "wowdata", "questiedb")  # texts filled by us: no difference listed
-UNDER_CAPTURE = ("questiedb",)  # channels whose text a capture replaces (QuestieDB: the quest log's name, objectives)
+UNDER_CAPTURE = ("questiedb",)  # channels whose text any game text replaces (QuestieDB: the quest log's name, objectives)
 SAME = 0.85  # word similarity at or above which a captured text is the registry's (punctuation, spacing, names)
 FILLS = {"detail": {"description": "text", "objectives": "objectives"}, "complete": {"completion": "text"}}
 SPEAKERS = {"detail": ("starters", "giverID", "giverName", "giverType"),
@@ -127,7 +127,7 @@ def fill(record: dict, texts: dict[str, str | None], channel: str, result: dict)
         if not value:
             continue
         current = record.get(field)
-        if current and channel == "capture" and channels.get(field) in UNDER_CAPTURE:
+        if current and channel not in UNDER_CAPTURE and channels.get(field) in UNDER_CAPTURE:
             current = None
         if current:
             if channels.get(field) not in FILLED_BY_US and field != "name":
@@ -340,10 +340,14 @@ def registry_quests(zones_dir: Path) -> dict[int, str]:
             for qid in (storage.read_json(path) or {}).get("quests") or {}}
 
 
-def add_area(area: int, qdb: dict, zones_dir: Path | None = None, dry_run: bool = False) -> dict:
-    """The QuestieDB quests of one zone that no registry holds, Alliance or both sides, added without a capture
-    (status incomplete, add_quests). A quest is of the zone when its own zone is, or the zone of one of its givers or
-    enders (a quest given in the zone and sent elsewhere). Horde quests are left out."""
+NOT_IN_GAME = re.compile(r"^\s*<NYI>|\bNYI\b|DEPRECATED|UNUSED|zzOLD")  # QuestieDB names of quests never in game
+
+
+def add_missing(qdb: dict, zones_dir: Path | None = None, dry_run: bool = False, area: int | None = None) -> dict:
+    """The QuestieDB quests that no registry holds, Alliance or both sides, added without a capture (status
+    incomplete, add_quests); with `area`, only those of one zone: its own zone, or the zone of one of its givers or
+    enders (a quest given in the zone and sent elsewhere). Horde quests and quests never in game (<NYI>…) are left
+    out; a quest a registry holds is never moved (D13)."""
     zones_dir = zones_dir or storage.ZONES_DIR
     qdb_npcs = qdb.get("npcs") or {}
 
@@ -352,22 +356,29 @@ def add_area(area: int, qdb: dict, zones_dir: Path | None = None, dry_run: bool 
         return quest.get("zone") == area or any((qdb_npcs.get(str(n)) or {}).get("zone") == area for n in speakers)
 
     held = registry_quests(zones_dir)
-    selected = sorted(int(qid) for qid, quest in (qdb.get("quests") or {}).items() if of_area(quest))
+    selected = sorted(int(qid) for qid, quest in (qdb.get("quests") or {}).items() if area is None or of_area(quest))
     absent = [qid for qid in selected if qid not in held]
     horde = [qid for qid in absent if qdb["quests"][str(qid)].get("side") == "horde"]
+    never = [qid for qid in absent if qid not in horde and NOT_IN_GAME.search(qdb["quests"][str(qid)].get("name") or "")]
     report: dict = {"area": area, "selected": len(selected),
                     "held": collections.Counter(held[qid] for qid in selected if qid in held),
-                    "horde": horde, "added": [], "npcs_added": [], "not_in_questiedb": []}
-    add_quests([qid for qid in absent if qid not in horde], {}, qdb, zones_dir, dry_run, report)
+                    "horde": horde, "not_in_game": never, "added": [], "npcs_added": [], "not_in_questiedb": []}
+    add_quests([qid for qid in absent if qid not in horde and qid not in never], {}, qdb, zones_dir, dry_run, report)
     report["held"] = dict(report["held"])
     return report
 
 
+def add_area(area: int, qdb: dict, zones_dir: Path | None = None, dry_run: bool = False) -> dict:
+    return add_missing(qdb, zones_dir, dry_run, area=area)
+
+
 def area_summary(report: dict) -> list[str]:
     held = sum(report["held"].values())
-    lines = [f"zone {report['area']}: {report['selected']} QuestieDB quests, {held} already in the registries, "
-             f"{len(report['horde'])} Horde quests left out"]
-    lines += [f"  held in {zone}: {n}" for zone, n in sorted(report["held"].items(), key=lambda kv: -kv[1])]
+    scope = f"zone {report['area']}" if report["area"] is not None else "all zones"
+    lines = [f"{scope}: {report['selected']} QuestieDB quests, {held} already in the registries, "
+             f"{len(report['horde'])} Horde quests left out, {len(report['not_in_game'])} never in game (<NYI>…)"]
+    if report["area"] is not None:
+        lines += [f"  held in {zone}: {n}" for zone, n in sorted(report["held"].items(), key=lambda kv: -kv[1])]
     lines.append(f"added (incomplete, no description or completion text): {len(report['added'])}")
     lines += [f"  {zone}: {n}" for zone, n in collections.Counter(r["zone"] for r in report["added"]).most_common()]
     lines.append(f"speaker NPCs added: {len(report['npcs_added'])}")

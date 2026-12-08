@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "dungeons/maraudon",
- "zone_id": 2100,
- "zone_name": "Maraudon",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "dungeons/maraudon",
+ "zone_id": 2100,
+ "zone_name": "Maraudon",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 11,
+  "quests": 12,
   "complete": 11,
-  "incomplete": 0,
+  "incomplete": 1,
   "unavailable": 0,
-  "missing_description": 0,
+  "missing_description": 1,
   "missing_giver": 0,
-  "new_in_forever": 0,
+  "new_in_forever": 1,
   "gendered": 0
  },
  "quests": {
@@ -630,6 +630,58 @@
    },
    "missing": [],
    "status": "complete"
+  },
+  "93404": {
+   "id": 93404,
+   "name": "Pourriture et regret",
+   "objectives": "Rendez-vous à Maraudon, récupérez une fiole d’eau de Chanteterre et apportez-la à Astrebois, aux jardins Lugubres, en Désolace.",
+   "description": "Je suis l’ancien. Je nous surplombe. Je brûle encore malgré les nombreuses pluies. Je sens ses flammes dans la mort. Ma dernière erreur est un fardeau que je porte à jamais.\n\nJe ne sais pas pourquoi je suis maudit et forcé de hanter cet endroit. Je ne comprends pas pourquoi la mort n’était pas la fin.\n\nS’il vous plaît, éteignez la flamme. Cherchez de l’eau pure dans un ravin sacré. Un tel endroit existe en Mashan’she. J’ai entendu le vent en murmurer l’emplacement.\n\nMaraudon.",
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 254674,
+     "name": "Astrebois"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 254674,
+     "name": "Astrebois"
+    }
+   ],
+   "zone_id": 2100,
+   "level": 49,
+   "reqlevel": 35,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "origins": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
+   },
+   "status": "complete",
+   "missing": []
   }
  }
 }

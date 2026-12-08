@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "kalimdor/ungoro-crater",
- "zone_id": 490,
- "zone_name": "Cratère d'Un'Goro",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "kalimdor/ungoro-crater",
+ "zone_id": 490,
+ "zone_name": "Cratère d'Un'Goro",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 52,
+  "quests": 55,
   "complete": 43,
-  "incomplete": 9,
+  "incomplete": 12,
   "unavailable": 0,
-  "missing_description": 9,
-  "missing_giver": 0,
-  "new_in_forever": 0,
+  "missing_description": 4,
+  "missing_giver": 1,
+  "new_in_forever": 3,
   "gendered": 6
  },
  "quests": {
@@ -2911,6 +2911,157 @@
     "objectives"
    ],
    "status": "incomplete"
+  },
+  "87492": {
+   "id": 87492,
+   "name": "Cristal insolite",
+   "objectives": "Apportez 1 cristal bleu abîmé à Torwa le Guide.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 9619,
+     "name": "Torwa Pathfinder"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 9619,
+     "name": "Torwa Pathfinder"
+    }
+   ],
+   "zone_id": 490,
+   "level": 55,
+   "reqlevel": 50,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "87494": {
+   "id": 87494,
+   "name": "Contamination microcristalline",
+   "objectives": "Apportez l’écaille imprégnée de cristaux à Torwa le Guide.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 9619,
+     "name": "Torwa Pathfinder"
+    }
+   ],
+   "zone_id": 490,
+   "level": 55,
+   "reqlevel": 45,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "giver",
+    "completion"
+   ]
+  },
+  "92020": {
+   "id": 92020,
+   "name": "Le Grand Livre des gros lézard d’Hol’anyee",
+   "objectives": "Apportez Le Grand Livre des gros lézards d’Hol’anyee à un druide au sommet du mont Hyjal.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 9271,
+     "name": "Hol'anyee Marshal"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 40833,
+     "name": "Tiala Blanchetête"
+    }
+   ],
+   "zone_id": 490,
+   "level": 55,
+   "reqlevel": 55,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
   }
  }
 }

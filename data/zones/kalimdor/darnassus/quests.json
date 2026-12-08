@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "kalimdor/darnassus",
- "zone_id": 1657,
- "zone_name": "Darnassus",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "kalimdor/darnassus",
+ "zone_id": 1657,
+ "zone_name": "Darnassus",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 26,
-  "complete": 17,
-  "incomplete": 9,
+  "quests": 31,
+  "complete": 19,
+  "incomplete": 12,
   "unavailable": 0,
-  "missing_description": 9,
+  "missing_description": 5,
   "missing_giver": 0,
-  "new_in_forever": 0,
+  "new_in_forever": 5,
   "gendered": 1
  },
  "quests": {
@@ -1397,6 +1397,162 @@
    ],
    "status": "incomplete"
   },
+  "92344": {
+   "id": 92344,
+   "name": "Remonter jusqu’aux racines",
+   "objectives": "Récoltez 10 coiffes racinaires de Nordrassil dans le repaire des Noiregueules pour Mathrengyl Pasdelours à Darnassus.",
+   "description": "Le terrier dont vous parlez est un tunnel vers le repaire des Noiregueules. Par le passé, les Furbolgs le gardaient férocement et en interdisaient l’accès aux étrangers. Avec le problème actuel des Satyres, toutefois, nous pouvons y pénétrer.\n\nAussi près de Nordrassil, nous devrions trouver des racines qui poussent activement. Les plus anciennes sont visibles à la surface du monde, mais les plus jeunes ne se trouvent que profondément sous la terre. On ne sait que peu de choses de leurs propriétés magiques.\n\nSi vous pouviez m’en apporter quelques échantillons à étudier, le Cercle cénarien vous en serait redevable.",
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 4217,
+     "name": "Mathrengyl Bearwalker"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 4217,
+     "name": "Mathrengyl Bearwalker"
+    }
+   ],
+   "zone_id": 1657,
+   "level": 55,
+   "reqlevel": 45,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "origins": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
+   },
+   "status": "complete",
+   "missing": []
+  },
+  "95511": {
+   "id": 95511,
+   "name": "Première virée à dos de sabre",
+   "objectives": "Examinez les sabres de monte pour choisir votre première monture.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 4730,
+     "name": "Lelanai"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 4730,
+     "name": "Lelanai"
+    }
+   ],
+   "zone_id": 1657,
+   "level": 40,
+   "reqlevel": 40,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "97074": {
+   "id": 97074,
+   "name": "Apprentissage de la monte",
+   "objectives": "Apprendre la compétence Apprenti cavalier auprès de Jartsam.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 4753,
+     "name": "Jartsam"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 4730,
+     "name": "Lelanai"
+    }
+   ],
+   "zone_id": 1657,
+   "level": 40,
+   "reqlevel": 40,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
   "98067": {
    "id": 98067,
    "name": "Regard des Sentinelles",
@@ -1556,6 +1712,110 @@
    },
    "missing": [],
    "status": "complete"
+  },
+  "99205": {
+   "id": 99205,
+   "name": "Aussi vite que le vent",
+   "objectives": "Apprenez la compétence Compagnon cavalier auprès de Jartsam.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 4753,
+     "name": "Jartsam"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 4730,
+     "name": "Lelanai"
+    }
+   ],
+   "zone_id": 1657,
+   "level": 60,
+   "reqlevel": 60,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "99214": {
+   "id": 99214,
+   "name": "Une chevauchée épique",
+   "objectives": "Examinez les sabres en armure pour choisir votre monture épique.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 4730,
+     "name": "Lelanai"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 4730,
+     "name": "Lelanai"
+    }
+   ],
+   "zone_id": 1657,
+   "level": 60,
+   "reqlevel": 60,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
   }
  }
 }

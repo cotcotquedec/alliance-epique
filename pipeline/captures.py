@@ -15,10 +15,11 @@ prints it as JSON; nothing is ever written next to the game.
     python -m pipeline.captures quests "/Volumes/Games/.../SavedVariables/ForeverSpeech.lua" [--dry-run] [--json]
         [--questiedb FILE]   # the quests no registry holds: added (capture_only) when QuestieDB knows them
 
-- `questiedb --area <zone>`: the QuestieDB quests of one zone (its own zone, or a giver's or ender's) that no
-  registry holds and nobody captured, Alliance or both sides, added status incomplete (pipeline/capture_quests.py).
+- `questiedb --all | --area <zone>`: the QuestieDB quests (all, or one zone's: its own zone, or a giver's or
+  ender's) that no registry holds and nobody captured, Alliance or both sides, added status incomplete
+  (pipeline/capture_quests.py).
 
-    python -m pipeline.captures questiedb --area 16591 [--dry-run] [--json] [--questiedb FILE]
+    python -m pipeline.captures questiedb (--all | --area 16591) [--dry-run] [--json] [--questiedb FILE]
 """
 
 from __future__ import annotations
@@ -162,8 +163,10 @@ def main(argv: list[str] | None = None) -> int:
     w.add_argument("--zones", type=Path, default=None, help="registries folder (default data/zones)")
     w.add_argument("--dry-run", action="store_true", help="report only, write nothing")
     w.add_argument("--json", action="store_true")
-    a = sub.add_parser("questiedb", help="the QuestieDB quests of one zone that no registry holds (incomplete)")
-    a.add_argument("--area", type=int, required=True, help="zone ID (AreaTable), e.g. 16591 for the Riverglades")
+    a = sub.add_parser("questiedb", help="the QuestieDB quests no registry holds (incomplete)")
+    scope = a.add_mutually_exclusive_group(required=True)
+    scope.add_argument("--all", action="store_true", help="every quest no registry holds")
+    scope.add_argument("--area", type=int, help="one zone's: zone ID (AreaTable), e.g. 16591 for the Riverglades")
     a.add_argument("--zones", type=Path, default=None, help="registries folder (default data/zones)")
     a.add_argument("--dry-run", action="store_true", help="report only, write nothing")
     a.add_argument("--json", action="store_true")
@@ -176,7 +179,7 @@ def main(argv: list[str] | None = None) -> int:
         if not qdb:
             print("no QuestieDB export: node tools/questiedb.ts", file=sys.stderr)
             return 1
-        report = capture_quests.add_area(args.area, qdb, args.zones, dry_run=args.dry_run)
+        report = capture_quests.add_missing(qdb, args.zones, dry_run=args.dry_run, area=args.area)
         if args.json:
             print(json.dumps(report, ensure_ascii=False, indent=1))
         else:

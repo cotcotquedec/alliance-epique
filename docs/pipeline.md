@@ -188,14 +188,17 @@ fiche minimale (nom, titre, côté, sexe vu en jeu ; ni modèle 3D, ni voix du j
 node tools/questiedb.ts
 ```
 
-**Les quêtes d'une zone que personne n'a encore capturées** (2026-12-08, demande du joueur pour les Rives Claires) :
-les quêtes QuestieDB d'une zone (leur zone, ou celle d'un donneur ou d'un PNJ de rendu) qu'aucun registre ne tient,
-côté Alliance ou les deux, sont ajoutées au statut `incomplete` : nom et objectifs du journal (canal `questiedb`),
-PNJ, niveau, côté ; description et texte de rendu dans `missing` (D5 : rien en anglais). La capture suivante les
-complète et remplace les textes de QuestieDB (D10). La synchronisation les garde (« other source », D13).
+**Les quêtes que personne n'a encore capturées** (2026-12-08, demande du joueur : les Rives Claires, puis toutes) :
+les quêtes QuestieDB qu'aucun registre ne tient (toutes, ou celles d'une zone : leur zone, ou celle d'un donneur ou
+d'un PNJ de rendu), côté Alliance ou les deux, sans les quêtes jamais en jeu (`<NYI>`…), sont ajoutées au statut
+`incomplete` : nom et objectifs du journal (canal `questiedb`), PNJ, niveau, côté ; description et texte de rendu dans
+`missing` (D5 : rien en anglais). Une quête déjà dans un registre n'est jamais déplacée (D13). Tout texte du jeu
+(capture, cache du client, wow-data) complète ces quêtes et remplace ceux de QuestieDB (D10) : repasser ensuite
+`captures cache` et `captures quests`, puis `tools/zone.sh scripts <catégorie> --quest …` pour celles qui ont reçu
+un texte. La synchronisation les garde (« other source », D13).
 
 ```bash
-.venv/bin/python -m pipeline.captures questiedb --area 16591 [--dry-run]
+.venv/bin/python -m pipeline.captures questiedb --all [--dry-run]       # ou --area 16591
 ```
 
 **Le cache du client** (2026-11-16) : le jeu garde la réponse du serveur pour chaque quête qu'il a consultée (journal,

@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "classes/warrior",
- "zone_id": -81,
- "zone_name": "Guerrier",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "classes/warrior",
+ "zone_id": -81,
+ "zone_name": "Guerrier",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 74,
+  "quests": 75,
   "complete": 59,
-  "incomplete": 15,
+  "incomplete": 16,
   "unavailable": 0,
-  "missing_description": 15,
-  "missing_giver": 0,
-  "new_in_forever": 0,
+  "missing_description": 6,
+  "missing_giver": 1,
+  "new_in_forever": 1,
   "gendered": 15
  },
  "quests": {
@@ -4512,6 +4512,53 @@
    },
    "missing": [],
    "status": "complete"
+  },
+  "84124": {
+   "id": 84124,
+   "name": "L’héritage de la bravoure",
+   "objectives": "Retournez à l’autel de révérence.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [],
+   "enders": [
+    {
+     "type": "object",
+     "id": 410158,
+     "name": null
+    }
+   ],
+   "zone_id": -81,
+   "level": 60,
+   "reqlevel": 55,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "giver",
+    "completion"
+   ]
   },
   "92479": {
    "id": 92479,

@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "kalimdor/azshara",
- "zone_id": 16,
- "zone_name": "Azshara",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "kalimdor/azshara",
+ "zone_id": 16,
+ "zone_name": "Azshara",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 32,
+  "quests": 75,
   "complete": 30,
-  "incomplete": 2,
+  "incomplete": 45,
   "unavailable": 0,
-  "missing_description": 2,
-  "missing_giver": 0,
-  "new_in_forever": 0,
+  "missing_description": 43,
+  "missing_giver": 3,
+  "new_in_forever": 43,
   "gendered": 4
  },
  "quests": {
@@ -1797,6 +1797,2229 @@
    },
    "missing": [],
    "status": "complete"
+  },
+  "86746": {
+   "id": 86746,
+   "name": "La menace legashi",
+   "objectives": "Tuez 5 Satyres legashi, 5 voleurs legashi et 5 implorateurs de l’enfer legashi pour Ekkal dans les ruines d’Eldarth.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 235903,
+     "name": "Ekkal"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 235903,
+     "name": "Ekkal"
+    }
+   ],
+   "zone_id": 16,
+   "level": 53,
+   "reqlevel": 47,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "86747": {
+   "id": 86747,
+   "name": "Cornes legashi",
+   "objectives": null,
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 235903,
+     "name": "Ekkal"
+    }
+   ],
+   "zone_id": 16,
+   "level": 53,
+   "reqlevel": 47,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "objectives",
+    "description",
+    "giver",
+    "completion"
+   ]
+  },
+  "86752": {
+   "id": 86752,
+   "name": "Rapport à Hurlerage",
+   "objectives": "Parlez au portier Hurlerage à Ursolan.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 235903,
+     "name": "Ekkal"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 236573,
+     "name": "Portier Hurlerage"
+    }
+   ],
+   "zone_id": 16,
+   "level": 53,
+   "reqlevel": 47,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "86777": {
+   "id": 86777,
+   "name": "Le maître Trouilleffroi",
+   "objectives": "Tuez le maître Trouilleffroi et apportez son amulette à Korsa.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 236770,
+     "name": "Korsa"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 236770,
+     "name": "Korsa"
+    }
+   ],
+   "zone_id": 16,
+   "level": 53,
+   "reqlevel": 47,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "86791": {
+   "id": 86791,
+   "name": "Des éclaireurs noiregueules manquent à l’appel",
+   "objectives": "Trouvez l’unité de reconnaissance noiregueule près des camps legashi à l’est d’Ursolan.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 236573,
+     "name": "Portier Hurlerage"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 236770,
+     "name": "Korsa"
+    }
+   ],
+   "zone_id": 16,
+   "level": 53,
+   "reqlevel": 47,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "86792": {
+   "id": 86792,
+   "name": "Décimer leurs troupes",
+   "objectives": "Tuez 6 agitateurs legashi, 4 voleurs d’âmes legashi et 2 canailles legashi pour Korsa, à l’extérieur du bastion Legashi.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 236770,
+     "name": "Korsa"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 236770,
+     "name": "Korsa"
+    }
+   ],
+   "zone_id": 16,
+   "level": 54,
+   "reqlevel": 47,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "86796": {
+   "id": 86796,
+   "name": "Je me tire, Satyre",
+   "objectives": "Aidez Graal à s’échapper du bastion Legashi, puis informez Korsa à l’extérieur.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 237007,
+     "name": "Graal"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 236770,
+     "name": "Korsa"
+    }
+   ],
+   "zone_id": 16,
+   "level": 54,
+   "reqlevel": 47,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "86797": {
+   "id": 86797,
+   "name": "Retour auprès de Hurlerage",
+   "objectives": "Retournez voir le portier Hurlerage à Ursolan.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 236770,
+     "name": "Korsa"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 236573,
+     "name": "Portier Hurlerage"
+    }
+   ],
+   "zone_id": 16,
+   "level": 53,
+   "reqlevel": 47,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "86799": {
+   "id": 86799,
+   "name": "Corruption envahissante",
+   "objectives": "Parlez à l’ancienne Claqueronces de la maladie de Fourze.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 235909,
+     "name": "Fourze"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 235906,
+     "name": "Ancienne Claqueronces"
+    }
+   ],
+   "zone_id": 16,
+   "level": 53,
+   "reqlevel": 47,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "86804": {
+   "id": 86804,
+   "name": "Une source improbable",
+   "objectives": "Trouvez un moyen d’obtenir de l’eau-de-feu des Legashi dans le campement Legashi.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 235906,
+     "name": "Ancienne Claqueronces"
+    }
+   ],
+   "enders": [
+    {
+     "type": "object",
+     "id": 506307,
+     "name": null
+    }
+   ],
+   "zone_id": 16,
+   "level": 53,
+   "reqlevel": 47,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "86812": {
+   "id": 86812,
+   "name": "Teinture transmutée",
+   "objectives": "Utilisez la teinture de satyrienne sur 3 coursiers sabot-de-mousse ou tempétueux tête-tonnerre après les avoir affaiblis.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 235906,
+     "name": "Ancienne Claqueronces"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 235906,
+     "name": "Ancienne Claqueronces"
+    }
+   ],
+   "zone_id": 16,
+   "level": 53,
+   "reqlevel": 47,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "86813": {
+   "id": 86813,
+   "name": "Potentielle panacée",
+   "objectives": "Administrez la panacée de Claqueronces à Fourze.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 235906,
+     "name": "Ancienne Claqueronces"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 235906,
+     "name": "Ancienne Claqueronces"
+    }
+   ],
+   "zone_id": 16,
+   "level": 53,
+   "reqlevel": 47,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "86814": {
+   "id": 86814,
+   "name": "Contre-offensive noiregueule",
+   "objectives": "Plantez la bannière de guerre des Grumegueules dans le bastion Legashi, en Azshara. Tuez le prince Halanox et rapportez votre victoire au portier Hurlerage à Ursolan.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 11555,
+     "name": "Gorn le Borgne"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 236573,
+     "name": "Portier Hurlerage"
+    }
+   ],
+   "zone_id": 16,
+   "level": 55,
+   "reqlevel": 47,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "86925": {
+   "id": 86925,
+   "name": "Peine et trouble",
+   "objectives": "Obtenez une recette d’eau-de-feu des Legashi sur les Satyres dans le campement Legashi.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "object",
+     "id": 506307,
+     "name": null
+    }
+   ],
+   "enders": [
+    {
+     "type": "object",
+     "id": 506307,
+     "name": null
+    }
+   ],
+   "zone_id": 16,
+   "level": 53,
+   "reqlevel": 47,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "86926": {
+   "id": 86926,
+   "name": "Gangrefeu, brûle et chaudron, bouillonne",
+   "objectives": "Apportez 5 satyriennes et un gangregranule au chaudron legashi, dans le campement Legashi.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "object",
+     "id": 506307,
+     "name": null
+    }
+   ],
+   "enders": [
+    {
+     "type": "object",
+     "id": 506307,
+     "name": null
+    }
+   ],
+   "zone_id": 16,
+   "level": 53,
+   "reqlevel": 47,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "86927": {
+   "id": 86927,
+   "name": "Course à l’eau-de-feu",
+   "objectives": "Apportez l’eau-de-feu des Legashi à l’ancienne Claqueronces à Ursolan.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "object",
+     "id": 506307,
+     "name": null
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 235906,
+     "name": "Ancienne Claqueronces"
+    }
+   ],
+   "zone_id": 16,
+   "level": 53,
+   "reqlevel": 47,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "87346": {
+   "id": 87346,
+   "name": "Le chef de clan Saignegueule",
+   "objectives": "Tuez le chef de clan Saignegueule et apportez sa masse à Gorn le Borgne au repaire des Grumegueules.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 11555,
+     "name": "Gorn le Borgne"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 11555,
+     "name": "Gorn le Borgne"
+    }
+   ],
+   "zone_id": 16,
+   "level": 55,
+   "reqlevel": 47,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "88807": {
+   "id": 88807,
+   "name": "Tuer les Nagas fouette-bile",
+   "objectives": "Tuez 8 guerriers fouette-bile et 8 hurleuses fouette-bile pour la commandante Chantevrai en Azshara.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 239822,
+     "name": "Commandante Chantevrai"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 239822,
+     "name": "Commandante Chantevrai"
+    }
+   ],
+   "zone_id": 16,
+   "level": 48,
+   "reqlevel": 45,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "88809": {
+   "id": 88809,
+   "name": "Pour la sauvegarde d’Eldarath",
+   "objectives": "Récupérez 12 reliques d’Eldarath sur les gardes-serpents fouette-bile, les sirènes fouette-bile et les myrmidons fouette-bile, ainsi que la tête du seigneur Sarthiss pour la commandante Chantevrai en Azshara.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 239822,
+     "name": "Commandante Chantevrai"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 239822,
+     "name": "Commandante Chantevrai"
+    }
+   ],
+   "zone_id": 16,
+   "level": 52,
+   "reqlevel": 45,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "88812": {
+   "id": 88812,
+   "name": "Récupérer Crête-du-corbeau",
+   "objectives": "Tuez 5 maîtres de guerre fouette-bile, 5 enchanteresses fouette-bile et neutralisez les 3 pierres de puissance nagas situées près de la Chute de Corvaltus pour la commandante Chantevrai, en Azshara.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 239822,
+     "name": "Commandante Chantevrai"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 239822,
+     "name": "Commandante Chantevrai"
+    }
+   ],
+   "zone_id": 16,
+   "level": 55,
+   "reqlevel": 47,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "88813": {
+   "id": 88813,
+   "name": "Couper la tête du serpent",
+   "objectives": "Apportez la tête de Krellian à la commandante Chantevrai en Azshara.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 239822,
+     "name": "Commandante Chantevrai"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 239822,
+     "name": "Commandante Chantevrai"
+    }
+   ],
+   "zone_id": 16,
+   "level": 55,
+   "reqlevel": 47,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "88821": {
+   "id": 88821,
+   "name": "Prise de contact",
+   "objectives": "Trouvez la femme kaldorei aperçue sur la grève Fracassée.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 239822,
+     "name": "Commandante Chantevrai"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 239831,
+     "name": "Saria Lunepâle"
+    }
+   ],
+   "zone_id": 16,
+   "level": 51,
+   "reqlevel": 47,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "88857": {
+   "id": 88857,
+   "name": "Sauvetage d’une sentinelle",
+   "objectives": "Aidez Keldara Lamesoleil à s’enfuir du campement des Haldarr, puis parlez à la commandante Chantevrai à la halte de Talrendis.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 222478,
+     "name": "Sentinelle Keldara Lamesoleil"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 239822,
+     "name": "Commandante Chantevrai"
+    }
+   ],
+   "zone_id": 16,
+   "level": 47,
+   "reqlevel": 45,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "88884": {
+   "id": 88884,
+   "name": "Tablettes de Bien-nés",
+   "objectives": "Trouvez les trois tablettes de Bien-nés dans les ruines de la plage des Crêtes du sud, puis apportez-les à Saria Lunepâle en Azshara.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 239831,
+     "name": "Saria Lunepâle"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 239831,
+     "name": "Saria Lunepâle"
+    }
+   ],
+   "zone_id": 16,
+   "level": 52,
+   "reqlevel": 47,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "88917": {
+   "id": 88917,
+   "name": "Pillards rampants",
+   "objectives": "Trouvez le bâton de l’archimage Selwyn dans les ruines d’Eldarath, puis apportez-le à Saria Lunepâle en Azshara.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 239831,
+     "name": "Saria Lunepâle"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 239831,
+     "name": "Saria Lunepâle"
+    }
+   ],
+   "zone_id": 16,
+   "level": 52,
+   "reqlevel": 47,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "89001": {
+   "id": 89001,
+   "name": "Foyer en chantier",
+   "objectives": "Apportez 5 peaux de sabot-de-mousse à Berdun Brasse-Falaise à la halte de Talrendis, en Azshara.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 240482,
+     "name": "Berdun Brasse-Falaise"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 240482,
+     "name": "Berdun Brasse-Falaise"
+    }
+   ],
+   "zone_id": 16,
+   "level": 48,
+   "reqlevel": 45,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "89013": {
+   "id": 89013,
+   "name": "En faire son miel",
+   "objectives": "Collectez 5 bouteilles de miel sauvage dans des nids de guêpes à l’aide du pistolet à plombs de Berdun.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 240482,
+     "name": "Berdun Brasse-Falaise"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 240482,
+     "name": "Berdun Brasse-Falaise"
+    }
+   ],
+   "zone_id": 16,
+   "level": 48,
+   "reqlevel": 45,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "89015": {
+   "id": 89015,
+   "name": "Prise mortelle",
+   "objectives": "Apportez un steak de requin mammouth à Berdun Brasse-Falaise à la halte de Talrendis, en Azshara.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 240482,
+     "name": "Berdun Brasse-Falaise"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 240482,
+     "name": "Berdun Brasse-Falaise"
+    }
+   ],
+   "zone_id": 16,
+   "level": 56,
+   "reqlevel": 50,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "89037": {
+   "id": 89037,
+   "name": "Voleurs murlocs",
+   "objectives": "Prenez le cristal de mémoire à Tranche-branchie près de la tour d’Eldara, puis apportez-le à Saria Lunepâle en Azshara.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 239831,
+     "name": "Saria Lunepâle"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 239831,
+     "name": "Saria Lunepâle"
+    }
+   ],
+   "zone_id": 16,
+   "level": 52,
+   "reqlevel": 47,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "89038": {
+   "id": 89038,
+   "name": "Une tâche monumentale",
+   "objectives": "Cherchez la marque de la reine dans les ruines du Colosse de Crête-du-corbeau, puis apportez-la à Saria Lunepâle en Azshara.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 239831,
+     "name": "Saria Lunepâle"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 239831,
+     "name": "Saria Lunepâle"
+    }
+   ],
+   "zone_id": 16,
+   "level": 55,
+   "reqlevel": 47,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "89053": {
+   "id": 89053,
+   "name": "Votre récompense finale",
+   "objectives": "Découvrez ce que Saria souhaite vous montrer.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 239831,
+     "name": "Saria Lunepâle"
+    }
+   ],
+   "enders": [
+    {
+     "type": "object",
+     "id": 527828,
+     "name": null
+    }
+   ],
+   "zone_id": 16,
+   "level": 55,
+   "reqlevel": 47,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "89228": {
+   "id": 89228,
+   "name": "Pêche hivernale à la frontière",
+   "objectives": "Pêchez 10 calmars hivernaux pour Berdun Brasse-Falaise à la halte de Talrendis, en Azshara.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 240482,
+     "name": "Berdun Brasse-Falaise"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 240482,
+     "name": "Berdun Brasse-Falaise"
+    }
+   ],
+   "zone_id": 16,
+   "level": 48,
+   "reqlevel": 45,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "89470": {
+   "id": 89470,
+   "name": "Sinistres nouvelles",
+   "objectives": "Apportez le sac à dos de Saria à la commandante Chantevrai à la halte de Talrendis.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "object",
+     "id": 527828,
+     "name": null
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 239822,
+     "name": "Commandante Chantevrai"
+    }
+   ],
+   "zone_id": 16,
+   "level": 55,
+   "reqlevel": 47,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "90813": {
+   "id": 90813,
+   "name": "Le gros lot !",
+   "objectives": "Trouvez quelqu’un capable d’estimer la valeur du cristal colossal.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 240482,
+     "name": "Berdun Brasse-Falaise"
+    }
+   ],
+   "zone_id": 16,
+   "level": 53,
+   "reqlevel": 50,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "giver",
+    "completion"
+   ]
+  },
+  "91877": {
+   "id": 91877,
+   "name": "La chasse aux chasseurs de démons",
+   "objectives": "Retrouvez Maerion Thaelemaches quelque part au mont Hyjal.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 7783,
+     "name": "Loramus Thalipedes"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 267097,
+     "name": "Maerion Thaelemaches"
+    }
+   ],
+   "zone_id": 16,
+   "level": 55,
+   "reqlevel": 55,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "92065": {
+   "id": 92065,
+   "name": "Récupération de l’héritage des Noiregueules",
+   "objectives": "Apportez la tête de Varrox Mornesabot au portier Hurlerage à Ursolan.",
+   "description": "Nous aiderez-vous dans notre dernière bataille, <race>, et serez-vous <le sauveur/la sauveuse> des Noiregueules ?\n\nVarrox Mornesabot, le fléau des Noiregueules : un démon dont l’appétit pour la destruction ne sera jamais rassasié. Sa corruption consume tout ce qu’elle touche. Même maintenant, ses sbires et lui continuent de semer la dévastation dans nos terriers.\n\nNous avons déjà beaucoup accompli dans notre combat contre les Legashi, mais pour assurer l’avenir des Noiregueules, Varrox doit tomber.\n\nTrouvez-le dans le repaire des Noiregueules et abattez-le. Ce n’est qu’alors que mon peuple connaîtra la paix.",
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 236573,
+     "name": "Portier Hurlerage"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 236573,
+     "name": "Portier Hurlerage"
+    }
+   ],
+   "zone_id": 16,
+   "level": 60,
+   "reqlevel": 47,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [
+    "le sauveur/la sauveuse",
+    "race"
+   ],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "origins": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
+   },
+   "status": "complete",
+   "missing": []
+  },
+  "92066": {
+   "id": 92066,
+   "name": "Les ours jumeaux",
+   "objectives": "Trouvez le totem d’Ursoc et le totem d’Ursol dans le repaire des Noiregueules, puis retournez voir le gardien du savoir Nok à Ursolan.",
+   "description": "Lorsque les Legashi nous ont envahis, nous avons laissé beaucoup d’objets précieux derrière nous dans le tumulte. Deux totems revêtent une importance particulière pour moi. Ils représentent des légendes de nos dieux jumeaux, Ursoc et Ursol.\n\nJe sais que notre survie immédiate est de la plus haute importance, mais nous devons également penser à sauvegarder l’histoire de notre peuple.\n\nCes totems se trouvent probablement encore dans notre ancien repaire. Si oui, vous me feriez une grande faveur en me les rapportant.",
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 249853,
+     "name": "Gardien du savoir Nok"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 249853,
+     "name": "Gardien du savoir Nok"
+    }
+   ],
+   "zone_id": 16,
+   "level": 55,
+   "reqlevel": 47,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "origins": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
+   },
+   "status": "complete",
+   "missing": []
+  },
+  "92069": {
+   "id": 92069,
+   "name": "Les griffes qui pourfendent, les défenses qui étripent",
+   "objectives": "Apportez les griffes du Grand ours et les défenses de l’Indompté à Ogtinc en Azshara.",
+   "description": "Deux béhémoths patrouillent l’endroit qui abritait autrefois le foyer des Noiregueules : Muflos l’Indompté et Flétrigueule le Grand ours. Des générations de chasseurs ont essayé de les abattre et tous ont échoué.\n\nJe n’éprouve aucune joie à l’idée de vous demander de tuer ces bêtes magnifiques, mais mon peuple doit pouvoir rentrer chez lui. Le moins que je puisse faire, c’est de m’assurer que leurs morts ne seront pas vaines. Si vous m’apportez leurs restes, je façonnerai une arme à la mémoire de leur force.",
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 8405,
+     "name": "Ogtinc"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 8405,
+     "name": "Ogtinc"
+    }
+   ],
+   "zone_id": 16,
+   "level": 58,
+   "reqlevel": 45,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "origins": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
+   },
+   "status": "complete",
+   "missing": []
+  },
+  "92070": {
+   "id": 92070,
+   "name": "Un souvenir perdu",
+   "objectives": "Trouvez le propriétaire du collier de charmes ornés de plumes.",
+   "description": "Le collier est orné de breloques diverses : restes de plumes, coques de glands et cailloux colorés. Sa lanière en cuir est déchirée. Les ornementations suggèrent qu’il a appartenu à un Furbolg, tandis que sa petite taille et sa qualité grossière indiquent le travail d’un enfant.\n\nIl y a une chance pour que ce collier possède une valeur sentimentale pour l’un des Noiregueules. Ce serait peut-être une bonne idée de retrouver son propriétaire et de le lui rapporter.",
+   "progress": null,
+   "completion": null,
+   "starters": [],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 249855,
+     "name": "Unele"
+    }
+   ],
+   "zone_id": 16,
+   "level": 55,
+   "reqlevel": 47,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "origins": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
+   },
+   "status": "incomplete",
+   "missing": [
+    "giver"
+   ]
+  },
+  "92345": {
+   "id": 92345,
+   "name": "Sous Nordrassil",
+   "objectives": "Parlez à Mathrengyl Pasdelours à l’enclave Cénarienne, à Darnassus.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 239822,
+     "name": "Commandante Chantevrai"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 4217,
+     "name": "Mathrengyl Bearwalker"
+    }
+   ],
+   "zone_id": 16,
+   "level": 55,
+   "reqlevel": 45,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "96246": {
+   "id": 96246,
+   "name": "Bourses noiregueules",
+   "objectives": null,
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 235903,
+     "name": "Ekkal"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 235903,
+     "name": "Ekkal"
+    }
+   ],
+   "zone_id": 16,
+   "level": 60,
+   "reqlevel": 55,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "objectives",
+    "description",
+    "completion"
+   ]
+  },
+  "97327": {
+   "id": 97327,
+   "name": "Bourses noiregueules",
+   "objectives": "Entrez dans le repaire des Noiregueules et récupérez 5 bourses noiregueules pour Ekkal, qui se trouve dans les ruines d’Eldarath en Azshara.",
+   "description": "Mon cœur se brise de l’admettre, mais mes frères et sœurs qui vivent dans le repaire des Noiregueules sont irrémédiablement corrompus.\n\nSi vous me rapportez certains de leurs effets personnels, je pourrai au moins remettre un souvenir d’eux à leurs familles. Chaque paquet que vous récupérerez servira de symbole de vos services pour mon peuple.",
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 235903,
+     "name": "Ekkal"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 235903,
+     "name": "Ekkal"
+    }
+   ],
+   "zone_id": 16,
+   "level": 60,
+   "reqlevel": 55,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "origins": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
+   },
+   "status": "complete",
+   "missing": []
+  },
+  "98096": {
+   "id": 98096,
+   "name": "Sœurs dans le devoir",
+   "objectives": "Trouvez la commandante Chantevrai à la halte de Talrendis, en Azshara, pour obtenir des informations sur ce qu’est devenue Keldara Lamesoleil.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 8396,
+     "name": "Sentinelle Dalia Sunblade"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 239822,
+     "name": "Commandante Chantevrai"
+    }
+   ],
+   "zone_id": 16,
+   "level": 47,
+   "reqlevel": 45,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
   }
  }
 }

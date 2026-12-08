@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "battlegrounds/warsong-gulch",
- "zone_id": 3277,
- "zone_name": "Goulet des Warsong",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "battlegrounds/warsong-gulch",
+ "zone_id": 3277,
+ "zone_name": "Goulet des Warsong",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 48,
+  "quests": 50,
   "complete": 20,
-  "incomplete": 28,
+  "incomplete": 30,
   "unavailable": 0,
-  "missing_description": 16,
+  "missing_description": 17,
   "missing_giver": 23,
-  "new_in_forever": 0,
+  "new_in_forever": 2,
   "gendered": 0
  },
  "quests": {
@@ -2476,6 +2476,110 @@
    },
    "missing": [],
    "status": "complete"
+  },
+  "96913": {
+   "id": 96913,
+   "name": "Champ d’honneur : semaine 2",
+   "objectives": "Terminez 3 batailles pour le goulet des Chanteguerres.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 267525,
+     "name": "Sifflote Pulvériz"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 267525,
+     "name": "Sifflote Pulvériz"
+    }
+   ],
+   "zone_id": 3277,
+   "level": 60,
+   "reqlevel": 60,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "96914": {
+   "id": 96914,
+   "name": "Champ d’honneur : semaine 3",
+   "objectives": "Éliminez 25 personnages-joueurs de la faction adverse au goulet des Chanteguerres.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 267525,
+     "name": "Sifflote Pulvériz"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 267525,
+     "name": "Sifflote Pulvériz"
+    }
+   ],
+   "zone_id": 3277,
+   "level": 60,
+   "reqlevel": 60,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
   }
  }
 }

@@ -1,21 +1,21 @@
 {
  "schema": 1,
- "zone": "eastern-kingdoms/duskwood",
- "zone_id": 10,
- "zone_name": "Bois de la Pénombre Duskwood",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "eastern-kingdoms/duskwood",
+ "zone_id": 10,
+ "zone_name": "Bois de la Pénombre Duskwood",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "npcs": 36,
+  "npcs": 37,
   "with_display_id": 36,
   "with_title": 14,
-  "new_in_forever": 0,
+  "new_in_forever": 1,
   "voices": {
    "archetype": 31,
    "unique": 1,
-   "unknown": 4
+   "unknown": 5
   }
  },
  "npcs": {
@@ -2300,6 +2300,82 @@
     "source": "game_voice",
     "set": "HumanFemaleOfficial"
    }
+  },
+  "221471": {
+   "id": 221471,
+   "name": "Field Captain Palandar",
+   "title": null,
+   "type": null,
+   "classification": null,
+   "react": {
+    "alliance": 1,
+    "horde": 1
+   },
+   "faction": null,
+   "zones": [],
+   "coords": {},
+   "levels": null,
+   "display_id": null,
+   "quests_started": [
+    81730,
+    81731,
+    81732,
+    81733,
+    81734,
+    81735,
+    81736,
+    81737,
+    81738,
+    81739,
+    81740,
+    81741,
+    81742,
+    81743,
+    81744,
+    81745,
+    81746,
+    81747
+   ],
+   "quests_ended": [
+    81730,
+    81731,
+    81732,
+    81733,
+    81734,
+    81735,
+    81736,
+    81737,
+    81738,
+    81739,
+    81740,
+    81741,
+    81742,
+    81743,
+    81744,
+    81745,
+    81746,
+    81747
+   ],
+   "forever": {
+    "status": "new"
+   },
+   "voice": {
+    "source": null,
+    "kind": "unknown",
+    "reason": "no_game_voice_data"
+   },
+   "model": null,
+   "sex": null,
+   "wowhead": null,
+   "wowhead_classic": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "capture": true
+   },
+   "missing": [
+    "display_id",
+    "voice"
+   ]
   }
  }
 }

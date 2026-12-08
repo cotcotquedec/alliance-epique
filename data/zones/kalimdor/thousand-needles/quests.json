@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "kalimdor/thousand-needles",
- "zone_id": 400,
- "zone_name": "Mille pointes",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "kalimdor/thousand-needles",
+ "zone_id": 400,
+ "zone_name": "Mille pointes",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 68,
-  "complete": 62,
-  "incomplete": 6,
+  "quests": 69,
+  "complete": 64,
+  "incomplete": 5,
   "unavailable": 0,
-  "missing_description": 6,
-  "missing_giver": 1,
-  "new_in_forever": 0,
+  "missing_description": 3,
+  "missing_giver": 0,
+  "new_in_forever": 1,
   "gendered": 7
  },
  "quests": {
@@ -3567,6 +3567,58 @@
    },
    "missing": [],
    "status": "complete"
+  },
+  "92102": {
+   "id": 92102,
+   "name": "Éloge",
+   "objectives": "Utilisez le fourreau brodé pour retrouver le vétéran de la Troisième guerre au mont Hyjal, près du canon brisé du Repos du deuil.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 255191,
+     "name": "Vétéran de la Troisième guerre"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 265375,
+     "name": "Vétéran de la Troisième guerre"
+    }
+   ],
+   "zone_id": 400,
+   "level": 58,
+   "reqlevel": 54,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
   },
   "98069": {
    "id": 98069,

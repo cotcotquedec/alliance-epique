@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "eastern-kingdoms/searing-gorge",
- "zone_id": 51,
- "zone_name": "Gorge des Vents brûlants",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "eastern-kingdoms/searing-gorge",
+ "zone_id": 51,
+ "zone_name": "Gorge des Vents brûlants",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 31,
+  "quests": 32,
   "complete": 27,
-  "incomplete": 4,
+  "incomplete": 5,
   "unavailable": 0,
-  "missing_description": 4,
+  "missing_description": 1,
   "missing_giver": 0,
-  "new_in_forever": 0,
+  "new_in_forever": 1,
   "gendered": 5
  },
  "quests": {
@@ -1747,6 +1747,57 @@
     "objectives"
    ],
    "status": "incomplete"
+  },
+  "93162": {
+   "id": 93162,
+   "name": "La tête de l’Oblitérateur",
+   "objectives": null,
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "object",
+     "id": 441909,
+     "name": null
+    }
+   ],
+   "enders": [
+    {
+     "type": "object",
+     "id": 441909,
+     "name": null
+    }
+   ],
+   "zone_id": 51,
+   "level": 40,
+   "reqlevel": 40,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "objectives",
+    "description",
+    "completion"
+   ]
   }
  }
 }

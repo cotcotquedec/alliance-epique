@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "classes/paladin",
- "zone_id": -141,
- "zone_name": "Paladin",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "classes/paladin",
+ "zone_id": -141,
+ "zone_name": "Paladin",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 95,
-  "complete": 52,
-  "incomplete": 43,
+  "quests": 117,
+  "complete": 53,
+  "incomplete": 64,
   "unavailable": 0,
-  "missing_description": 43,
-  "missing_giver": 1,
-  "new_in_forever": 0,
+  "missing_description": 56,
+  "missing_giver": 3,
+  "new_in_forever": 22,
   "gendered": 18
  },
  "quests": {
@@ -3621,6 +3621,983 @@
    ],
    "status": "incomplete"
   },
+  "79939": {
+   "id": 79939,
+   "name": "Le marteau brisé",
+   "objectives": "Recueillez des indices sur la récente bataille du convent de Mannoroc, puis rapportez le marteau de guerre brisé à Katherine la Pure, à Hurlevent.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "object",
+     "id": 423703,
+     "name": null
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 5492,
+     "name": "Katherine la Pure"
+    }
+   ],
+   "zone_id": -141,
+   "level": 40,
+   "reqlevel": 35,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "79940": {
+   "id": 79940,
+   "name": "Un frère perdu",
+   "objectives": "Parlez à Katherine la Pure pour en apprendre plus sur le marteau brisé.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 5492,
+     "name": "Katherine la Pure"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 5492,
+     "name": "Katherine la Pure"
+    }
+   ],
+   "zone_id": -141,
+   "level": 40,
+   "reqlevel": 35,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "79945": {
+   "id": 79945,
+   "name": "Ordres du grand croisé",
+   "objectives": "Rapportez les ordres du grand croisé à Katherine la Pure.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 5492,
+     "name": "Katherine la Pure"
+    }
+   ],
+   "zone_id": -141,
+   "level": 40,
+   "reqlevel": 35,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "giver",
+    "completion"
+   ]
+  },
+  "79946": {
+   "id": 79946,
+   "name": "Un frère en détresse",
+   "objectives": "Parlez à Katherine pour en apprendra davantage sur Aeonas, puis trouvez-le au monastère Écarlate.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 5492,
+     "name": "Katherine la Pure"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 217996,
+     "name": "Aeonas"
+    }
+   ],
+   "zone_id": -141,
+   "level": 40,
+   "reqlevel": 35,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "79963": {
+   "id": 79963,
+   "name": "Par la grâce de la Lumière",
+   "objectives": "Soignez Aeonas.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 217996,
+     "name": "Aeonas"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 217996,
+     "name": "Aeonas"
+    }
+   ],
+   "zone_id": -141,
+   "level": 40,
+   "reqlevel": 35,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "79970": {
+   "id": 79970,
+   "name": "Aeonas le Justifié",
+   "objectives": "Rejoignez Aeonas à la cathédrale de la Lumière à Hurlevent.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 217996,
+     "name": "Aeonas"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 218160,
+     "name": "Aeonas le Justifié"
+    }
+   ],
+   "zone_id": -141,
+   "level": 40,
+   "reqlevel": 35,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "81762": {
+   "id": 81762,
+   "name": "Quelques bonnes nouvelles",
+   "objectives": "Parlez avec Katherine la Pure à la cathédrale de la Lumière à Hurlevent.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 218160,
+     "name": "Aeonas le Justifié"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 5492,
+     "name": "Katherine la Pure"
+    }
+   ],
+   "zone_id": -141,
+   "level": 50,
+   "reqlevel": 45,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "81764": {
+   "id": 81764,
+   "name": "Le mystérieux marchand",
+   "objectives": "Voyagez jusqu’à Theramore et trouvez le mystérieux marchand.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 5492,
+     "name": "Katherine la Pure"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 221575,
+     "name": "Elrick"
+    }
+   ],
+   "zone_id": -141,
+   "level": 50,
+   "reqlevel": 45,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "81765": {
+   "id": 81765,
+   "name": "Elrick, paladin de la Main d’argent",
+   "objectives": "Parlez avec Elrick pour en savoir plus.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 221575,
+     "name": "Elrick"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 6272,
+     "name": "Janene l'aubergiste"
+    }
+   ],
+   "zone_id": -141,
+   "level": 50,
+   "reqlevel": 45,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "81766": {
+   "id": 81766,
+   "name": "La missive sanglante",
+   "objectives": "Apportez la missive à Katherine la Pure à la cathédrale de la Lumière à Hurlevent.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 5492,
+     "name": "Katherine la Pure"
+    }
+   ],
+   "zone_id": -141,
+   "level": 50,
+   "reqlevel": 45,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "giver",
+    "completion"
+   ]
+  },
+  "81790": {
+   "id": 81790,
+   "name": "Des matériaux d’importance",
+   "objectives": "Servez-vous des indices contenus dans la note de Gregory pour déterminer où trouver les composants magiques nécessaires au rituel. Vous aurez besoin de renfort.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 221636,
+     "name": "Gregory"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 221636,
+     "name": "Gregory"
+    }
+   ],
+   "zone_id": -141,
+   "level": 53,
+   "reqlevel": 45,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "81885": {
+   "id": 81885,
+   "name": "Le rituel",
+   "objectives": "Parlez à Grégory pour débuter le rituel.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 221587,
+     "name": "Aeonas le Justifié"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 221587,
+     "name": "Aeonas le Justifié"
+    }
+   ],
+   "zone_id": -141,
+   "level": 53,
+   "reqlevel": 45,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "81944": {
+   "id": 81944,
+   "name": "Une nouvelle raison d’être…",
+   "objectives": null,
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 214529,
+     "name": "Brave Torchepierre"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 214529,
+     "name": "Brave Torchepierre"
+    }
+   ],
+   "zone_id": -141,
+   "level": 53,
+   "reqlevel": 45,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "objectives",
+    "description",
+    "completion"
+   ]
+  },
+  "82135": {
+   "id": 82135,
+   "name": "Le prix de l’espoir",
+   "objectives": "Apportez l’orbe d’écho de Mannoroc à Katherine la Pure à Hurlevent.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 221587,
+     "name": "Aeonas le Justifié"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 5492,
+     "name": "Katherine la Pure"
+    }
+   ],
+   "zone_id": -141,
+   "level": 53,
+   "reqlevel": 44,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "84318": {
+   "id": 84318,
+   "name": "Ohé !",
+   "objectives": "Trouvez le marteau perdu d’Orthas à la croisée de Corrin.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 228619,
+     "name": "Orthas"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 228619,
+     "name": "Orthas"
+    }
+   ],
+   "zone_id": -141,
+   "level": 57,
+   "reqlevel": 54,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "84319": {
+   "id": 84319,
+   "name": "Oh non, que nenni !",
+   "objectives": "Orthas vous a demandé de récupérer son armure perdue dans le corps d’une abomination, quelque part dans Pestebois.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 228619,
+     "name": "Orthas"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 228619,
+     "name": "Orthas"
+    }
+   ],
+   "zone_id": -141,
+   "level": 58,
+   "reqlevel": 54,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "84330": {
+   "id": 84330,
+   "name": "Un zeste de nécromancie",
+   "objectives": "Obtenez une pierre runique nécrotique auprès de Maleki le Blafard à Stratholme, puis trouvez le cadavre de Nain en décomposition près du caveau au sud-ouest des Maleterres de l’est.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 228619,
+     "name": "Orthas"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 229018,
+     "name": "Carcasse naine en putréfaction"
+    }
+   ],
+   "zone_id": -141,
+   "level": 59,
+   "reqlevel": 54,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "84332": {
+   "id": 84332,
+   "name": "La gratitude de Thane",
+   "objectives": "Cherchez des indices sur ce qui s’est produit au Convent de Mannoroc en Désolace, et trouvez quelqu’un qui pourrait vous renseigner sur ce marteau brisé.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "object",
+     "id": 462236,
+     "name": null
+    }
+   ],
+   "enders": [
+    {
+     "type": "object",
+     "id": 462236,
+     "name": null
+    }
+   ],
+   "zone_id": -141,
+   "level": 59,
+   "reqlevel": 54,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "84414": {
+   "id": 84414,
+   "name": "Un aller simple vers l’au-delà",
+   "objectives": "Observez Orthas alors qu’il quitte ce monde.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 229018,
+     "name": "Carcasse naine en putréfaction"
+    }
+   ],
+   "enders": [
+    {
+     "type": "object",
+     "id": 462236,
+     "name": null
+    }
+   ],
+   "zone_id": -141,
+   "level": 59,
+   "reqlevel": 54,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
   "90902": {
    "id": 90902,
    "name": null,
@@ -4990,6 +5967,162 @@
     "description"
    ],
    "status": "incomplete"
+  },
+  "96438": {
+   "id": 96438,
+   "name": "La bataille du convent de Mannoroc",
+   "objectives": "Examinez le site de la bataille du convent de Mannoroc en Désolace.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 5492,
+     "name": "Katherine la Pure"
+    }
+   ],
+   "enders": [
+    {
+     "type": "object",
+     "id": 423703,
+     "name": null
+    }
+   ],
+   "zone_id": -141,
+   "level": 40,
+   "reqlevel": 35,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "96449": {
+   "id": 96449,
+   "name": "Le refuge secret d’Aeonas",
+   "objectives": "Utilisez le vieux canot du port de Menethil pour chercher Aeonas.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 3179,
+     "name": "Harold Riggs"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 217957,
+     "name": "Croisé écarlate tué"
+    }
+   ],
+   "zone_id": -141,
+   "level": 40,
+   "reqlevel": 35,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "96476": {
+   "id": 96476,
+   "name": "À la recherche d’Aeonas",
+   "objectives": "Cherchez des traces d’Aeonas au sanctuaire d’Émeraude dans Gangrebois.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 5492,
+     "name": "Katherine la Pure"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 221587,
+     "name": "Aeonas le Justifié"
+    }
+   ],
+   "zone_id": -141,
+   "level": 53,
+   "reqlevel": 45,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
   },
   "98601": {
    "id": 98601,

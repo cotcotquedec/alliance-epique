@@ -265,3 +265,26 @@ def test_area_quests_added_incomplete_without_text(tmp_path, monkeypatch):
     record = json.loads((zones / "eastern-kingdoms/riverglades/quests.json").read_text(encoding="utf-8"))["quests"]["900"]
     assert record["name"] == "Une quête" and record["source"]["texts"]["name"] == "capture"
     assert record["description"] and record["status"] == "complete"
+
+
+def test_all_missing_quests_skip_horde_and_never_in_game(tmp_path, monkeypatch):
+    zones = _setup_unknown(tmp_path, monkeypatch)
+    qdb = _area_qdb()
+    qdb["quests"]["904"] = {"name": "<NYI> Old", "starters": {"npc": [], "object": [], "item": []},
+                            "enders": {"npc": [], "object": []}, "side": "alliance", "zone": 16591}
+    report = capture_quests.add_missing(qdb, zones)
+    assert sorted(r["quest"] for r in report["added"]) == [900, 901, 903]
+    assert report["horde"] == [902] and report["not_in_game"] == [904]
+
+
+def test_game_texts_replace_questiedb_ones(tmp_path, monkeypatch):
+    zones = _setup_unknown(tmp_path, monkeypatch)
+    capture_quests.add_missing(_area_qdb(), zones)
+    from pipeline import client_cache
+    client_cache.import_cache({900: {"name": "Nouvelle quête", "description": "Va voir Anne.",
+                                     "objectives": "Parlez à Anne."}}, 71309, zones)
+    record = json.loads((zones / "eastern-kingdoms/riverglades/quests.json").read_text(encoding="utf-8"))["quests"]["900"]
+    assert record["name"] == "Nouvelle quête" and record["objectives"] == "Parlez à Anne."
+    assert record["source"]["texts"] == {"name": "client_cache", "objectives": "client_cache",
+                                         "description": "client_cache"}
+    assert record["status"] == "complete"

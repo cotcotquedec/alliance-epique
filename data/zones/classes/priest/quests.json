@@ -1,21 +1,21 @@
 {
  "schema": 1,
- "zone": "classes/priest",
- "zone_id": -262,
- "zone_name": "Prêtre",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "classes/priest",
+ "zone_id": -262,
+ "zone_name": "Prêtre",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 85,
+  "quests": 86,
   "complete": 51,
-  "incomplete": 34,
+  "incomplete": 35,
   "unavailable": 0,
-  "missing_description": 34,
-  "missing_giver": 17,
-  "new_in_forever": 0,
-  "gendered": 8
+  "missing_description": 24,
+  "missing_giver": 18,
+  "new_in_forever": 1,
+  "gendered": 9
  },
  "quests": {
   "3085": {
@@ -3748,6 +3748,49 @@
    },
    "missing": [],
    "status": "complete"
+  },
+  "79731": {
+   "id": 79731,
+   "name": null,
+   "objectives": null,
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 715,
+     "name": "Hemet Nesingwary"
+    }
+   ],
+   "zone_id": -262,
+   "level": 35,
+   "reqlevel": 1,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {},
+    "origins": {}
+   },
+   "status": "incomplete",
+   "missing": [
+    "name",
+    "objectives",
+    "description",
+    "giver",
+    "completion"
+   ]
   },
   "94773": {
    "id": 94773,

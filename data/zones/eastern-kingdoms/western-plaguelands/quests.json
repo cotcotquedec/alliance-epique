@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "eastern-kingdoms/western-plaguelands",
- "zone_id": 28,
- "zone_name": "Maleterres de l’ouest",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "eastern-kingdoms/western-plaguelands",
+ "zone_id": 28,
+ "zone_name": "Maleterres de l’ouest",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 91,
+  "quests": 92,
   "complete": 72,
-  "incomplete": 19,
+  "incomplete": 20,
   "unavailable": 0,
-  "missing_description": 19,
+  "missing_description": 3,
   "missing_giver": 0,
-  "new_in_forever": 0,
+  "new_in_forever": 1,
   "gendered": 11
  },
  "quests": {
@@ -5095,6 +5095,58 @@
    },
    "missing": [],
    "status": "complete"
+  },
+  "92842": {
+   "id": 92842,
+   "name": "Un cousin à l’étranger",
+   "objectives": "Retrouvez le cousin disparu quelque part sur le mont Hyjal.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 10840,
+     "name": "Officier de l'Aube d'argent Pureheart"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 266803,
+     "name": "Quintus Wainworth"
+    }
+   ],
+   "zone_id": 28,
+   "level": 55,
+   "reqlevel": 55,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
   }
  }
 }

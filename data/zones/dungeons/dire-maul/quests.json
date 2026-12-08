@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "dungeons/dire-maul",
- "zone_id": 2557,
- "zone_name": "Hache-tripes",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "dungeons/dire-maul",
+ "zone_id": 2557,
+ "zone_name": "Hache-tripes",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 38,
+  "quests": 40,
   "complete": 32,
-  "incomplete": 6,
+  "incomplete": 8,
   "unavailable": 0,
-  "missing_description": 5,
-  "missing_giver": 1,
-  "new_in_forever": 0,
+  "missing_description": 2,
+  "missing_giver": 3,
+  "new_in_forever": 2,
   "gendered": 5
  },
  "quests": {
@@ -2131,6 +2131,96 @@
    },
    "missing": [],
    "status": "complete"
+  },
+  "84555": {
+   "id": 84555,
+   "name": "Le guide de Nostro",
+   "objectives": "Rapportez Le guide de Nostro du tueur de dragons à l’Athenaeum.",
+   "description": "Vous avez découvert un objet à l’importance capitale. Ce livre est tout à fait unique.\n\nIl semble que quelqu’un ou quelque chose est parvenu à briser le sceau de l’Athenaeum. Le texte à l’intérieur est à peine lisible.",
+   "progress": null,
+   "completion": null,
+   "starters": [],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 14368,
+     "name": "Gardien du savoir Lydros"
+    }
+   ],
+   "zone_id": 2557,
+   "level": 60,
+   "reqlevel": 60,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "client_cache",
+     "description": "client_cache",
+     "objectives": "client_cache"
+    },
+    "origins": {
+     "name": "client_cache",
+     "description": "client_cache",
+     "objectives": "client_cache"
+    },
+    "client_cache": 71309
+   },
+   "status": "incomplete",
+   "missing": [
+    "giver"
+   ]
+  },
+  "98685": {
+   "id": 98685,
+   "name": "Le libram de lien",
+   "objectives": "Apportez un libram de lien, 1 diamant noir en parfait état, 2 grands éclats brillants et 1 cristal arcanique au gardien du savoir Lydros à Hache-Tripes pour recevoir un arcanum de lien.",
+   "description": "Ce libram est différent des autres. C’est une pièce des plus uniques. Il ne fournira pas une puissante capacité permettant de se débarrasser de ses ennemis, ni ne permettra de survivre à leurs assauts. Non, il sert à lier certains êtres. Je ne pense pas que le Maître soit jamais parvenu à trouver le réceptacle idéal pour ce libram.\n\nJ’aurai besoin d’un diamant noir parfait, de grands éclats brillants et d’un cristal arcanique pour le fabriquer.\n\nVous trouverez sans nul doute ces matériaux à l’endroit où le rituel de lien a eu lieu. Le Maître pensait que cela pourrait être utile.",
+   "progress": null,
+   "completion": null,
+   "starters": [],
+   "enders": [],
+   "zone_id": 2557,
+   "level": 60,
+   "reqlevel": 54,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "client_cache",
+     "description": "client_cache",
+     "objectives": "client_cache"
+    },
+    "origins": {
+     "name": "client_cache",
+     "description": "client_cache",
+     "objectives": "client_cache"
+    },
+    "client_cache": 71309
+   },
+   "status": "incomplete",
+   "missing": [
+    "giver"
+   ]
   }
  }
 }

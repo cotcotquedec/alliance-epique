@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "eastern-kingdoms/wetlands",
- "zone_id": 11,
- "zone_name": "Les Paluns Wetlands",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "eastern-kingdoms/wetlands",
+ "zone_id": 11,
+ "zone_name": "Les Paluns Wetlands",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 65,
-  "complete": 40,
-  "incomplete": 25,
+  "quests": 67,
+  "complete": 61,
+  "incomplete": 6,
   "unavailable": 0,
-  "missing_description": 25,
+  "missing_description": 4,
   "missing_giver": 0,
-  "new_in_forever": 0,
+  "new_in_forever": 2,
   "gendered": 1
  },
  "quests": {
@@ -3741,6 +3741,58 @@
    ],
    "status": "incomplete"
   },
+  "97171": {
+   "id": 97171,
+   "name": "Première virée à cheval",
+   "objectives": "Examinez les chevaux pour choisir votre première monture.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 1460,
+     "name": "Unger Statforth"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 1460,
+     "name": "Unger Statforth"
+    }
+   ],
+   "zone_id": 11,
+   "level": 40,
+   "reqlevel": 40,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
   "98072": {
    "id": 98072,
    "name": "Crocos des cieux",
@@ -3826,6 +3878,54 @@
    },
    "missing": [],
    "status": "complete"
+  },
+  "98166": {
+   "id": 98166,
+   "name": null,
+   "objectives": null,
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 4885,
+     "name": "Gregor MacVince"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 4885,
+     "name": "Gregor MacVince"
+    }
+   ],
+   "zone_id": 11,
+   "level": 40,
+   "reqlevel": 40,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {},
+    "origins": {}
+   },
+   "status": "incomplete",
+   "missing": [
+    "name",
+    "objectives",
+    "description",
+    "completion"
+   ]
   },
   "98189": {
    "id": 98189,

@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "kalimdor/winterspring",
- "zone_id": 618,
- "zone_name": "Berceau-de-l’Hiver",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "kalimdor/winterspring",
+ "zone_id": 618,
+ "zone_name": "Berceau-de-l’Hiver",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 57,
+  "quests": 68,
   "complete": 49,
-  "incomplete": 8,
+  "incomplete": 19,
   "unavailable": 0,
-  "missing_description": 8,
+  "missing_description": 11,
   "missing_giver": 0,
-  "new_in_forever": 0,
+  "new_in_forever": 11,
   "gendered": 2
  },
  "quests": {
@@ -3160,6 +3160,568 @@
     "objectives"
    ],
    "status": "incomplete"
+  },
+  "84146": {
+   "id": 84146,
+   "name": "Le blues du sac rouge",
+   "objectives": "Trouvez le sac rouge que Nami, à Long-guet, a perdu durant un accident de zeppelin au-dessus des steppes Ardentes.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 228216,
+     "name": "Nami"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 218236,
+     "name": "Red Bag"
+    }
+   ],
+   "zone_id": 618,
+   "level": 60,
+   "reqlevel": 55,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "84212": {
+   "id": 84212,
+   "name": "Livraison du livre",
+   "objectives": "Rapportez le livre demandé par Jurgens au laboratoire de D.E.L.T.A.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 228216,
+     "name": "Nami"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 228956,
+     "name": "Sebastian Jurgens"
+    }
+   ],
+   "zone_id": 618,
+   "level": 60,
+   "reqlevel": 58,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "92008": {
+   "id": 92008,
+   "name": "Pièces de premier choix",
+   "objectives": "Récupérez la commande de pièces détachées de Kaylaena Murmeprintemps auprès de Numi, à Long-Guet.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 249235,
+     "name": "Kaylaena Murmeprintemps"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 228216,
+     "name": "Nami"
+    }
+   ],
+   "zone_id": 618,
+   "level": 56,
+   "reqlevel": 54,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "92009": {
+   "id": 92009,
+   "name": "Cargaison délicate",
+   "objectives": "Transportez délicatement la caisse de pièces et de babioles jusqu’à Kaylaena Murmeprintemps au mont Hyjal.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 228216,
+     "name": "Nami"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 249235,
+     "name": "Kaylaena Murmeprintemps"
+    }
+   ],
+   "zone_id": 618,
+   "level": 56,
+   "reqlevel": 54,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "92094": {
+   "id": 92094,
+   "name": null,
+   "objectives": null,
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 249550,
+     "name": "Wennzut Changeressort"
+    }
+   ],
+   "enders": [],
+   "zone_id": 618,
+   "level": 57,
+   "reqlevel": 52,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {},
+    "origins": {}
+   },
+   "status": "incomplete",
+   "missing": [
+    "name",
+    "objectives",
+    "description",
+    "completion"
+   ]
+  },
+  "92859": {
+   "id": 92859,
+   "name": "Le voile des étendues sauvages hivernales",
+   "objectives": "Rapportez 5 fourrures de chimère du Berceau-de-l’Hiver et 5 plumes de chouette du Berceau-de-l’Hiver à Evie Tourbouillon.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 11188,
+     "name": "Evie Whirlbrew"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 11188,
+     "name": "Evie Whirlbrew"
+    }
+   ],
+   "zone_id": 618,
+   "level": 60,
+   "reqlevel": 55,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "93197": {
+   "id": 93197,
+   "name": "Rétablissement des communications",
+   "objectives": "Remettez les paquets de lettres de Sebelia du camp du sommet du mont Hyjal à l’aubergiste Vizzie à Long-Guet.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 243815,
+     "name": "Sebelia"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 11118,
+     "name": "Aubergiste Vizzie"
+    }
+   ],
+   "zone_id": 618,
+   "level": 58,
+   "reqlevel": 56,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "93269": {
+   "id": 93269,
+   "name": "Des lettres au sommet",
+   "objectives": "Apportez le courrier de Long-Guet à l’aubergiste Sebelia au sommet du mont Hyjal.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 11118,
+     "name": "Aubergiste Vizzie"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 243815,
+     "name": "Sebelia"
+    }
+   ],
+   "zone_id": 618,
+   "level": 58,
+   "reqlevel": 56,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "93406": {
+   "id": 93406,
+   "name": "Livraison décongelée",
+   "objectives": "Trouvez 4 lettres manquantes dans les collines au nord de Long-Guet et rapportez-les à l’aubergiste Vizzie.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 11118,
+     "name": "Aubergiste Vizzie"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 11118,
+     "name": "Aubergiste Vizzie"
+    }
+   ],
+   "zone_id": 618,
+   "level": 56,
+   "reqlevel": 56,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "97490": {
+   "id": 97490,
+   "name": "Gare à la grêle",
+   "objectives": "Localisez un Géant appelé Vexegrêle dans les collines du sud du Berceau-de-l’Hiver et récupérez la mousse givrée qui pousse sur son corps.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 11757,
+     "name": "Umaron Stragarelm"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 11757,
+     "name": "Umaron Stragarelm"
+    }
+   ],
+   "zone_id": 618,
+   "level": 60,
+   "reqlevel": 56,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "98462": {
+   "id": 98462,
+   "name": "Le voile des étendues sauvages hivernales",
+   "objectives": "Rapportez 5 fourrures de chimère noroît et 5 plumes de chouette du Berceau-de-l’Hiver à Evie Tourbouillon.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 11188,
+     "name": "Evie Whirlbrew"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 11188,
+     "name": "Evie Whirlbrew"
+    }
+   ],
+   "zone_id": 618,
+   "level": 60,
+   "reqlevel": 55,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
   }
  }
 }

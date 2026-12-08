@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "eastern-kingdoms/badlands",
- "zone_id": 3,
- "zone_name": "Terres ingrates Badlands",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "eastern-kingdoms/badlands",
+ "zone_id": 3,
+ "zone_name": "Terres ingrates Badlands",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 43,
+  "quests": 47,
   "complete": 40,
-  "incomplete": 3,
+  "incomplete": 7,
   "unavailable": 0,
-  "missing_description": 3,
-  "missing_giver": 1,
-  "new_in_forever": 0,
+  "missing_description": 6,
+  "missing_giver": 2,
+  "new_in_forever": 4,
   "gendered": 2
  },
  "quests": {
@@ -2420,6 +2420,214 @@
     "giver"
    ],
    "status": "incomplete"
+  },
+  "78830": {
+   "id": 78830,
+   "name": "Terreur des cieux désertiques",
+   "objectives": "Obtenez une plume trophée écarlate auprès de Gharrik dans les Terres ingrates, puis retournez voir Hemet Nesingwary dans la vallée de Strangleronce.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 715,
+     "name": "Hemet Nesingwary"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 715,
+     "name": "Hemet Nesingwary"
+    }
+   ],
+   "zone_id": 3,
+   "level": 40,
+   "reqlevel": 26,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "81900": {
+   "id": 81900,
+   "name": "La créature ardente",
+   "objectives": "Trouvez un expert en créatures des terres Foudroyées.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "object",
+     "id": 441061,
+     "name": null
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 7506,
+     "name": "Mage de sang Lynnore"
+    }
+   ],
+   "zone_id": 3,
+   "level": 54,
+   "reqlevel": 45,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "97617": {
+   "id": 97617,
+   "name": "Contrôles de sécurité",
+   "objectives": "Rapportez 8 artéfacts non étudiés, un casque de mineur de la Ligue des explorateurs et un piolet en parfait état à Dorgaron, à la frontière entre le Loch Modan et les terres Ingrates.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 269577,
+     "name": "Dorgaron"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 269577,
+     "name": "Dorgaron"
+    }
+   ],
+   "zone_id": 3,
+   "level": 40,
+   "reqlevel": 35,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "97821": {
+   "id": 97821,
+   "name": "Miroir du mirage",
+   "objectives": "Trouvez quelqu’un dans les terres Ingrates qui s’intéresserait à cette découverte.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 269577,
+     "name": "Dorgaron"
+    },
+    {
+     "type": "npc",
+     "id": 269647,
+     "name": "Mus'hale"
+    }
+   ],
+   "zone_id": 3,
+   "level": 42,
+   "reqlevel": 37,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "giver",
+    "completion"
+   ]
   }
  }
 }

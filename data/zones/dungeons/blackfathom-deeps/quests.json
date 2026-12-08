@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "dungeons/blackfathom-deeps",
- "zone_id": 719,
- "zone_name": "Profondeurs de Brassenoire",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "dungeons/blackfathom-deeps",
+ "zone_id": 719,
+ "zone_name": "Profondeurs de Brassenoire",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 11,
+  "quests": 12,
   "complete": 11,
-  "incomplete": 0,
+  "incomplete": 1,
   "unavailable": 0,
-  "missing_description": 0,
-  "missing_giver": 0,
-  "new_in_forever": 0,
+  "missing_description": 1,
+  "missing_giver": 1,
+  "new_in_forever": 1,
   "gendered": 0
  },
  "quests": {
@@ -634,6 +634,54 @@
    },
    "missing": [],
    "status": "complete"
+  },
+  "78916": {
+   "id": 78916,
+   "name": "Le Cœur du Vide",
+   "objectives": "Rapportez la perle de Brassenoire au veilleur de l’aube Selgorm à Darnassus.",
+   "description": "Le terrible Aku’mai gît à terre, mort. Cachée dans les viscères et couverte du sang de son cadavre bouffi, vous voyez une perle énorme, iridescente, saturée d’énergie du Vide.",
+   "progress": null,
+   "completion": null,
+   "starters": [],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 4783,
+     "name": "Veilleur de l'aube Selgorm"
+    }
+   ],
+   "zone_id": 719,
+   "level": 25,
+   "reqlevel": 25,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "client_cache",
+     "description": "client_cache",
+     "objectives": "client_cache"
+    },
+    "origins": {
+     "name": "client_cache",
+     "description": "client_cache",
+     "objectives": "client_cache"
+    },
+    "client_cache": 71309
+   },
+   "status": "incomplete",
+   "missing": [
+    "giver"
+   ]
   }
  }
 }

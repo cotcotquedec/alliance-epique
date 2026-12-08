@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "eastern-kingdoms/hillsbrad-foothills",
- "zone_id": 267,
- "zone_name": "Contreforts de Hautebrande",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "eastern-kingdoms/hillsbrad-foothills",
+ "zone_id": 267,
+ "zone_name": "Contreforts de Hautebrande",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "npcs": 35,
+  "npcs": 36,
   "with_display_id": 34,
-  "with_title": 7,
-  "new_in_forever": 0,
+  "with_title": 8,
+  "new_in_forever": 1,
   "voices": {
    "archetype": 14,
-   "unknown": 21
+   "unknown": 22
   }
  },
  "npcs": {
@@ -862,6 +862,49 @@
     "source": "game_voice",
     "set": "HumanMaleStandard"
    }
+  },
+  "2357": {
+   "id": 2357,
+   "name": "Merideth Carlson",
+   "title": "Ligue des explorateurs",
+   "type": null,
+   "classification": null,
+   "react": {
+    "alliance": 1,
+    "horde": null
+   },
+   "faction": null,
+   "zones": [],
+   "coords": {},
+   "levels": null,
+   "display_id": null,
+   "quests_started": [
+    7645,
+    99326
+   ],
+   "quests_ended": [
+    7645
+   ],
+   "forever": {
+    "status": "new"
+   },
+   "voice": {
+    "source": null,
+    "kind": "unknown",
+    "reason": "no_game_voice_data"
+   },
+   "model": null,
+   "sex": null,
+   "wowhead": null,
+   "wowhead_classic": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "capture": true
+   },
+   "missing": [
+    "display_id",
+    "voice"
+   ]
   },
   "2367": {
    "id": 2367,

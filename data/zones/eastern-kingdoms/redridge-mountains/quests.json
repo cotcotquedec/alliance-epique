@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "eastern-kingdoms/redridge-mountains",
- "zone_id": 44,
- "zone_name": "Les Carmines",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "eastern-kingdoms/redridge-mountains",
+ "zone_id": 44,
+ "zone_name": "Les Carmines",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 43,
-  "complete": 36,
-  "incomplete": 7,
+  "quests": 44,
+  "complete": 41,
+  "incomplete": 3,
   "unavailable": 0,
-  "missing_description": 7,
+  "missing_description": 3,
   "missing_giver": 0,
-  "new_in_forever": 0,
+  "new_in_forever": 1,
   "gendered": 4
  },
  "quests": {
@@ -3064,6 +3064,58 @@
    },
    "missing": [],
    "status": "complete"
+  },
+  "93551": {
+   "id": 93551,
+   "name": "Éloge",
+   "objectives": "Utilisez le fourreau brodé pour retrouver le vétéran de la Troisième guerre au mont Hyjal, près du canon brisé du Repos du deuil.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 255305,
+     "name": "Vétéran de la Troisième guerre"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 265375,
+     "name": "Vétéran de la Troisième guerre"
+    }
+   ],
+   "zone_id": 44,
+   "level": 58,
+   "reqlevel": 54,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
   },
   "95816": {
    "id": 95816,

@@ -868,7 +868,7 @@
    "id": 94857,
    "name": "Si un arbre tombe et que personne ne l’entend…",
    "objectives": "Allez chercher de l’aide au camp de bûcherons de Turner.",
-   "description": null,
+   "description": "<Étranger/Étrangère>, écoutez-moi !\n\nJe travaille comme bûcheron pour le camp voisin. Comme vous pouvez le voir, j’ai eu un accident et je suis coincé. Si je ne sors pas d’ici rapidement, je vais soit me vider de mon sang, soit me faire dévorer par les bêtes sauvages.\n\nJe vous en prie, allez chercher de l’aide au camp !",
    "progress": null,
    "completion": null,
    "starters": [
@@ -895,26 +895,28 @@
     "status": "new",
     "patch": null
    },
-   "placeholders": [],
+   "placeholders": [
+    "Étranger/Étrangère"
+   ],
    "not_french": [],
    "wowhead": null,
    "capture": null,
    "source": {
     "questiedb": "questiedb 1.1.11 3544060",
     "texts": {
-     "name": "questiedb",
-     "objectives": "questiedb"
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
     },
     "origins": {
-     "name": "questiedb",
-     "objectives": "questiedb"
-    }
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
-   "status": "incomplete",
-   "missing": [
-    "description",
-    "completion"
-   ]
+   "status": "complete",
+   "missing": []
   },
   "94858": {
    "id": 94858,
@@ -1040,8 +1042,8 @@
   "94877": {
    "id": 94877,
    "name": "Sauver Clairsoleil",
-   "objectives": "Terrassez 8 écumeurs du Crépuscule, 8 ténébromanciens du Crépuscule et 8 néophytes du Crépuscule à Clairsoleil, pour Demar Brant.",
-   "description": null,
+   "objectives": "Terrassez 8 écumeurs du Crépuscule, 8 ténébromanciens du Crépuscule et 8 néophytes du Crépuscule à Clairsoleil, pour Demar Brant.",
+   "description": "Regardez autour de vous. Que voyez-vous ? Un foyer brisé et un peuple épuisé.\n\nHurlevent nous a livrés à nous-mêmes, et nos effectifs diminuent un peu plus chaque jour. La plupart de ces gens sont des réfugiés qui ont échappé de justesse à la tragédie, sans même pouvoir sauver leurs propres familles.\n\nFort-Lointain ne ressemble en rien à Hurlevent, <étranger/étrangère>. Le Marteau du crépuscule s’est emparé de l’un de nos campements, au nord-est, mais nous ne resterons pas les bras ballants. Si vous souhaitez combattre, rendez-vous à Clairsoleil et débarrassez nos terres de ces sauvages.",
    "progress": null,
    "completion": "Vous faites la fierté de votre peuple, <nom>. Si la noblesse de Hurlevent faisait montre de la moitié de votre cran, nous aurions mis un terme à cette guerre il y a des années.",
    "starters": [
@@ -1068,7 +1070,9 @@
     "status": "new",
     "patch": null
    },
-   "placeholders": [],
+   "placeholders": [
+    "étranger/étrangère"
+   ],
    "not_french": [],
    "wowhead": null,
    "capture": {
@@ -1093,24 +1097,25 @@
     "texts": {
      "completion": "capture",
      "name": "capture",
-     "objectives": "questiedb"
+     "objectives": "client_cache",
+     "description": "client_cache"
     },
     "origins": {
      "completion": "capture",
      "name": "capture",
-     "objectives": "questiedb"
-    }
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
    "status": "capture_only",
-   "missing": [
-    "description"
-   ]
+   "missing": []
   },
   "94879": {
    "id": 94879,
    "name": "Chutes d’informations",
-   "objectives": "Récupérez 5 pages du Crépuscule à Clairsoleil pour Ashe Ambrehall, au donjon de Fort-Lointain.",
-   "description": null,
+   "objectives": "Récupérez 5 pages du Crépuscule à Clairsoleil pour Ashe Ambrehall, au donjon de Fort-Lointain.",
+   "description": "Vous avez bien vu la cité en ruines au nord d’ici, n’est-ce pas ? Clairsoleil ? Demar essaie d’y envoyer des troupes, mais nous ne sommes pas près de la reprendre. J’ai une meilleure idée.\n\nÀ vrai dire, ce n’est pas la première fois que le Marteau du crépuscule nous attaque. La secte semble s’organiser depuis un lieu centralisé, et j’aimerais le localiser. Pendant vos aventures, gardez l’œil ouvert pour tout document égaré. Avec suffisamment d’indices, je devrais pouvoir comprendre leurs intentions.",
    "progress": null,
    "completion": "C’est un bon départ, mais selon moi, tout cela ne pointe que vers quelque chose de bien plus important.\r\n\r\nD’ailleurs, Demar a des nouvelles qui pourraient nous intéresser. Allez vous adresser au chevalier-commandant.",
    "starters": [
@@ -1162,24 +1167,25 @@
     "texts": {
      "completion": "capture",
      "name": "capture",
-     "objectives": "questiedb"
+     "objectives": "client_cache",
+     "description": "client_cache"
     },
     "origins": {
      "completion": "capture",
      "name": "capture",
-     "objectives": "questiedb"
-    }
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
    "status": "capture_only",
-   "missing": [
-    "description"
-   ]
+   "missing": []
   },
   "94881": {
    "id": 94881,
    "name": "De curieux bijoux",
-   "objectives": "Récupérez 25 charmes du Crépuscule sur les ténébromanciens du Crépuscule et sur les néophytes du Crépuscule à Clairsoleil pour Ashe Ambrehall, au donjon de Fort-Lointain.",
-   "description": null,
+   "objectives": "Récupérez 25 charmes du Crépuscule sur les ténébromanciens du Crépuscule et sur les néophytes du Crépuscule à Clairsoleil pour Ashe Ambrehall, au donjon de Fort-Lointain.",
+   "description": "Tiens, tiens, qu’avons-nous là ? <Un/Une> brave <classe> <venu/venue> nous délivrer de nos tourments ? Comme c’est charmant ! Vous pourriez peut-être m’aider alors ? J’aimerais en savoir plus sur cette secte à Clairsoleil.\n\nComme toute autre, elle fonctionne avec un système de castes. Les membres ayant une affinité avec la magie sont par conséquent tenus en haute estime et reçoivent souvent des talismans témoignant de ce traitement de faveur. Ces charmes sont ensuite enchantés et constituent donc une importante source de leur magie.\n\nJ’aimerais voir ces talismans moi-même. Soyez <gentil/gentille> et tâchez de m’en ramener quelques-uns, voulez-vous ?",
    "progress": null,
    "completion": "Excellent travail, <classe>. J’ai senti la puissance qui vous habite avant même que vous n’entriez dans le donjon.",
    "starters": [
@@ -1206,7 +1212,12 @@
     "status": "new",
     "patch": null
    },
-   "placeholders": [],
+   "placeholders": [
+    "Un/Une",
+    "classe",
+    "gentil/gentille",
+    "venu/venue"
+   ],
    "not_french": [],
    "wowhead": null,
    "capture": {
@@ -1231,18 +1242,19 @@
     "texts": {
      "completion": "capture",
      "name": "capture",
-     "objectives": "questiedb"
+     "objectives": "client_cache",
+     "description": "client_cache"
     },
     "origins": {
      "completion": "capture",
      "name": "capture",
-     "objectives": "questiedb"
-    }
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
    "status": "capture_only",
-   "missing": [
-    "description"
-   ]
+   "missing": []
   },
   "94884": {
    "id": 94884,
@@ -1467,8 +1479,8 @@
   "94888": {
    "id": 94888,
    "name": "On n’abandonne personne",
-   "objectives": "Secourez 5 éclaireurs de Fort-Lointain au Suaire du Crépuscule pour le sergent Faillan.",
-   "description": null,
+   "objectives": "Secourez 5 éclaireurs de Fort-Lointain au Suaire du Crépuscule pour le sergent Faillan.",
+   "description": "Si Ambrehall s’impatiente autant pour son rapport, elle aurait mieux fait de nous envoyer plus <d’un/d’une> <classe>. Enfin, elle est bien trop occupée à se tapir dans sa tour d’ivoire.\n\nÉcoutez, chaque fois que nous tentons de contacter le donjon de Fort-Lointain, nos messagers se font capturer par les éclaireurs du Crépuscule. Je ne peux pas me permettre d’envoyer d’autres troupes dans cette forteresse, mais nous ne pouvons pas non plus laisser les miens croupir là-bas.\n\nVous voulez que nous y retournions ? Aidez-moi d’abord à sauver mes soldats. Vous devriez trouver les clés de leurs cages sur les cadavres de leurs champions.",
    "progress": null,
    "completion": null,
    "starters": [
@@ -1495,32 +1507,35 @@
     "status": "new",
     "patch": null
    },
-   "placeholders": [],
+   "placeholders": [
+    "classe",
+    "d’un/d’une"
+   ],
    "not_french": [],
    "wowhead": null,
    "capture": null,
    "source": {
     "questiedb": "questiedb 1.1.11 3544060",
     "texts": {
-     "name": "questiedb",
-     "objectives": "questiedb"
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
     },
     "origins": {
-     "name": "questiedb",
-     "objectives": "questiedb"
-    }
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
-   "status": "incomplete",
-   "missing": [
-    "description",
-    "completion"
-   ]
+   "status": "complete",
+   "missing": []
   },
   "94889": {
    "id": 94889,
    "name": "Tracer un chemin",
    "objectives": "Éliminez 8 fanatiques du Crépuscule, 8 corrupteurs du crépuscule et 8 champions du Crépuscule au Suaire du Crépuscule pour le sergent Faillan.",
-   "description": null,
+   "description": "J’ai l’impression que chaque jour, le Marteau du crépuscule recrute de nouveaux membres, alors que nous n’avons pas reçu la moindre nouvelle de Hurlevent. Tôt ou tard, nous finirons submergés.\n\nPeu importe ce qu’une bureaucrate comme Ambrehall peut affirmer. Je ne compte pas abandonner ma position alors qu’une armée entière envahit notre patrie. Si nous partons maintenant, nous devrons tout de même affronter ces sectateurs un jour ou l’autre… mais cette fois, à nos portes.\n\nSi vous avez pour ordre de me surveiller comme un vulgaire mioche, rendez-vous utile et aidez-moi à terrasser ces zélotes.",
    "progress": null,
    "completion": null,
    "starters": [
@@ -1554,25 +1569,25 @@
    "source": {
     "questiedb": "questiedb 1.1.11 3544060",
     "texts": {
-     "name": "questiedb",
-     "objectives": "questiedb"
+     "name": "client_cache",
+     "objectives": "questiedb",
+     "description": "client_cache"
     },
     "origins": {
-     "name": "questiedb",
-     "objectives": "questiedb"
-    }
+     "name": "client_cache",
+     "objectives": "questiedb",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
-   "status": "incomplete",
-   "missing": [
-    "description",
-    "completion"
-   ]
+   "status": "complete",
+   "missing": []
   },
   "94890": {
    "id": 94890,
    "name": "Ramenez-moi sa tête",
    "objectives": "Terrassez le suzerain Kilgar dans le Suaire du Crépuscule et rapportez sa tête au sergent Faillan.",
-   "description": null,
+   "description": "Avec un tel élan, nous ne pouvons pas nous arrêter maintenant. Les soldats que nous avons sauvés n’attendent qu’à faire couler le sang, et vous avez déjà prouvé vos talents de bélier.\n\nRetournez au Suaire du Crépuscule et achevez ce que nous avons commencé. Leur chef, un Orc du nom de « suzerain Kilgar », se tapit au plus profond de son donjon, tandis que ses subordonnés sont en proie à la panique.\n\nSi nous voulons en finir, apportez-moi la tête de Kilgar. Ces maudits dévots sont incapables de prendre la moindre décision d’eux-mêmes.",
    "progress": null,
    "completion": null,
    "starters": [
@@ -1606,19 +1621,19 @@
    "source": {
     "questiedb": "questiedb 1.1.11 3544060",
     "texts": {
-     "name": "questiedb",
-     "objectives": "questiedb"
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
     },
     "origins": {
-     "name": "questiedb",
-     "objectives": "questiedb"
-    }
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
-   "status": "incomplete",
-   "missing": [
-    "description",
-    "completion"
-   ]
+   "status": "complete",
+   "missing": []
   },
   "94891": {
    "id": 94891,
@@ -2343,8 +2358,8 @@
   "94931": {
    "id": 94931,
    "name": "Scies volées",
-   "objectives": "Récupérez 8 lames de scie dans les camps de Gnolls des collines Hirsutes pour Halligan Turner, à la scierie.",
-   "description": null,
+   "objectives": "Récupérez 8 lames de scie dans les camps de Gnolls des collines Hirsutes pour Halligan Turner, à la scierie.",
+   "description": "La plupart du temps, la garde du Sud s’acquitte bien de sa tâche et arrive à tenir les Gnolls à distance. De temps à autre, quelques-uns réussissent à s’infiltrer dans le camp la nuit et sèment la pagaille. Ils adorent voler des lames de scie, sûrement pour en faire des armes.\n\nSi vous pouviez en récupérer quelques-unes, ça nous rendrait un sacré service. Les Gnolls les ont probablement planquées quelque part dans leurs camps dans les collines à l’ouest.",
    "progress": null,
    "completion": null,
    "starters": [
@@ -2378,19 +2393,19 @@
    "source": {
     "questiedb": "questiedb 1.1.11 3544060",
     "texts": {
-     "name": "questiedb",
-     "objectives": "questiedb"
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
     },
     "origins": {
-     "name": "questiedb",
-     "objectives": "questiedb"
-    }
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
-   "status": "incomplete",
-   "missing": [
-    "description",
-    "completion"
-   ]
+   "status": "complete",
+   "missing": []
   },
   "94961": {
    "id": 94961,
@@ -2465,7 +2480,7 @@
    "id": 94963,
    "name": "Mordre la main",
    "objectives": "<Fuzzle grogne.>",
-   "description": null,
+   "description": "Venez, <race>. Il est temps de quitter cet endroit. Si quelqu’un essaie de nous en empêcher, on le réduira en pièces !\n\nQuand on aura réussi à s’échapper, je vous montrerai où se trouve votre récompense.",
    "progress": null,
    "completion": null,
    "starters": [
@@ -2493,7 +2508,8 @@
     "patch": null
    },
    "placeholders": [
-    "Fuzzle grogne."
+    "Fuzzle grogne.",
+    "race"
    ],
    "not_french": [],
    "wowhead": null,
@@ -2501,25 +2517,25 @@
    "source": {
     "questiedb": "questiedb 1.1.11 3544060",
     "texts": {
-     "name": "questiedb",
-     "objectives": "questiedb"
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
     },
     "origins": {
-     "name": "questiedb",
-     "objectives": "questiedb"
-    }
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
-   "status": "incomplete",
-   "missing": [
-    "description",
-    "completion"
-   ]
+   "status": "complete",
+   "missing": []
   },
   "94980": {
    "id": 94980,
    "name": "Moulage krol’dok",
    "objectives": "Trouvez quelqu’un au donjon de Fort-Lointain qui pourrait s’y connaître en matière de moule.",
-   "description": null,
+   "description": "<Le moulage semble être celui d’une clé.>",
    "progress": null,
    "completion": null,
    "starters": [],
@@ -2540,33 +2556,36 @@
     "status": "new",
     "patch": null
    },
-   "placeholders": [],
+   "placeholders": [
+    "Le moulage semble être celui d’une clé."
+   ],
    "not_french": [],
    "wowhead": null,
    "capture": null,
    "source": {
     "questiedb": "questiedb 1.1.11 3544060",
     "texts": {
-     "name": "questiedb",
-     "objectives": "questiedb"
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
     },
     "origins": {
-     "name": "questiedb",
-     "objectives": "questiedb"
-    }
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
    "status": "incomplete",
    "missing": [
-    "description",
-    "giver",
-    "completion"
+    "giver"
    ]
   },
   "94981": {
    "id": 94981,
    "name": "Ingrédients clés",
-   "objectives": "Apportez 4 échantillons de cuir épais et 12 barres de fer à Alphonse Dumas.",
-   "description": null,
+   "objectives": "Apportez 4 $oléchantillon:échantillons; de cuir épais et 12 barres de fer à Alphonse Dumas.",
+   "description": "Le moulage est plutôt grossier, mais avec les bons matériaux, nous devrions pouvoir façonner une clé.\n\nJe chaufferai les braises pendant que vous rassemblez les composants nécessaires.",
    "progress": null,
    "completion": null,
    "starters": [
@@ -2600,25 +2619,25 @@
    "source": {
     "questiedb": "questiedb 1.1.11 3544060",
     "texts": {
-     "name": "questiedb",
-     "objectives": "questiedb"
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
     },
     "origins": {
-     "name": "questiedb",
-     "objectives": "questiedb"
-    }
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
-   "status": "incomplete",
-   "missing": [
-    "description",
-    "completion"
-   ]
+   "status": "complete",
+   "missing": []
   },
   "94982": {
    "id": 94982,
    "name": "L’œil de Mugg",
    "objectives": "Infiltrez le bastion Krol’dok et rapportez au commandant Brant la preuve de la mort de son chef.",
-   "description": null,
+   "description": "Nos éclaireurs ont fait état d’un réseau de grottes au nord-ouest, le long des montagnes, dissimulé par le relief naturel. La plupart de ceux qui sont partis en quête de renseignements dans ses profondeurs ne sont pas revenus. Je crains qu’ils ne soient perdus.\n\nNos unités qui surveillaient de loin ont signalé la présence de membres du Crépuscule qui entraient et sortaient des grottes, souvent à la faveur de l’obscurité.\n\nLocalisez ce bastion. Si c’est bien ce que je crois, il nous faudra porter un coup fatal au chef. Alors seulement, nous pourrons poursuivre nos efforts pour les chasser de ces terres.",
    "progress": null,
    "completion": null,
    "starters": [
@@ -2652,25 +2671,25 @@
    "source": {
     "questiedb": "questiedb 1.1.11 3544060",
     "texts": {
-     "name": "questiedb",
-     "objectives": "questiedb"
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
     },
     "origins": {
-     "name": "questiedb",
-     "objectives": "questiedb"
-    }
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
-   "status": "incomplete",
-   "missing": [
-    "description",
-    "completion"
-   ]
+   "status": "complete",
+   "missing": []
   },
   "94983": {
    "id": 94983,
    "name": "Souvenirs du Crépuscule",
-   "objectives": "Récupérez 8 bracelets de sectateurs auprès du Marteau du crépuscule dans le bastion Krol’dok.",
-   "description": null,
+   "objectives": "Récupérez 8 bracelets de sectateurs auprès du Marteau du crépuscule dans le bastion Krol’dok.",
+   "description": "Les récits de nos éclaireurs étaient proprement effroyables. Je vous épargne les détails sordides. Nos découvertes confirment les rapports précédents : il y a bien un repaire de sectateurs.\n\nAu nord se trouve une grotte, fort bien dissimulée par le relief. Elle mène à… disons, un lieu dans lequel nous n’avons pas encore pu nous infiltrer. Nous pensons qu’il s’agit d’une tête de pont, nichée au cœur des montagnes.\n\nL’heure est venue de faire payer aux sectateurs ce qu’ils ont infligé à nos alliés.\n\nPartez vers le nord, débusquez nos adversaires et revenez me voir avec la preuve de leur mort.",
    "progress": null,
    "completion": null,
    "starters": [
@@ -2704,25 +2723,25 @@
    "source": {
     "questiedb": "questiedb 1.1.11 3544060",
     "texts": {
-     "name": "questiedb",
-     "objectives": "questiedb"
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
     },
     "origins": {
-     "name": "questiedb",
-     "objectives": "questiedb"
-    }
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
-   "status": "incomplete",
-   "missing": [
-    "description",
-    "completion"
-   ]
+   "status": "complete",
+   "missing": []
   },
   "94984": {
    "id": 94984,
    "name": "Tome du Crépuscule",
    "objectives": "Tuez Nar’gurk au bastion Krol’dok et récupérez toute information de valeur.",
-   "description": null,
+   "description": "Malgré tous nos efforts, les forces du Crépuscule tiennent bon. Nous en avons déduit qu’elles doivent venir d’ailleurs.\n\nGrâce au nouveau familier que vous m’avez apporté, j’ai pu demander poliment à notre cher esclave du Crépuscule s’il savait quoi que ce soit sur la provenance de ses anciens maîtres. Il a notamment été question de magie des ombres et d’un Ogre du nom de Nar’gurk, retranché dans un bastion caché au nord de Clairsoleil.\n\nPartez à sa recherche. Tuez-le et récupérez ce que vous pourrez. Il y a forcément un enseignement à tirer de tout cela.",
    "progress": null,
    "completion": null,
    "starters": [
@@ -2756,19 +2775,19 @@
    "source": {
     "questiedb": "questiedb 1.1.11 3544060",
     "texts": {
-     "name": "questiedb",
-     "objectives": "questiedb"
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
     },
     "origins": {
-     "name": "questiedb",
-     "objectives": "questiedb"
-    }
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
-   "status": "incomplete",
-   "missing": [
-    "description",
-    "completion"
-   ]
+   "status": "complete",
+   "missing": []
   },
   "94992": {
    "id": 94992,
@@ -2860,7 +2879,7 @@
    "id": 94997,
    "name": "L’essence rémanente",
    "objectives": "Apportez la sacoche de souvenirs maudits à Ashe Ambrehall au donjon de Fort-Lointain.",
-   "description": null,
+   "description": "Ne nous attardons pas. Portez ceci au donjon sur-le-champ.\n\nTrouvez Ashe Ambrehall. Elle a beau être pénible, elle est très respectée dans son domaine. Peut-être pourra-t-elle nous éclairer sur l’énergie que renferment ces objets.",
    "progress": null,
    "completion": null,
    "starters": [
@@ -2894,25 +2913,25 @@
    "source": {
     "questiedb": "questiedb 1.1.11 3544060",
     "texts": {
-     "name": "questiedb",
-     "objectives": "questiedb"
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
     },
     "origins": {
-     "name": "questiedb",
-     "objectives": "questiedb"
-    }
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
-   "status": "incomplete",
-   "missing": [
-    "description",
-    "completion"
-   ]
+   "status": "complete",
+   "missing": []
   },
   "94998": {
    "id": 94998,
    "name": "Curiosités intrigantes",
    "objectives": "Apportez la sacoche de souvenirs maudits à Mélanie Sable.",
-   "description": null,
+   "description": "Fort simples à neutraliser, en vérité. Les vestiges de quelque chose, cela ne fait aucun doute. Mais de quoi, précisément, je l’ignore.\n\nEnfin, j’ai bien peur d’avoir fait tout ce qui était en mon pouvoir. Navrée si vous attendiez davantage de moi, mais… tout bien réfléchi, leur facture est tout à fait singulière. Peut-être pourraient-ils servir à quelque chose.\n\nPortez-les à Mélanie Sable. Dites-lui que je vous envoie. Rassurez-la : ils sont sans danger.\n\nElle pourrait bien en avoir l’usage, tout compte fait.",
    "progress": null,
    "completion": null,
    "starters": [
@@ -2946,19 +2965,19 @@
    "source": {
     "questiedb": "questiedb 1.1.11 3544060",
     "texts": {
-     "name": "questiedb",
-     "objectives": "questiedb"
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
     },
     "origins": {
-     "name": "questiedb",
-     "objectives": "questiedb"
-    }
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
-   "status": "incomplete",
-   "missing": [
-    "description",
-    "completion"
-   ]
+   "status": "complete",
+   "missing": []
   },
   "94999": {
    "id": 94999,
@@ -3894,8 +3913,8 @@
   "95156": {
    "id": 95156,
    "name": "Empaillés et embrochés",
-   "objectives": "Récupérez 3 ballots de foin pour Amber, au terrain d’entraînement.",
-   "description": null,
+   "objectives": "Récupérez 3 ballots de foin pour Amber, au terrain d’entraînement.",
+   "description": "Nos mannequins d’entraînement commencent à révéler de graves signes d’usure. Si nous ne les réparons pas rapidement, je crains que nos recrues ne soient pas prêtes au combat.\n\nJe ne sais pas si vous l’avez aperçue, mais il y a une petite ferme à l’extérieur du donjon, tenue par un homme du nom de Charron. Il aura peut-être quelques ballots de foin à nous fournir.\n\nJe veillerai à ce qu’il soit dédommagé s’il est en mesure de nous fournir des provisions pour nos efforts.",
    "progress": null,
    "completion": "Dépêchons-nous de réparer les mannequins d’entraînement.",
    "starters": [
@@ -3947,18 +3966,19 @@
     "texts": {
      "completion": "capture",
      "name": "capture",
-     "objectives": "questiedb"
+     "objectives": "client_cache",
+     "description": "client_cache"
     },
     "origins": {
      "completion": "capture",
      "name": "capture",
-     "objectives": "questiedb"
-    }
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
    "status": "capture_only",
-   "missing": [
-    "description"
-   ]
+   "missing": []
   },
   "95161": {
    "id": 95161,
@@ -4464,7 +4484,7 @@
    "id": 95267,
    "name": "Le monstre émerge",
    "objectives": "Appâtez le monstre marin grâce au large amas d’appâts, puis apportez sa tête à Argo Sifflécume.",
-   "description": null,
+   "description": "Pour finir, hips ! C’est simple… prenez l’amas d’entrailles eeeet… plaf, à la mer ! Euh… mais pas ici… ce serait un vrai désastre.\n\nRendez-vous dans les îles murlocs… hips ! Celles du dessin. Cherchez des débris récents à la surface de l’eau. C’est l’endroit idéal où lancer l’appât.\n\nDès que cette bestiole sortira la tête de l’eau, tranchez-la ! On en fera une décoration… pour le bateau !",
    "progress": null,
    "completion": null,
    "starters": [
@@ -4498,19 +4518,19 @@
    "source": {
     "questiedb": "questiedb 1.1.11 3544060",
     "texts": {
-     "name": "questiedb",
-     "objectives": "questiedb"
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
     },
     "origins": {
-     "name": "questiedb",
-     "objectives": "questiedb"
-    }
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
-   "status": "incomplete",
-   "missing": [
-    "description",
-    "completion"
-   ]
+   "status": "complete",
+   "missing": []
   },
   "95288": {
    "id": 95288,
@@ -4585,7 +4605,7 @@
    "id": 95293,
    "name": "Contrebande surprise",
    "objectives": "Livrez la surprise de Friz au capitaine Courbepièce, au rivage d’Estevent.",
-   "description": null,
+   "description": "Les marchandises que vous avez récupérées sur les pirates des mers de l’Est étaient censées m’être expédiées directement. Ce qui veut dire que l’vieux Courbepièce croit pouvoir empiéter sur mon territoire. S’il cherche à déclencher une guerre commerciale, il ne va pas être déçu. Bon, il a de la chance que nous soyons entre gens civilisés.\n\nDeuxième leçon, sous-fifre. Inutile de tomber si bas. Prenez cette caisse. Je l’ai fabriquée exprès pour ce brave capitaine. Vous le trouverez sur son navire, au large du rivage d’Estevent. Ses talents de négociateur avisé méritent d’être récompensés.",
    "progress": null,
    "completion": null,
    "starters": [
@@ -4619,25 +4639,25 @@
    "source": {
     "questiedb": "questiedb 1.1.11 3544060",
     "texts": {
-     "name": "questiedb",
-     "objectives": "questiedb"
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
     },
     "origins": {
-     "name": "questiedb",
-     "objectives": "questiedb"
-    }
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
-   "status": "incomplete",
-   "missing": [
-    "description",
-    "completion"
-   ]
+   "status": "complete",
+   "missing": []
   },
   "95294": {
    "id": 95294,
    "name": "Une aubaine de contrebande",
    "objectives": "Retournez voir Friz Faiblétincelle au port de Poudremèche.",
-   "description": null,
+   "description": "Friz a le don de se faire entendre. Enfin, ce n’est pas moi qui vais m’en plaindre. Les pirates des mers de l’Est ne se mêleront pas de ses affaires. Peut-être pourrions-nous trouver un terrain d’entente, en échange ? Pas facile de se livrer à des actes de piraterie quand une Gobeline rancunière vous envoie des mercenaires aux trousses à longueur de journée.\n\nFilez rejoindre votre maîtresse, <classe>. Dites à Friz qu’un nouveau capitaine tient le gouvernail et que l’avenir laisse entrevoir une collaboration fructueuse entre nous.",
    "progress": null,
    "completion": null,
    "starters": [
@@ -4664,26 +4684,28 @@
     "status": "new",
     "patch": null
    },
-   "placeholders": [],
+   "placeholders": [
+    "classe"
+   ],
    "not_french": [],
    "wowhead": null,
    "capture": null,
    "source": {
     "questiedb": "questiedb 1.1.11 3544060",
     "texts": {
-     "name": "questiedb",
-     "objectives": "questiedb"
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
     },
     "origins": {
-     "name": "questiedb",
-     "objectives": "questiedb"
-    }
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
-   "status": "incomplete",
-   "missing": [
-    "description",
-    "completion"
-   ]
+   "status": "complete",
+   "missing": []
   },
   "95295": {
    "id": 95295,
@@ -4741,7 +4763,7 @@
    "id": 95296,
    "name": "Transport et manutention",
    "objectives": "Parlez au maître des quais Pétivape au port Gentepression, en Tanaris.",
-   "description": null,
+   "description": "Vous avez l’air <mûr/mûre> à point pour votre prochaine leçon. J’ai quelques petites négociations à mener aussi en ville, vous allez donc devoir accomplir quelques tâches pour moi pendant mon absence.\n\nTout ce que je vous demande, c’est d’embarquer sur le prochain bateau près des quais et de livrer cette caisse à mon associé, au port Gentepression.\n\nNe me regardez pas comme ça ! L’aventure vous attend à tous les coups. C’est bien plus compliqué de faire payer ses dettes à un Gobelin que de malmener la racaille du coin, sans parler de réussir à franchir la douane. Vous vous en sortirez très bien.",
    "progress": null,
    "completion": null,
    "starters": [
@@ -4768,26 +4790,28 @@
     "status": "new",
     "patch": null
    },
-   "placeholders": [],
+   "placeholders": [
+    "mûr/mûre"
+   ],
    "not_french": [],
    "wowhead": null,
    "capture": null,
    "source": {
     "questiedb": "questiedb 1.1.11 3544060",
     "texts": {
-     "name": "questiedb",
-     "objectives": "questiedb"
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
     },
     "origins": {
-     "name": "questiedb",
-     "objectives": "questiedb"
-    }
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
-   "status": "incomplete",
-   "missing": [
-    "description",
-    "completion"
-   ]
+   "status": "complete",
+   "missing": []
   },
   "95312": {
    "id": 95312,
@@ -5743,8 +5767,8 @@
   "95642": {
    "id": 95642,
    "name": "Abominables magies",
-   "objectives": "Absorbez 25 échantillons dans le catalyseur de cristal auprès des sectateurs du Marteau du crépuscule et des cercles rituels du Crépuscule dans la grotte sous Clairsoleil, pour l’apprentie Claire.",
-   "description": null,
+   "objectives": "Absorbez 1 échantillons dans le catalyseur de cristal auprès des sectateurs du Marteau du crépuscule et des cercles rituels du Crépuscule dans la grotte sous Clairsoleil, pour l’apprentie Claire.",
+   "description": "Vous, là ! Que la Lumière soit louée, vous êtes <venu/venue>. C’est Ambrehall qui vous envoie me chercher ?\n\nNon ? Je m’en doutais. Ashe Ambrehall m’a envoyée ici pour mener l’enquête sur le Marteau du crépuscule. Comme vous pouvez le voir, leurs membres fouillent le sol des rives Claires. Ils cherchent clairement quelque chose, mais il me faut un échantillon de leur sorcellerie pour découvrir de quoi il s’agit.\n\nFort-Lointain doit absolument recevoir ces échantillons. Je vous en prie, <classe>, prenez ce catalyseur. Je l’ai enchanté afin qu’il absorbe les pouvoirs de la secte. Les runes, les sectateurs… Ça n’a aucune importance. Tenez-le en l’air et il fera le reste.",
    "progress": null,
    "completion": null,
    "starters": [
@@ -5771,32 +5795,35 @@
     "status": "new",
     "patch": null
    },
-   "placeholders": [],
+   "placeholders": [
+    "classe",
+    "venu/venue"
+   ],
    "not_french": [],
    "wowhead": null,
    "capture": null,
    "source": {
     "questiedb": "questiedb 1.1.11 3544060",
     "texts": {
-     "name": "questiedb",
-     "objectives": "questiedb"
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
     },
     "origins": {
-     "name": "questiedb",
-     "objectives": "questiedb"
-    }
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
-   "status": "incomplete",
-   "missing": [
-    "description",
-    "completion"
-   ]
+   "status": "complete",
+   "missing": []
   },
   "95643": {
    "id": 95643,
    "name": "Purge indifférenciée",
-   "objectives": "Tuez 5 ritualistes du Crépuscule et 5 brutes surpuissantes dans les grottes sous Clairsoleil.",
-   "description": null,
+   "objectives": "Tuez 5 ritualistes du Crépuscule et 5 brutes surpuissantes dans les grottes sous Clairsoleil.",
+   "description": "Je suis l’apprentie de dame Ambrehall dans les arts obscurs. Je n’en ai peut-être pas l’air, mais, d’ordinaire, je suis tout à fait capable de me débrouiller toute seule. Cependant, je n’avais pas anticipé la présence d’Ogres imprégnés de Vide dans cette grotte.\n\nSi vous avez réussi à descendre jusqu’ici sans vous faire capturer, vous devez vous-même être redoutable. Je n’ai pas eu cette chance avec ces Ogres et leurs maîtres qui patrouillent dans les parages. Rendez service au monde et tuez ces bêtes hideuses. Rien de bon ne peut sortir de fanatiques investis d’une mission, qu’ils possèdent ou non des pouvoirs.",
    "progress": null,
    "completion": null,
    "starters": [
@@ -5830,19 +5857,19 @@
    "source": {
     "questiedb": "questiedb 1.1.11 3544060",
     "texts": {
-     "name": "questiedb",
-     "objectives": "questiedb"
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
     },
     "origins": {
-     "name": "questiedb",
-     "objectives": "questiedb"
-    }
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
-   "status": "incomplete",
-   "missing": [
-    "description",
-    "completion"
-   ]
+   "status": "complete",
+   "missing": []
   },
   "95792": {
    "id": 95792,
@@ -5932,9 +5959,9 @@
   },
   "95912": {
    "id": 95912,
-   "name": "AVIS DE RECHERCHE : maître-lame Kaijo",
+   "name": "AVIS DE RECHERCHE : maître-lame Kaijo",
    "objectives": "Apportez la bannière du maître-lame à Amber Murmelame, au donjon de Fort-Lointain.",
-   "description": null,
+   "description": "Chaque Orc que nous terrassons est immédiatement remplacé par un autre, encore plus puissant que le précédent. Cette nouvelle génération doit être sous la gouverne d’un redoutable guerrier. Si nous voulons avoir la moindre chance d’éclaircir leurs rangs, nous devons nous assurer qu’ils ne pourront jamais récupérer leurs pertes.\n\nÀ tout soldat assez brave : nous devons impérativement trouver et terrasser ce maître-lame. Il se trouve probablement au camp d’entraînement situé au nord de l’avant-poste de la Horde. Tuez-le, emparez-vous de sa bannière et sapez le moral des Orcs.\n\n– Amber Murmelame",
    "progress": null,
    "completion": null,
    "starters": [
@@ -5968,19 +5995,19 @@
    "source": {
     "questiedb": "questiedb 1.1.11 3544060",
     "texts": {
-     "name": "questiedb",
-     "objectives": "questiedb"
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
     },
     "origins": {
-     "name": "questiedb",
-     "objectives": "questiedb"
-    }
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
-   "status": "incomplete",
-   "missing": [
-    "description",
-    "completion"
-   ]
+   "status": "complete",
+   "missing": []
   },
   "95913": {
    "id": 95913,
@@ -6272,9 +6299,9 @@
   },
   "95957": {
    "id": 95957,
-   "name": "Cul sec !",
+   "name": "Cul sec !",
    "objectives": "Donnez la chope écumeuse de Zizplink à Gray Aube-Radieuse, au port de Poudremèche.",
-   "description": null,
+   "description": "Et voilà, <mon grand/ma grande>. Un bon p’tit remontant pour monsieur ronchon, là-bas. Si ça, ça le dégrise pas, rien n’y fera !\n\nOh, et… lavez-vous bien les mains après. Et évitez d’en mettre dans vos yeux.",
    "progress": null,
    "completion": null,
    "starters": [
@@ -6301,26 +6328,28 @@
     "status": "new",
     "patch": null
    },
-   "placeholders": [],
+   "placeholders": [
+    "mon grand/ma grande"
+   ],
    "not_french": [],
    "wowhead": null,
    "capture": null,
    "source": {
     "questiedb": "questiedb 1.1.11 3544060",
     "texts": {
-     "name": "questiedb",
-     "objectives": "questiedb"
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
     },
     "origins": {
-     "name": "questiedb",
-     "objectives": "questiedb"
-    }
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
-   "status": "incomplete",
-   "missing": [
-    "description",
-    "completion"
-   ]
+   "status": "complete",
+   "missing": []
   },
   "95961": {
    "id": 95961,
@@ -6414,8 +6443,8 @@
   "95975": {
    "id": 95975,
    "name": "Son monde",
-   "objectives": "Cueillez 20 fleurs sauvages et apportez-les à Tessa Aube-Radieuse, au donjon de Fort-Lointain.",
-   "description": null,
+   "objectives": "Cueillez 20 fleurs sauvages et apportez-les à Tessa Aube-Radieuse, au donjon de Fort-Lointain.",
+   "description": "Donc d’après Tess, notre petite Emma ne peut pas dormir sans moi ? Et vous avez fait tout ça pour elles ? Pour de parfaites inconnues ? Bon sang… Mais qu’est-ce qui m’a pris…\n\nMême si je ne peux pas la protéger du monde, je dois quand même faire partie du sien. À quoi bon me battre si ce n’est pour un avenir meilleur.\n\nMerci d’avoir aidé ma famille en mon absence, l’<ami/amie>, mais il est grand temps que je rentre à la maison. Pourrais-je abuser de votre générosité en vous demandant de cueillir quelques fleurs et de les apporter à Tess pour la prévenir de mon retour ? Je dois d’abord me débarbouiller un peu.",
    "progress": null,
    "completion": null,
    "starters": [
@@ -6442,26 +6471,28 @@
     "status": "new",
     "patch": null
    },
-   "placeholders": [],
+   "placeholders": [
+    "ami/amie"
+   ],
    "not_french": [],
    "wowhead": null,
    "capture": null,
    "source": {
     "questiedb": "questiedb 1.1.11 3544060",
     "texts": {
-     "name": "questiedb",
-     "objectives": "questiedb"
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
     },
     "origins": {
-     "name": "questiedb",
-     "objectives": "questiedb"
-    }
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
-   "status": "incomplete",
-   "missing": [
-    "description",
-    "completion"
-   ]
+   "status": "complete",
+   "missing": []
   },
   "95982": {
    "id": 95982,
@@ -6863,9 +6894,9 @@
   },
   "95991": {
    "id": 95991,
-   "name": "AVIS DE RECHERCHE : Gueule-Fantôme",
+   "name": "AVIS DE RECHERCHE : Gueule-Fantôme",
    "objectives": "Apportez le croc de Gueule-Fantôme à Wheatley, au donjon de Fort-Lointain.",
-   "description": null,
+   "description": "C’est d’jà bien assez risqué d’transporter des chevaux à travers les clairières, mais cette histoire de mystérieux crocilisque fantôme, elle arrange pas les choses ! Faudrait pas que mes précieux poneys se fassent dévorer ! J’ai entendu dire qu’celui-ci, il d’vait faire au moins trois fois la taille d’un crocilisque ordinaire… et qu’il était deux fois plus méchant !\n\nMoi, j’aime pas les jeux de hasard. J’vais pas tenter le diable, donc mes chevaux iront nulle part tant que je s’rai pas certain qu’cette maudite bestiole est morte. Si quelqu’un trouve cette vermine près de la rivière, apportez-moi son croc. Comme ça, je saurai que j’peux repartir en toute sécurité. Mais avant ça, croyez-moi bien que je compte pas bouger d’un poil !\n\n– Whe",
    "progress": null,
    "completion": null,
    "starters": [
@@ -6899,19 +6930,19 @@
    "source": {
     "questiedb": "questiedb 1.1.11 3544060",
     "texts": {
-     "name": "questiedb",
-     "objectives": "questiedb"
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
     },
     "origins": {
-     "name": "questiedb",
-     "objectives": "questiedb"
-    }
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
-   "status": "incomplete",
-   "missing": [
-    "description",
-    "completion"
-   ]
+   "status": "complete",
+   "missing": []
   },
   "96009": {
    "id": 96009,
@@ -7122,9 +7153,9 @@
   },
   "96067": {
    "id": 96067,
-   "name": "On se défoule !",
+   "name": "On se défoule !",
    "objectives": "Aidez Slibo à tester sa création.",
-   "description": null,
+   "description": "Vous avez dû remarquer mon acolyte mécanique, S4C-D3-G45. Ce qui tourne à toute vitesse dans son torse en toile de jute n’est rien d’autre que le seul et unique prototype fonctionnel de mon moteur à gaz.\n\nJ’aimerais bien mettre son endurance à l’épreuve. Que diriez-vous de l’affronter au combat ? Je peux l’alimenter avec le gaz que vous avez récupéré.\n\nOh, et n’hésitez pas à vous défouler. Il ne sent rien du tout !",
    "progress": null,
    "completion": null,
    "starters": [
@@ -7158,19 +7189,19 @@
    "source": {
     "questiedb": "questiedb 1.1.11 3544060",
     "texts": {
-     "name": "questiedb",
-     "objectives": "questiedb"
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
     },
     "origins": {
-     "name": "questiedb",
-     "objectives": "questiedb"
-    }
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
-   "status": "incomplete",
-   "missing": [
-    "description",
-    "completion"
-   ]
+   "status": "complete",
+   "missing": []
   },
   "96081": {
    "id": 96081,
@@ -7244,8 +7275,8 @@
   "96082": {
    "id": 96082,
    "name": "Ordres du docteur",
-   "objectives": "Pansez les plaies de 3 soldats blessés pour frère Lowley.",
-   "description": null,
+   "objectives": "Pansez les plaies de 3 soldats blessés pour frère Lowley.",
+   "description": "Je vais transformer le tissu que vous m’avez apporté en bandages. En attendant, prenez ceux que j’ai déjà confectionnés et pansez les plaies des soldats qui en ont besoin. Ne vous en faites pas, ça n’a rien de bien compliqué.\n\nVotre aide est à la fois indispensable et fortement appréciée. Je ne peux pas être partout à la fois.",
    "progress": null,
    "completion": null,
    "starters": [
@@ -7279,25 +7310,25 @@
    "source": {
     "questiedb": "questiedb 1.1.11 3544060",
     "texts": {
-     "name": "questiedb",
-     "objectives": "questiedb"
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
     },
     "origins": {
-     "name": "questiedb",
-     "objectives": "questiedb"
-    }
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
-   "status": "incomplete",
-   "missing": [
-    "description",
-    "completion"
-   ]
+   "status": "complete",
+   "missing": []
   },
   "96083": {
    "id": 96083,
    "name": "Quarantaine ecclésiastique",
    "objectives": "Parlez à sœur Rolande, à la chapelle du donjon de Fort-Lointain.",
-   "description": null,
+   "description": "Vous avez fait tout ce qu’il y avait à faire ici pour le moment.\n\nSi vous souhaitez nous aider davantage, je vous suggère de remonter la colline jusqu’à atteindre la chapelle. Il s’agit du petit bâtiment situé devant l’église principale.\n\nSœur Rolande veille sur quelques soldats isolés après avoir contracté une maladie inconnue.",
    "progress": null,
    "completion": null,
    "starters": [
@@ -7331,19 +7362,19 @@
    "source": {
     "questiedb": "questiedb 1.1.11 3544060",
     "texts": {
-     "name": "questiedb",
-     "objectives": "questiedb"
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
     },
     "origins": {
-     "name": "questiedb",
-     "objectives": "questiedb"
-    }
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
    },
-   "status": "incomplete",
-   "missing": [
-    "description",
-    "completion"
-   ]
+   "status": "complete",
+   "missing": []
   },
   "96084": {
    "id": 96084,

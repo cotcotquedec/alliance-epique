@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "classes/rogue",
- "zone_id": -162,
- "zone_name": "Voleur",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "classes/rogue",
+ "zone_id": -162,
+ "zone_name": "Voleur",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 66,
-  "complete": 51,
-  "incomplete": 15,
+  "quests": 71,
+  "complete": 52,
+  "incomplete": 19,
   "unavailable": 0,
-  "missing_description": 15,
+  "missing_description": 12,
   "missing_giver": 5,
-  "new_in_forever": 0,
+  "new_in_forever": 5,
   "gendered": 6
  },
  "quests": {
@@ -3283,6 +3283,266 @@
     "giver"
    ],
    "status": "incomplete"
+  },
+  "80411": {
+   "id": 80411,
+   "name": "Le talisman de Kazdor",
+   "objectives": "Trouvez le talisman de Kazdor dans Zul’Farrak. Puis apportez-le à Fahrad au manoir de Ravenholdt. Vous devez effectuer le travail sans aide.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 6707,
+     "name": "Fahrad"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 6707,
+     "name": "Fahrad"
+    }
+   ],
+   "zone_id": -162,
+   "level": 50,
+   "reqlevel": 45,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "80453": {
+   "id": 80453,
+   "name": "Meilleurs plans",
+   "objectives": "Apporter le talisman de Kazdor à Zan Tympeustache au sous-sol du manoir de Ravenholdt.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 6707,
+     "name": "Fahrad"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 6777,
+     "name": "Zan Shivsproket"
+    }
+   ],
+   "zone_id": -162,
+   "level": 50,
+   "reqlevel": 45,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "80454": {
+   "id": 80454,
+   "name": "Une dernière livraison",
+   "objectives": "Livrer le talisman modifié au point de livraison de Caius, près de Bois-du-Bûcher.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 6777,
+     "name": "Zan Shivsproket"
+    }
+   ],
+   "enders": [
+    {
+     "type": "object",
+     "id": 410369,
+     "name": null
+    }
+   ],
+   "zone_id": -162,
+   "level": 50,
+   "reqlevel": 45,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "80455": {
+   "id": 80455,
+   "name": "Attente insoutenable",
+   "objectives": "Retourner voir Fahrad au manoir de Ravenholdt.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "object",
+     "id": 410369,
+     "name": null
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 6707,
+     "name": "Fahrad"
+    }
+   ],
+   "zone_id": -162,
+   "level": 50,
+   "reqlevel": 45,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "80526": {
+   "id": 80526,
+   "name": "Dupe-moi deux fois",
+   "objectives": "Parler à Fahrad lorsque vous voudrez écouter son plan.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 6707,
+     "name": "Fahrad"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 6707,
+     "name": "Fahrad"
+    }
+   ],
+   "zone_id": -162,
+   "level": 50,
+   "reqlevel": 45,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
   },
   "92483": {
    "id": 92483,

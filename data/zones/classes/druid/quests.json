@@ -1,21 +1,21 @@
 {
  "schema": 1,
- "zone": "classes/druid",
- "zone_id": -263,
- "zone_name": "Druide",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "classes/druid",
+ "zone_id": -263,
+ "zone_name": "Druide",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 58,
+  "quests": 59,
   "complete": 38,
-  "incomplete": 20,
+  "incomplete": 21,
   "unavailable": 0,
-  "missing_description": 20,
+  "missing_description": 6,
   "missing_giver": 0,
-  "new_in_forever": 0,
-  "gendered": 2
+  "new_in_forever": 1,
+  "gendered": 7
  },
  "quests": {
   "26": {
@@ -2131,6 +2131,58 @@
    },
    "missing": [],
    "status": "complete"
+  },
+  "81924": {
+   "id": 81924,
+   "name": "La sagesse des gardiens",
+   "objectives": "Faites vos preuves envers les esprits gardiens d’Azshara, de Feralas et des Hinterlands, puis retournez voir Tyrisius en Féralas.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 221985,
+     "name": "Tyrisius"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 221985,
+     "name": "Tyrisius"
+    }
+   ],
+   "zone_id": -263,
+   "level": 50,
+   "reqlevel": 40,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
   },
   "92485": {
    "id": 92485,

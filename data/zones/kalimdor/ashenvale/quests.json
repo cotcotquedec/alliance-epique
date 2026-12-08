@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "kalimdor/ashenvale",
- "zone_id": 331,
- "zone_name": "Ashenvale",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "kalimdor/ashenvale",
+ "zone_id": 331,
+ "zone_name": "Ashenvale",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 78,
-  "complete": 62,
+  "quests": 79,
+  "complete": 63,
   "incomplete": 16,
   "unavailable": 0,
-  "missing_description": 16,
-  "missing_giver": 0,
-  "new_in_forever": 0,
+  "missing_description": 13,
+  "missing_giver": 1,
+  "new_in_forever": 1,
   "gendered": 2
  },
  "quests": {
@@ -4089,6 +4089,54 @@
     "description"
    ],
    "status": "incomplete"
+  },
+  "79090": {
+   "id": 79090,
+   "name": null,
+   "objectives": null,
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 212970,
+     "name": "Felore Moonray"
+    },
+    {
+     "type": "npc",
+     "id": 217707,
+     "name": "Felore Moonray"
+    }
+   ],
+   "zone_id": 331,
+   "level": 60,
+   "reqlevel": 18,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {},
+    "origins": {}
+   },
+   "status": "incomplete",
+   "missing": [
+    "name",
+    "objectives",
+    "description",
+    "giver",
+    "completion"
+   ]
   },
   "86757": {
    "id": 86757,

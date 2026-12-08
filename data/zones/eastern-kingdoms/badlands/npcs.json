@@ -1,24 +1,82 @@
 {
  "schema": 1,
- "zone": "eastern-kingdoms/badlands",
- "zone_id": 3,
- "zone_name": "Terres ingrates Badlands",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "eastern-kingdoms/badlands",
+ "zone_id": 3,
+ "zone_name": "Terres ingrates Badlands",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "npcs": 21,
+  "npcs": 25,
   "with_display_id": 21,
   "with_title": 4,
-  "new_in_forever": 0,
+  "new_in_forever": 4,
   "voices": {
    "archetype": 11,
    "unique": 1,
-   "unknown": 9
+   "unknown": 13
   }
  },
  "npcs": {
+  "715": {
+   "id": 715,
+   "name": "Hemet Nesingwary",
+   "title": null,
+   "type": null,
+   "classification": null,
+   "react": {
+    "alliance": 1,
+    "horde": 1
+   },
+   "faction": null,
+   "zones": [],
+   "coords": {},
+   "levels": null,
+   "display_id": null,
+   "quests_started": [
+    194,
+    195,
+    196,
+    197,
+    208,
+    78830
+   ],
+   "quests_ended": [
+    194,
+    195,
+    196,
+    197,
+    208,
+    583,
+    5762,
+    5763,
+    78823,
+    78830,
+    79731,
+    93928
+   ],
+   "forever": {
+    "status": "new"
+   },
+   "voice": {
+    "source": null,
+    "kind": "unknown",
+    "reason": "no_game_voice_data"
+   },
+   "model": null,
+   "sex": null,
+   "wowhead": null,
+   "wowhead_classic": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "capture": true
+   },
+   "missing": [
+    "display_id",
+    "voice"
+   ]
+  },
   "1068": {
    "id": 1068,
    "name": "Gorn",
@@ -1135,6 +1193,59 @@
     "voice"
    ]
   },
+  "7506": {
+   "id": 7506,
+   "name": "Mage de sang Lynnore",
+   "title": null,
+   "type": null,
+   "classification": null,
+   "react": {
+    "alliance": 1,
+    "horde": 1
+   },
+   "faction": null,
+   "zones": [],
+   "coords": {},
+   "levels": null,
+   "display_id": null,
+   "quests_started": [
+    2601,
+    2602,
+    2603,
+    2604,
+    81917,
+    81919
+   ],
+   "quests_ended": [
+    2601,
+    2602,
+    2603,
+    2604,
+    81900,
+    81917,
+    81919
+   ],
+   "forever": {
+    "status": "new"
+   },
+   "voice": {
+    "source": null,
+    "kind": "unknown",
+    "reason": "no_game_voice_data"
+   },
+   "model": null,
+   "sex": null,
+   "wowhead": null,
+   "wowhead_classic": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "capture": true
+   },
+   "missing": [
+    "display_id",
+    "voice"
+   ]
+  },
   "9079": {
    "id": 9079,
    "name": "Hiérophante Theodora Mulvadania",
@@ -1277,6 +1388,89 @@
     "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
    },
    "missing": [
+    "voice"
+   ]
+  },
+  "269577": {
+   "id": 269577,
+   "name": "Dorgaron",
+   "title": null,
+   "type": null,
+   "classification": null,
+   "react": null,
+   "faction": null,
+   "zones": [],
+   "coords": {},
+   "levels": null,
+   "display_id": null,
+   "quests_started": [
+    97617
+   ],
+   "quests_ended": [
+    97821,
+    97617
+   ],
+   "forever": {
+    "status": "new"
+   },
+   "voice": {
+    "source": null,
+    "kind": "unknown",
+    "reason": "no_game_voice_data"
+   },
+   "model": null,
+   "sex": null,
+   "wowhead": null,
+   "wowhead_classic": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "capture": true
+   },
+   "missing": [
+    "display_id",
+    "voice"
+   ]
+  },
+  "269647": {
+   "id": 269647,
+   "name": "Mus'hale",
+   "title": null,
+   "type": null,
+   "classification": null,
+   "react": {
+    "alliance": null,
+    "horde": 1
+   },
+   "faction": null,
+   "zones": [],
+   "coords": {},
+   "levels": null,
+   "display_id": null,
+   "quests_started": [
+    97663
+   ],
+   "quests_ended": [
+    97663,
+    97821
+   ],
+   "forever": {
+    "status": "new"
+   },
+   "voice": {
+    "source": null,
+    "kind": "unknown",
+    "reason": "no_game_voice_data"
+   },
+   "model": null,
+   "sex": null,
+   "wowhead": null,
+   "wowhead_classic": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "capture": true
+   },
+   "missing": [
+    "display_id",
     "voice"
    ]
   }

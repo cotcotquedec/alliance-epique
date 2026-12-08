@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "dungeons/zulfarrak",
- "zone_id": 1176,
- "zone_name": "Zul'Farrak",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "dungeons/zulfarrak",
+ "zone_id": 1176,
+ "zone_name": "Zul'Farrak",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 10,
+  "quests": 11,
   "complete": 10,
-  "incomplete": 0,
+  "incomplete": 1,
   "unavailable": 0,
-  "missing_description": 0,
+  "missing_description": 1,
   "missing_giver": 0,
-  "new_in_forever": 0,
+  "new_in_forever": 1,
   "gendered": 2
  },
  "quests": {
@@ -583,6 +583,58 @@
    },
    "missing": [],
    "status": "complete"
+  },
+  "96770": {
+   "id": 96770,
+   "name": "La tête du féticheur",
+   "objectives": "Tuez le féticheur Zum’rah et rapportez sa tête à l’archimage Lan’dalock, à Dalaran.",
+   "description": "Il existe un féticheur troll répondant au nom de Zum’rah. J’ai un passé avec ce troll-là, et j’aimerais que vous vous chargiez de lui.\n\nRendez-vous au bastion furie-des-sables de Zul’Farrak, au cœur des déserts de Tanaris. Trouvez Zum’rah à l’intérieur et anéantissez-le. Rapportez-moi sa tête, intacte, et je veillerai à ce que vous receviez une juste récompense.",
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 20735,
+     "name": "Archimage Lan'dalock"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 20735,
+     "name": "Archimage Lan'dalock"
+    }
+   ],
+   "zone_id": 1176,
+   "level": 46,
+   "reqlevel": 39,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "origins": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
+   },
+   "status": "complete",
+   "missing": []
   }
  }
 }

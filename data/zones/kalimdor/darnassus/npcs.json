@@ -1,21 +1,21 @@
 {
  "schema": 1,
- "zone": "kalimdor/darnassus",
- "zone_id": 1657,
- "zone_name": "Darnassus",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "kalimdor/darnassus",
+ "zone_id": 1657,
+ "zone_name": "Darnassus",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "npcs": 45,
+  "npcs": 46,
   "with_display_id": 45,
   "with_title": 36,
-  "new_in_forever": 0,
+  "new_in_forever": 1,
   "voices": {
    "archetype": 43,
    "unique": 1,
-   "unknown": 1
+   "unknown": 2
   }
  },
  "npcs": {
@@ -1381,6 +1381,56 @@
     "source": "game_voice",
     "set": "NightElfFemaleSentinel"
    }
+  },
+  "4730": {
+   "id": 4730,
+   "name": "Lelanai",
+   "title": null,
+   "type": null,
+   "classification": null,
+   "react": {
+    "alliance": 1,
+    "horde": null
+   },
+   "faction": null,
+   "zones": [],
+   "coords": {},
+   "levels": null,
+   "display_id": null,
+   "quests_started": [
+    7671,
+    7672,
+    99214,
+    95511
+   ],
+   "quests_ended": [
+    7671,
+    7672,
+    99214,
+    95511,
+    97074,
+    99205
+   ],
+   "forever": {
+    "status": "new"
+   },
+   "voice": {
+    "source": null,
+    "kind": "unknown",
+    "reason": "no_game_voice_data"
+   },
+   "model": null,
+   "sex": null,
+   "wowhead": null,
+   "wowhead_classic": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "capture": true
+   },
+   "missing": [
+    "display_id",
+    "voice"
+   ]
   },
   "4753": {
    "id": 4753,

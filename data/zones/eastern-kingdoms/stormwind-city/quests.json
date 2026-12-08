@@ -1,21 +1,21 @@
 {
  "schema": 1,
- "zone": "eastern-kingdoms/stormwind-city",
- "zone_id": 1519,
- "zone_name": "Cité de Stormwind",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "eastern-kingdoms/stormwind-city",
+ "zone_id": 1519,
+ "zone_name": "Cité de Stormwind",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 87,
-  "complete": 68,
-  "incomplete": 19,
+  "quests": 95,
+  "complete": 74,
+  "incomplete": 21,
   "unavailable": 0,
-  "missing_description": 19,
-  "missing_giver": 0,
-  "new_in_forever": 0,
-  "gendered": 8
+  "missing_description": 9,
+  "missing_giver": 1,
+  "new_in_forever": 8,
+  "gendered": 11
  },
  "quests": {
   "212": {
@@ -5441,6 +5441,114 @@
    ],
    "status": "incomplete"
   },
+  "84377": {
+   "id": 84377,
+   "name": "La fin de la Horde sombre",
+   "objectives": "Apportez la Tête de Rend Main-noire à Maître Mathias Shaw à Hurlevent.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 332,
+     "name": "Maître Mathias Shaw"
+    },
+    {
+     "type": "npc",
+     "id": 466,
+     "name": "Général Marcus Jonathan"
+    }
+   ],
+   "zone_id": 1519,
+   "level": 60,
+   "reqlevel": 60,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "giver",
+    "completion"
+   ]
+  },
+  "84394": {
+   "id": 84394,
+   "name": "Mécène de la bibliothèque",
+   "objectives": null,
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 5497,
+     "name": "Jennea Cannon"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 5497,
+     "name": "Jennea Cannon"
+    },
+    {
+     "type": "npc",
+     "id": 7825,
+     "name": "Oran Snakewrithe"
+    }
+   ],
+   "zone_id": 1519,
+   "level": 58,
+   "reqlevel": 50,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "objectives",
+    "description",
+    "completion"
+   ]
+  },
   "93963": {
    "id": 93963,
    "name": "À la découverte de l’Alliance",
@@ -5608,6 +5716,217 @@
    },
    "missing": [],
    "status": "complete"
+  },
+  "95264": {
+   "id": 95264,
+   "name": "Shaw doit savoir",
+   "objectives": "Rapportez la nouvelle à Mathias Shaw, à Hurlevent.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 260271,
+     "name": "Sully McLeary"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 332,
+     "name": "Maître Mathias Shaw"
+    }
+   ],
+   "zone_id": 1519,
+   "level": 53,
+   "reqlevel": 48,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "96377": {
+   "id": 96377,
+   "name": "Secrets d’État",
+   "objectives": "Parler à Duthorian Rall, à Stormwind.",
+   "description": "Encore bonjour, <nom>. Je suis encore plus fier de vous appeler <frère/soeur> qu’avant ; votre dévouement est une bénédiction pour nous tous.\n\nLe temps est venu de vous accorder une grande récompense. Sachez que je vous donne cela gratuitement, mais que plus tard, les défis qu’auront à accomplir les paladins qui voudront réaliser mes quêtes seront autrement plus exigeants.\n\nReparlez-moi plus tard et je vous accorderai une grande faveur.",
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 6946,
+     "name": "Renzik \"le kriss\""
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 6946,
+     "name": "Renzik \"le kriss\""
+    }
+   ],
+   "zone_id": 1519,
+   "level": 53,
+   "reqlevel": 48,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [
+    "frère/soeur",
+    "nom"
+   ],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "client_cache",
+     "description": "client_cache",
+     "objectives": "client_cache"
+    },
+    "origins": {
+     "name": "client_cache",
+     "description": "client_cache",
+     "objectives": "client_cache"
+    },
+    "client_cache": 71309
+   },
+   "status": "complete",
+   "missing": []
+  },
+  "96529": {
+   "id": 96529,
+   "name": "L’offre de Shaw",
+   "objectives": "Apportez les renseignements noirépines à maître Mathias Shaw à Hurlevent.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 249234,
+     "name": "Johun « Uppercut » Dillas"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 332,
+     "name": "Maître Mathias Shaw"
+    }
+   ],
+   "zone_id": 1519,
+   "level": 59,
+   "reqlevel": 54,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "96676": {
+   "id": 96676,
+   "name": "Desceller le Pacte noirépine",
+   "objectives": "Apportez l’équipement de l’Alliance à Johun « Uppercut » Dillas sur Hyjal.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 332,
+     "name": "Maître Mathias Shaw"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 249234,
+     "name": "Johun « Uppercut » Dillas"
+    }
+   ],
+   "zone_id": 1519,
+   "level": 59,
+   "reqlevel": 54,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
   },
   "97220": {
    "id": 97220,
@@ -5824,6 +6143,58 @@
    },
    "missing": [],
    "status": "complete"
+  },
+  "97883": {
+   "id": 97883,
+   "name": "La fin de la Horde noire",
+   "objectives": "Apportez la tête de Rend Main-Noire au major Mattingly, à Hurlevent.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 332,
+     "name": "Maître Mathias Shaw"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 14394,
+     "name": "Major Mattingly"
+    }
+   ],
+   "zone_id": 1519,
+   "level": 60,
+   "reqlevel": 60,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
   },
   "97914": {
    "id": 97914,
@@ -6140,6 +6511,58 @@
    },
    "missing": [],
    "status": "complete"
+  },
+  "99435": {
+   "id": 99435,
+   "name": "La grande mascarade",
+   "objectives": "Suivez Reginald Windsor dans Hurlevent. Protégez-le de tout danger !\n\nParlez à l’écuyer Rowe si vous avez de nouveau besoin de contacter Reginald Windsor.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 17804,
+     "name": "Ecuyer Rowe"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 1748,
+     "name": "Généralissime Bolvar Fordragon"
+    }
+   ],
+   "zone_id": 1519,
+   "level": 60,
+   "reqlevel": 50,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
   }
  }
 }

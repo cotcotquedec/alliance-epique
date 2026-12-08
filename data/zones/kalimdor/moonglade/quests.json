@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "kalimdor/moonglade",
- "zone_id": 493,
- "zone_name": "Reflet-de-Lune",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "kalimdor/moonglade",
+ "zone_id": 493,
+ "zone_name": "Reflet-de-Lune",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 8,
+  "quests": 12,
   "complete": 7,
-  "incomplete": 1,
+  "incomplete": 5,
   "unavailable": 0,
-  "missing_description": 1,
+  "missing_description": 4,
   "missing_giver": 0,
-  "new_in_forever": 0,
+  "new_in_forever": 4,
   "gendered": 0
  },
  "quests": {
@@ -458,6 +458,214 @@
    },
    "missing": [],
    "status": "complete"
+  },
+  "92612": {
+   "id": 92612,
+   "name": "De l’aide de Reflet-de-Lune",
+   "objectives": "Rendez-vous à Havrenuit à Reflet-de-Lune et demandez l’aide de Dendrite Brasétoile de la part de Ketharas.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 256222,
+     "name": "Ketharas"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 11802,
+     "name": "Dendrite Starblaze"
+    }
+   ],
+   "zone_id": 493,
+   "level": 58,
+   "reqlevel": 54,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "93773": {
+   "id": 93773,
+   "name": "Le Pacte",
+   "objectives": "Faites votre rapport à Ketharas, au mont Hyjal.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 11802,
+     "name": "Dendrite Starblaze"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 256222,
+     "name": "Ketharas"
+    }
+   ],
+   "zone_id": 493,
+   "level": 58,
+   "reqlevel": 54,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "95006": {
+   "id": 95006,
+   "name": "Puissance dérobée",
+   "objectives": "Quand vous le souhaiterez, parlez à Orokai afin de découvrir ce qu’il a appris grâce à la branche diffusant une faible lueur.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 216289,
+     "name": "Orokai"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 11802,
+     "name": "Dendrite Starblaze"
+    }
+   ],
+   "zone_id": 493,
+   "level": 58,
+   "reqlevel": 54,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "96209": {
+   "id": 96209,
+   "name": "Orokai l’ancien",
+   "objectives": "Allez voir Orokai à Reflet-de-Lune.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 11802,
+     "name": "Dendrite Starblaze"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 216289,
+     "name": "Orokai"
+    }
+   ],
+   "zone_id": 493,
+   "level": 58,
+   "reqlevel": 54,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
   }
  }
 }

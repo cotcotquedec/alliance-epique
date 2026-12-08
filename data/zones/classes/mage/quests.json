@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "classes/mage",
- "zone_id": -161,
- "zone_name": "Mage",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "classes/mage",
+ "zone_id": -161,
+ "zone_name": "Mage",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 51,
+  "quests": 53,
   "complete": 41,
-  "incomplete": 10,
+  "incomplete": 12,
   "unavailable": 0,
-  "missing_description": 10,
+  "missing_description": 6,
   "missing_giver": 0,
-  "new_in_forever": 0,
+  "new_in_forever": 2,
   "gendered": 1
  },
  "quests": {
@@ -2663,6 +2663,120 @@
    },
    "missing": [],
    "status": "complete"
+  },
+  "82084": {
+   "id": 82084,
+   "name": "Un cours d’écriture",
+   "objectives": "Localisez et collectez les éléments demandés par le bibliothécaire pour la création d’un grimoire.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 211022,
+     "name": "Owen Thadd"
+    },
+    {
+     "type": "npc",
+     "id": 211033,
+     "name": "Garion Wendell"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 211022,
+     "name": "Owen Thadd"
+    },
+    {
+     "type": "npc",
+     "id": 211033,
+     "name": "Garion Wendell"
+    }
+   ],
+   "zone_id": -161,
+   "level": 45,
+   "reqlevel": 42,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "90789": {
+   "id": 90789,
+   "name": "Barbe-d’écailles",
+   "objectives": "Récupérez la coquille prismatique pour l’archimage Xylem. L’archimage réside dans une tour au sommet des falaises d’Azshara.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 8379,
+     "name": "Archimage Xylem"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 8379,
+     "name": "Archimage Xylem"
+    }
+   ],
+   "zone_id": -161,
+   "level": 60,
+   "reqlevel": 60,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
   },
   "92481": {
    "id": 92481,

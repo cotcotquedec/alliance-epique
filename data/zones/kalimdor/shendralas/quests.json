@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "kalimdor/shendralas",
- "zone_id": 16651,
- "zone_name": "Shen’dralas",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "kalimdor/shendralas",
+ "zone_id": 16651,
+ "zone_name": "Shen’dralas",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 19,
+  "quests": 38,
   "complete": 0,
-  "incomplete": 19,
+  "incomplete": 38,
   "unavailable": 0,
-  "missing_description": 19,
-  "missing_giver": 12,
-  "new_in_forever": 0,
+  "missing_description": 38,
+  "missing_giver": 16,
+  "new_in_forever": 19,
   "gendered": 0
  },
  "quests": {
@@ -296,6 +296,117 @@
     "giver"
    ],
    "status": "incomplete"
+  },
+  "92914": {
+   "id": 92914,
+   "name": "D’étranges pylônes",
+   "objectives": "Explorez Shen’dralas pour trouver d’autres pylônes semblables à celui que vous avez découvert.",
+   "description": "<Vous approchez de l’étrange cristal, gardé il y a tout juste quelques instants par des élémentaires de mana décharnés.\n\nSon piédestal, bien qu’ancien, semble en bien meilleur état que les ruines elfiques sur lesquelles il a été bâti.\n\nUn léger bourdonnement émane de la gemme fracturée, mais sa réserve de magie est presque épuisée, si bien que son utilité demeure, pour l’instant, un mystère.\n\nPeut-être ferez-vous d’autres découvertes aux alentours ?>",
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "object",
+     "id": 577959,
+     "name": null
+    },
+    {
+     "type": "object",
+     "id": 577960,
+     "name": null
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 253471,
+     "name": "Mordent Ombrégale"
+    }
+   ],
+   "zone_id": 16651,
+   "level": 43,
+   "reqlevel": 35,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "origins": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
+   },
+   "status": "complete",
+   "missing": []
+  },
+  "93016": {
+   "id": 93016,
+   "name": "Une courte leçon d’histoire",
+   "objectives": "Parlez à Mordent Ombrégale, à Shen’dralas, pour obtenir des informations sur les cristaux que vous avez réparés.",
+   "description": "J’espère que vous me pardonnerez de vous avoir <envoyé/envoyée> accomplir toute une série de tâches sans vous fournir la moindre explication. Je n’avais pas songé que cela peut paraître affreusement suspect, d’autant plus maintenant que le ciel a pris un aspect aussi… dramatique.\n\nJe répondrai à vos questions avec plaisir.",
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 253471,
+     "name": "Mordent Ombrégale"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 253471,
+     "name": "Mordent Ombrégale"
+    }
+   ],
+   "zone_id": 16651,
+   "level": 43,
+   "reqlevel": 35,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [
+    "envoyé/envoyée"
+   ],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "origins": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
+   },
+   "status": "complete",
+   "missing": []
   },
   "93034": {
    "id": 93034,
@@ -796,6 +907,870 @@
     "giver"
    ],
    "status": "incomplete"
+  },
+  "93341": {
+   "id": 93341,
+   "name": "Les jardins Lugubres",
+   "objectives": "Inspectez les jardins Lugubres près de Shen’dralas, puis retournez voir Mithéra au temple des environs.",
+   "description": "Mon rôle, en tant que gardienne de ce jardin, était de m’assurer qu’il prospère.\n\nJe savais qu’un jour, je ne pourrais plus l’entretenir, j’ai donc enchanté un collier que m’avait offert ma fille pour transformer une nouvelle génération d’arbrisseaux en tréants, afin qu’ils veillent sur le jardin à ma place. Je l’ai déposé sur un piédestal enchanté, à l’abri d’une petite niche.\n\nLe jardin était entre de bonnes mains. Je dois savoir ce qui est arrivé.",
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 254578,
+     "name": "Mithéra"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 254578,
+     "name": "Mithéra"
+    }
+   ],
+   "zone_id": 16651,
+   "level": 43,
+   "reqlevel": 35,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "origins": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
+   },
+   "status": "complete",
+   "missing": []
+  },
+  "93362": {
+   "id": 93362,
+   "name": "Ce qu’ils ont fait à mes pivoines",
+   "objectives": "Abattez des plantes dans les jardins Lugubres, puis retournez voir Mithéra, à Shen’dralas.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 254578,
+     "name": "Mithéra"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 254578,
+     "name": "Mithéra"
+    }
+   ],
+   "zone_id": 16651,
+   "level": 43,
+   "reqlevel": 35,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "93394": {
+   "id": 93394,
+   "name": "Rencontre avec le magistère",
+   "objectives": "Trouvez le magistère Kirandis à l’intérieur du temple de Shen’dralas.",
+   "description": "J’ai l’impression que votre curiosité vous entraîne vers cette vaste structure, n’est-ce pas ? Bien !\n\nJe doute que les Shen’dralar qui y résident vous accueillent à bras ouverts, mais tant que vous ferez preuve de respect, vous ne devriez pas avoir de problèmes avec eux.\n\nAvec un peu de chance, vous devriez trouver sans mal mon vieil ami Kirandis. De tous les habitants, c’est sans doute lui qui se montrera le moins hostile envers vous.",
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 253471,
+     "name": "Mordent Ombrégale"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 254656,
+     "name": "Magistère Kirandis"
+    }
+   ],
+   "zone_id": 16651,
+   "level": 43,
+   "reqlevel": 35,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "origins": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
+   },
+   "status": "complete",
+   "missing": []
+  },
+  "93450": {
+   "id": 93450,
+   "name": "Problèmes fantasmatiques",
+   "objectives": "Prenez l’épée inachevée de Vindael et trouvez le moyen de la convoyer dans le monde des esprits. Ensuite, rapportez-lui la lame fantasmatique, à Shen’dralas.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 254717,
+     "name": "Vindael"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 254717,
+     "name": "Vindael"
+    }
+   ],
+   "zone_id": 16651,
+   "level": 42,
+   "reqlevel": 35,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "93546": {
+   "id": 93546,
+   "name": "Du minerai de fer spectral",
+   "objectives": "Cherchez des gisements de fer spectral à Shen’dralas et collectez 10 morceaux de minerai de fer spectral. Retournez voir Vindael, à Shen’dralas, quand vous en aurez suffisamment.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 254717,
+     "name": "Vindael"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 254717,
+     "name": "Vindael"
+    }
+   ],
+   "zone_id": 16651,
+   "level": 42,
+   "reqlevel": 35,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "93568": {
+   "id": 93568,
+   "name": "Un collier partiellement digéré",
+   "objectives": "Rapportez le collier partiellement digéré à quelqu’un qui le reconnaît. Vous trouverez sans doute son propriétaire à l’intérieur ou dans les environs de Shen’dralas, en Désolace.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 255385,
+     "name": "Liranne"
+    }
+   ],
+   "zone_id": 16651,
+   "level": 45,
+   "reqlevel": 35,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "giver",
+    "completion"
+   ]
+  },
+  "93574": {
+   "id": 93574,
+   "name": "La carapace de Nécrobi",
+   "objectives": "Trouvez quelqu’un intéressé par la carapace de Nécrobi.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 253527,
+     "name": "Kog'thug le Brave"
+    }
+   ],
+   "zone_id": 16651,
+   "level": 45,
+   "reqlevel": 35,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "giver",
+    "completion"
+   ]
+  },
+  "93594": {
+   "id": 93594,
+   "name": "Des nouvelles du jardin",
+   "objectives": "Trouvez Astrebois dans les jardins Lugubres, à Shen’dralas, en Désolace.",
+   "description": "L’un des tréants nés grâce au collier se démarquait de tous les autres, plus encore lorsqu’il s’est retrouvé doué d’intelligence. Si les tréants sont morts, il pourrait bien être le seul survivant.\n\nIl passait ses journées à prendre de soin de chaque pousse et bourgeon, et ses nuits bien enraciné, afin d’offrir un abri aux petits animaux.\n\nS’il est encore en vie, et je prie que ce soit le cas, il saura peut-être ce qu’il s’est passé.\n\nPuisse mon vieil ami Astrebois être toujours des nôtres.",
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 254578,
+     "name": "Mithéra"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 254674,
+     "name": "Astrebois"
+    }
+   ],
+   "zone_id": 16651,
+   "level": 43,
+   "reqlevel": 35,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "origins": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
+   },
+   "status": "complete",
+   "missing": []
+  },
+  "93601": {
+   "id": 93601,
+   "name": "Passer le blâme",
+   "objectives": "Cherchez un Huran important dans la retraite de Dos-hirsute.",
+   "description": "Si vous souhaitez retrouver le présent de la femme, dirigez-vous vers le nord jusqu’à la vallée des Ossements.\n\nIl a été volé. Les Hurans sont responsables. Je les ai vus de mes propres nœuds.\n\nCe sont eux qui ont condamné ces jardins.\n\nRefusez-leur votre pardon.",
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 254674,
+     "name": "Astrebois"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 253527,
+     "name": "Kog'thug le Brave"
+    }
+   ],
+   "zone_id": 16651,
+   "level": 45,
+   "reqlevel": 35,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "origins": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
+   },
+   "status": "complete",
+   "missing": []
+  },
+  "93606": {
+   "id": 93606,
+   "name": "Un caractère de cochon",
+   "objectives": "Apaisez le conflit entre les Hurans en apportant un bouquet de bienfaisance et le sang virulent d’Agamaggan à Quolga. Vous trouverez de quoi faire un bouquet de fleurs dans les jardins Lugubres, près de Shen’dralas, en Désolace.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 253527,
+     "name": "Kog'thug le Brave"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 255678,
+     "name": "Quolga la Sage"
+    }
+   ],
+   "zone_id": 16651,
+   "level": 45,
+   "reqlevel": 35,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "93609": {
+   "id": 93609,
+   "name": "Le collier de la mélancolie",
+   "objectives": "Apportez le collier de la mélancolie à Mithéra, au temple de Shen’dralas, en Désolace.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 254578,
+     "name": "Mithéra"
+    }
+   ],
+   "zone_id": 16651,
+   "level": 45,
+   "reqlevel": 35,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "giver",
+    "completion"
+   ]
+  },
+  "93644": {
+   "id": 93644,
+   "name": "Le journal en lambeaux",
+   "objectives": "Le texte semble suggérer que l’auteur du journal se trouve quelque part à Shen’dralas.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 253471,
+     "name": "Mordent Ombrégale"
+    }
+   ],
+   "zone_id": 16651,
+   "level": 45,
+   "reqlevel": 35,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "giver",
+    "completion"
+   ]
+  },
+  "96010": {
+   "id": 96010,
+   "name": "Des fragments de pylône",
+   "objectives": "Récupérez des éclats et des fragments de pylône, conservés sous bonne garde dans les villages des Magram et des Gelkis. Rapportez-les à Mordent Ombrégale.",
+   "description": "Même si je ne doute pas que nous puissions attribuer les dégâts qu’ont subis ces deux pylônes à ces imbéciles de Centaures qui piétinent les environs, je pense que le moment choisi pour semer la destruction a tout à voir avec la séparation des fragments. J’en sais peu sur leurs querelles, mais je sais qu’au moins deux factions ont fait irruption à Shen’dralas : les féroces Magram et les insidieux Gelkis.\n\nConserver ces trésors au beau milieu d’un champ de bataille ne serait guère avisé. J’imagine qu’ils ont déjà dû ramener leurs trophées dans leurs villages respectifs.",
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 253471,
+     "name": "Mordent Ombrégale"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 253471,
+     "name": "Mordent Ombrégale"
+    }
+   ],
+   "zone_id": 16651,
+   "level": 41,
+   "reqlevel": 35,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "origins": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
+   },
+   "status": "complete",
+   "missing": []
+  },
+  "96018": {
+   "id": 96018,
+   "name": "Alimenter les pylônes",
+   "objectives": "Obtenez le tamis de mana à l’intérieur du temple de Shen’dralas et utilisez-le pour collecter des cristaux de mana ancestral. Quand vous avez suffisamment de mana, renforcez les pylônes et retournez voir Mordent Ombrégale.",
+   "description": "Vous avez peut-être remarqué ces étincelles de mana qui flottent à travers Shen’dralas. C’est un phénomène nouveau, une probable conséquence des dégâts qu’ont subis les pylônes.\n\nNous devons faire en sorte que ce mana retrouve une forme semi-cristallisée. Pour ce faire, nous allons utiliser le tamis de mana que vous avons trouvé dans le temple. Empruntez le tamis et collectez tous les orbes de mana flottants que vous trouverez.\n\nLes habitants du temps risquent de ne pas apprécier que nous prenions leur précieux artéfact sans leur accord, mais un jour, ils comprendront.",
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 253471,
+     "name": "Mordent Ombrégale"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 253471,
+     "name": "Mordent Ombrégale"
+    }
+   ],
+   "zone_id": 16651,
+   "level": 43,
+   "reqlevel": 35,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "origins": {
+     "name": "client_cache",
+     "objectives": "client_cache",
+     "description": "client_cache"
+    },
+    "client_cache": 71309
+   },
+   "status": "complete",
+   "missing": []
+  },
+  "96060": {
+   "id": 96060,
+   "name": "Calmer les attentes",
+   "objectives": "Servez-vous de la lame fantasmatique pour tuer 8 animaux sauvages à Shen’dralas, puis retournez voir Vindael, au temple.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 254717,
+     "name": "Vindael"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 254717,
+     "name": "Vindael"
+    }
+   ],
+   "zone_id": 16651,
+   "level": 42,
+   "reqlevel": 35,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "99257": {
+   "id": 99257,
+   "name": "Un cœur de cristal",
+   "objectives": "Tuez un protecteur de pylône décrépit, récupérez son cœur de cristal épuisé et rapportez-le à l’historien Biraxas, au temple de Shen’dralas.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 255486,
+     "name": "Historien Biraxas"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 255486,
+     "name": "Historien Biraxas"
+    }
+   ],
+   "zone_id": 16651,
+   "level": 43,
+   "reqlevel": 35,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "99258": {
+   "id": 99258,
+   "name": "Le mana et ses manies",
+   "objectives": "Lancez le cœur de cristal épuisé dans une faille de mana instable. Retournez voir l’historien Biraxas au temple de Shen’dralas avec une preuve de réussite ou d’échec.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 255486,
+     "name": "Historien Biraxas"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 255486,
+     "name": "Historien Biraxas"
+    }
+   ],
+   "zone_id": 16651,
+   "level": 43,
+   "reqlevel": 35,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
   }
  }
 }

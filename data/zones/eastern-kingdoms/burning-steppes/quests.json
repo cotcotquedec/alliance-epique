@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "eastern-kingdoms/burning-steppes",
- "zone_id": 46,
- "zone_name": "Steppes ardentes",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "eastern-kingdoms/burning-steppes",
+ "zone_id": 46,
+ "zone_name": "Steppes ardentes",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 24,
+  "quests": 25,
   "complete": 19,
-  "incomplete": 5,
+  "incomplete": 6,
   "unavailable": 0,
-  "missing_description": 5,
+  "missing_description": 1,
   "missing_giver": 0,
-  "new_in_forever": 0,
+  "new_in_forever": 1,
   "gendered": 4
  },
  "quests": {
@@ -1374,6 +1374,63 @@
    },
    "missing": [],
    "status": "complete"
+  },
+  "84211": {
+   "id": 84211,
+   "name": "Le repaire des braconniers",
+   "objectives": "Récupérez le reste des matériaux et retournez voir Numi, à Long-Guet.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 218236,
+     "name": "Red Bag"
+    },
+    {
+     "type": "object",
+     "id": 457056,
+     "name": null
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 228216,
+     "name": "Nami"
+    }
+   ],
+   "zone_id": 46,
+   "level": 60,
+   "reqlevel": 58,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
   }
  }
 }

@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "kalimdor/blackmaw-hold",
- "zone_id": 1216,
- "zone_name": "Repaire des Noiregueules",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "kalimdor/blackmaw-hold",
+ "zone_id": 1216,
+ "zone_name": "Repaire des Noiregueules",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 7,
+  "quests": 8,
   "complete": 7,
-  "incomplete": 0,
+  "incomplete": 1,
   "unavailable": 0,
-  "missing_description": 0,
+  "missing_description": 1,
   "missing_giver": 0,
-  "new_in_forever": 0,
+  "new_in_forever": 1,
   "gendered": 0
  },
  "quests": {
@@ -412,6 +412,58 @@
    },
    "missing": [],
    "status": "complete"
+  },
+  "86798": {
+   "id": 86798,
+   "name": "Renforts grumegueules",
+   "objectives": "Parlez à Gorn le Borgne au repaire des Grumegueules et demandez-lui de fournir des renforts.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 236573,
+     "name": "Portier Hurlerage"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 11555,
+     "name": "Gorn le Borgne"
+    }
+   ],
+   "zone_id": 1216,
+   "level": 55,
+   "reqlevel": 47,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
   }
  }
 }

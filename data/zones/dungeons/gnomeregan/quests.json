@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "dungeons/gnomeregan",
- "zone_id": 721,
- "zone_name": "Gnomeregan",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "dungeons/gnomeregan",
+ "zone_id": 721,
+ "zone_name": "Gnomeregan",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 27,
+  "quests": 28,
   "complete": 21,
-  "incomplete": 6,
+  "incomplete": 7,
   "unavailable": 0,
-  "missing_description": 6,
-  "missing_giver": 0,
-  "new_in_forever": 0,
+  "missing_description": 1,
+  "missing_giver": 1,
+  "new_in_forever": 1,
   "gendered": 2
  },
  "quests": {
@@ -1912,6 +1912,54 @@
     "objectives"
    ],
    "status": "incomplete"
+  },
+  "80324": {
+   "id": 80324,
+   "name": "Le roi fou",
+   "objectives": "Apportez les notes d’ingénierie de Thermojoncteur au Grand Bricoleur Mekkanivelle à Brikabrok, à Forgefer.",
+   "description": "Vous trouvez un carnet sale et usé, plein de schémas et de notes. Même au premier coup d’œil, vous comprenez que ces créations pourraient causer des ravages terribles si quelqu’un se montrait assez fou pour les assembler.",
+   "progress": null,
+   "completion": null,
+   "starters": [],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 7937,
+     "name": "Grand Bricoleur Mekkatorque"
+    }
+   ],
+   "zone_id": 721,
+   "level": 40,
+   "reqlevel": 40,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "client_cache",
+     "description": "client_cache",
+     "objectives": "client_cache"
+    },
+    "origins": {
+     "name": "client_cache",
+     "description": "client_cache",
+     "objectives": "client_cache"
+    },
+    "client_cache": 71309
+   },
+   "status": "incomplete",
+   "missing": [
+    "giver"
+   ]
   }
  }
 }

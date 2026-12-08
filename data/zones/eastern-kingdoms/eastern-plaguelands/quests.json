@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "zone": "eastern-kingdoms/eastern-plaguelands",
- "zone_id": 139,
- "zone_name": "Maleterres de l'est Eastern Plaguelands",
- "updated_at": "2026-10-31T15:40:07",
  "source": {
   "foreverdb": "db 8153cf7; questie 5c094f6 2026-10-25; vmangos db-sqlite-4641790 (2026-09-28)"
  },
+ "zone": "eastern-kingdoms/eastern-plaguelands",
+ "zone_id": 139,
+ "zone_name": "Maleterres de l'est Eastern Plaguelands",
+ "updated_at": "2026-12-08T10:41:20",
  "summary": {
-  "quests": 109,
+  "quests": 113,
   "complete": 98,
-  "incomplete": 11,
+  "incomplete": 15,
   "unavailable": 0,
-  "missing_description": 9,
+  "missing_description": 4,
   "missing_giver": 1,
-  "new_in_forever": 0,
+  "new_in_forever": 4,
   "gendered": 19
  },
  "quests": {
@@ -2934,6 +2934,52 @@
    },
    "missing": [],
    "status": "complete"
+  },
+  "8152": {
+   "id": 8152,
+   "name": "Indices à la dérive",
+   "objectives": "Rendez-vous à la chapelle de l’Espoir de Lumière et interrogez quelqu’un au sujet des indices détrempés que vous avez trouvés.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "object",
+     "id": 668183,
+     "name": null
+    }
+   ],
+   "enders": [],
+   "zone_id": 139,
+   "level": null,
+   "reqlevel": 53,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
   },
   "8929": {
    "id": 8929,
@@ -6108,6 +6154,162 @@
    },
    "missing": [],
    "status": "complete"
+  },
+  "97986": {
+   "id": 97986,
+   "name": "Arbitre de l’Aube d’argent",
+   "objectives": "Parlez au médecin de l’autre camp avancé de l’Aube d’argent, au nord-ouest du lac de Noirbois, dans les Maleterres de l’Est.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 16284,
+     "name": "Infirmier de l'Aube d'argent"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 2614,
+     "name": "Infirmier de l'Aube d'argent"
+    }
+   ],
+   "zone_id": 139,
+   "level": 57,
+   "reqlevel": 53,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "97987": {
+   "id": 97987,
+   "name": "L’Ordre suprême de Hurlevent",
+   "objectives": "Parlez à Saera Wirraway dans le parc de Hurlevent.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 11706,
+     "name": "Adon"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 270112,
+     "name": "Saera Wirraway"
+    }
+   ],
+   "zone_id": 139,
+   "level": 57,
+   "reqlevel": 53,
+   "side": "alliance",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
+  },
+  "98109": {
+   "id": 98109,
+   "name": "Technologie de pointe",
+   "objectives": "Parlez à Adon, le Haut-Elfe qui se trouve au nord-ouest des ruines de Valnord, sur la route de Quel’Thalas.",
+   "description": null,
+   "progress": null,
+   "completion": null,
+   "starters": [
+    {
+     "type": "npc",
+     "id": 2614,
+     "name": "Infirmier de l'Aube d'argent"
+    }
+   ],
+   "enders": [
+    {
+     "type": "npc",
+     "id": 11706,
+     "name": "Adon"
+    }
+   ],
+   "zone_id": 139,
+   "level": 57,
+   "reqlevel": 53,
+   "side": "both",
+   "xp": null,
+   "money": null,
+   "forever": {
+    "status": "new",
+    "patch": null
+   },
+   "placeholders": [],
+   "not_french": [],
+   "wowhead": null,
+   "capture": null,
+   "source": {
+    "questiedb": "questiedb 1.1.11 3544060",
+    "texts": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    },
+    "origins": {
+     "name": "questiedb",
+     "objectives": "questiedb"
+    }
+   },
+   "status": "incomplete",
+   "missing": [
+    "description",
+    "completion"
+   ]
   }
  }
 }
