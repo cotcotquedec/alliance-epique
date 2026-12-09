@@ -59,13 +59,16 @@ describe("addon loading", function()
     assert.is_true(ForeverSpeech.svState.dbWasNil)
   end)
 
-  it("turns the first compact setting into the quest text setting (2026-10-21)", function()
+  it("drops the window's text, quest area and sort settings once (v6: removed on 2026-12-09)", function()
     wow.reset()
-    _G.ForeverSpeechDB = { compact = true, showText = true }
+    _G.ForeverSpeechDB = { settingsVersion = 5, compact = true, showText = true, questAreaHighlight = true,
+                           sortByLevel = false, sortOrder = "desc", sortProbe = { "x" } }
     wow.loadAddon()
     wow.fire("ADDON_LOADED", "ForeverSpeech")
-    assert.is_false(ForeverSpeechDB.showText)
-    assert.is_nil(ForeverSpeechDB.compact)
+    for _, key in ipairs({ "showText", "compact", "questAreaHighlight", "sortByLevel", "sortOrder", "sortProbe" }) do
+      assert.is_nil(ForeverSpeechDB[key])
+    end
+    assert.equals(6, ForeverSpeechDB.settingsVersion)
   end)
 
   it("keeps restored SavedVariables", function()
@@ -85,7 +88,7 @@ describe("addon loading", function()
     wow.loadAddon()
     wow.fire("ADDON_LOADED", "ForeverSpeech")
     assert.is_false(ForeverSpeechDB.debug)
-    assert.equals(5, ForeverSpeechDB.settingsVersion)
+    assert.equals(6, ForeverSpeechDB.settingsVersion)
 
     wow.reset()
     _G.ForeverSpeechDB = { debug = true, settingsVersion = 2 }
@@ -120,7 +123,7 @@ describe("addon loading", function()
                            "companionsChat" }) do
       assert.is_nil(ForeverSpeechDB[key])
     end
-    assert.equals(5, ForeverSpeechDB.settingsVersion)
+    assert.equals(6, ForeverSpeechDB.settingsVersion)
   end)
 
   it("says it is loaded in one short chat line, nothing else", function()

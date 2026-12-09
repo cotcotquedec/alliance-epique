@@ -98,7 +98,6 @@ local PAGES = {
       values = { { "Dialog", "Dialog" }, { "Master", "Master" }, { "SFX", "SFX" } } },
   } },
   { key = "window", title = L.OPT_PAGE_WINDOW, icon = "Interface\\Icons\\INV_Misc_Note_02", items = {
-    { kind = "check", label = L.OPT_SHOW_TEXT, db = { "showText", function() PlayerFrame.RefreshQuestText() end } },
     { kind = "check", label = L.OPT_SHOW_QUEST_LEVEL,
       on = { "showQuestLevel", function() PlayerFrame.UpdateQuestLevel() end } },
     { kind = "check", label = L.OPT_TALK_ANIM, db = { "talkAnim", function() PlayerFrame.Refresh() end } },
@@ -124,10 +123,6 @@ local PAGES = {
     { kind = "check", label = L.OPT_DISENCHANT_TAB, on = { "disenchantTab", sideTabs } },
     { kind = "check", label = L.OPT_MAP_BUTTON, on = { "mapButton", mapButton } },
     { kind = "check", label = L.OPT_MAP_PANEL, on = { "mapPanel", mapButton } },
-    { kind = "check", label = L.OPT_QUEST_AREA, on = { "questAreaHighlight", function() H.QuestArea.Refresh() end } },
-    { kind = "check", label = L.OPT_SORT_BY_LEVEL, on = { "sortByLevel", function() H.QuestSort.Schedule() end } },
-    { kind = "cycle", label = L.OPT_SORT_ORDER, db = { "sortOrder", function() H.QuestSort.Schedule() end },
-      values = { { "asc", L.SORT_ASC_SHORT }, { "desc", L.SORT_DESC_SHORT } } },
     { kind = "check", label = L.OPT_ANNOUNCE, on = { "announceComplete" } },
     { kind = "cycle", label = L.OPT_ANNOUNCE_CHANNEL, db = { "announceChannel" },
       values = { { "party", L.ANNOUNCE_PARTY }, { "say", L.ANNOUNCE_SAY } } },

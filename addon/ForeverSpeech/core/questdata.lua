@@ -341,39 +341,3 @@ function QuestData.Text(questID, part)
   return data and QuestData.ComposeSpeech(data.description, data.objectives) or nil
 end
 
-
--- The group's progress on a quest (2026-11-05): the game's own lines, as Retail's quest tooltip shows them
--- (C_TooltipInfo.GetQuestPartyProgress(questID, omitTitle, ignoreActivePlayer), read the same way by FlareUI): each
--- member on the quest, then their objectives, in the game's colours. A member's line is known by its type
--- (Enum.TooltipDataLineType.QuestPlayer; member is nil when the client has no such type); an objective is done when the
--- game says so (completed) or greys it. Only in a group; nil without the API or without a line.
--- Unverified on Forever: T66 (H40). { { text, r, g, b, member, done }, ... }
-function QuestData.PartyProgress(questID)
-  local api = C_TooltipInfo and C_TooltipInfo.GetQuestPartyProgress
-  if not questID or (tonumber(H.Safe(_G.GetNumSubgroupMembers)) or 0) == 0 or type(api) ~= "function" then
-    return nil
-  end
-  local data = H.Safe(api, questID, true, true)
-  if type(data) ~= "table" or type(data.lines) ~= "table" then
-    return nil
-  end
-  local types = Enum and Enum.TooltipDataLineType
-  local playerType = type(types) == "table" and types.QuestPlayer or nil
-  local lines = {}
-  for _, line in ipairs(data.lines) do
-    local text = type(line) == "table" and H.NotSecret(line.leftText)
-    if type(text) == "string" and text ~= "" then
-      local r, g, b = 1, 1, 1
-      if type(line.leftColor) == "table" and line.leftColor.GetRGB then
-        r, g, b = line.leftColor:GetRGB()
-      end
-      local member
-      if playerType ~= nil then
-        member = line.type == playerType
-      end
-      local done = member ~= true and (line.completed == true or (r == g and g == b and r < 0.9))
-      lines[#lines + 1] = { text = text, r = r, g = g, b = b, member = member, done = done }
-    end
-  end
-  return #lines > 0 and lines or nil
-end

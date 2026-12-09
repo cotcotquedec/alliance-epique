@@ -26,7 +26,7 @@ read_globals = {
   "UnitClass", "UnitClassification", "UnitCreatureType", "UnitExists", "UnitGUID",
   "UnitName", "UnitRace", "UnitSex", "WOW_PROJECT_ID", "date", "hooksecurefunc", "time",
   -- phase 1 UI (S4 names; quest log reward functions are probed at runtime, see QuestData)
-  "C_CurrencyInfo", "C_QuestLog", "GameTooltip", "GetNumQuestLogChoices", "GetNumQuestLogRewards",
+  "C_QuestLog", "GameTooltip", "GetNumQuestLogChoices", "GetNumQuestLogRewards",
   "GetQuestLogChoiceInfo", "GetQuestLogQuestText", "GetQuestLogRewardInfo", "GetQuestLogRewardMoney",
   "GetQuestLogRewardXP", "QuestFrameAcceptButton", "QuestFrameDeclineButton", "QuestLogQuests_Update",
   "QuestMapFrame", "QuestMapFrame_ShowQuestDetails", "QuestScrollFrame",

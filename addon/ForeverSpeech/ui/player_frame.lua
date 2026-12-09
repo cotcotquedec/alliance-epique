@@ -1,6 +1,7 @@
--- ForeverSpeech: the player window (CLAUDE.md 9.5). Movable, position saved; NPC model with the
--- quest icon as fallback, title, giver, status and Play/Next/Stop icons, the quest text (option, small
--- print), objectives, rewards. The window closes with its top-right cross.
+-- ForeverSpeech: the player window (CLAUDE.md 9.5). Movable, position saved; the speaker's medallion, the quest's
+-- title and level badge, "NPC · status", Play / Next / Stop and the play list. The window closes with its top-right
+-- cross. Simplified on 2026-12-09 (asked by the player): the quest text, the objectives, the group's progress and the
+-- rewards are gone; the quest tracker and the quest log already show them.
 -- S8: SetCreature only works for NPCs in the client cache, SetDisplayInfo for any display ID.
 local H = ForeverSpeech
 local L = H.L
@@ -8,22 +9,12 @@ local L = H.L
 local PlayerFrame = {}
 H.PlayerFrame = PlayerFrame
 
--- The window is compact on the quest tab (it grows downwards with the quest text when it is shown); the options
--- have their own window since 2026-10-15 (ui/options_frame.lua).
--- Layout of the quest tab (2026-10-21, third pass: lighter and balanced). One spacing scale, 4 / 8 / 12 / 16: PAD
--- around the content, GAP between the portrait and its column, SECTION between two blocks, 6 under a section title.
--- One focal point, the quest title; the rest quieter: small round controls grouped under it (the list toggle with
--- them), a smaller level badge, section titles small and muted, their dividers faint.
--- Fourth pass (2026-10-21, after a look in game: still cramped, unfinished): 30 pixels wider, more air between blocks,
--- the window's height measured on the real layout (the estimate fell short: the rewards ran over the footer).
--- The height is first estimated (questHeight), then measured once the client has laid the tab out (fitQuestTab).
-local WIDTH = 450
-local PAD, PAD_TOP, SECTION, TITLE_GAP, TITLE_H = 16, 12, 16, 6, 14
+-- The window holds the header alone (2026-12-09): the medallion, the title and its badge, "NPC · status" and the
+-- controls; its height is the header's, taller when the title takes two lines. The options have their own window
+-- (ui/options_frame.lua). One spacing scale, 4 / 8 / 12 / 16 (PAD around the content).
+local WIDTH = 400 -- 450 while the window also held the quest text, objectives and rewards
+local PAD, PAD_TOP = 16, 12
 local SECTION_TITLE_SIZE = 12
--- Quest text (option showText, 2026-10-07): small print, at most TEXT_MAX_LINES lines (ellipsis after).
--- The client has no italic font: a muted parchment colour sets it apart instead.
-local TEXT_MAX_LINES, TEXT_LINE_HEIGHT, TEXT_GAP, TEXT_SPACING = 14, 13, 12, 2
-local TEXT_COLOR = { 0.81, 0.78, 0.68 }
 local SOFT = { 0.88, 0.86, 0.80 } -- body text: off-white, softer than the title
 -- Quest part markers, as on the game's quest NPCs: "!" a quest to take, "?" a quest to turn in.
 local PART_MARK = { detail = "|cffffd200!|r ", complete = "|cffffd200?|r " }
@@ -39,17 +30,6 @@ local BADGE_SIZE, BADGE_FONT, BADGE_FONT_2 = 52, 13, 11 -- font size: one digit,
 -- the digits' missing descender). x right, y up; per number of digits. Unverified: T49.
 local BADGE_NUDGE = { [1] = { 2, -2 }, [2] = { 1, -2 } }
 local BADGE_DIR = H.MEDIA .. "difficulty\\"
--- Objectives (2026-10-10): the summary (SUMMARY_LINES at most), then one row per objective of the quest log, a
--- checkbox and a bar with the objective written inside, filled as far as its counter goes (no fill without a
--- counter), greyed and checked once done. The block is at least OBJECTIVES_MIN high (the former 5 text lines) and
--- grows with the rows. Spaced out and larger after the first in-game look (2026-10-10).
--- 2026-10-21: the block's least height is the summary's three lines (70 before: an empty band under short texts).
--- A row (fourth pass): a bullet, or a gold check once done, and the objective's text; under it a thin gold progress
--- line, only for an objective with a counter (before: the text inside a boxed bar, which read like an input field).
-local SUMMARY_LINES, LINE_HEIGHT, OBJECTIVES_MIN, SUMMARY_GAP = 3, 15, 45, 8
-local OBJECTIVE_ROWS, OBJ_ROW_HEIGHT, OBJ_ROW_GAP, BAR_HEIGHT, CHECK_SIZE = 5, 18, 4, 3, 12
-local BAR_COLOR, BAR_DONE_COLOR = { 0.85, 0.65, 0.15 }, { 0.32, 0.32, 0.32 }
-local PARTY_ROWS, PARTY_LINE, PARTY_GAP, PARTY_INDENT = 20, 15, 8, 14 -- the group's progress, under the objectives
 local HEADER_HEIGHT = 34
 -- (The money and level band at the window's bottom, 2026-10-13, was removed on 2026-11-05: asked by the player.)
 -- Window frame (2026-10-13): the game's frame, as the world map's (PortraitFrameTemplate: title bar, close button,
@@ -72,7 +52,6 @@ local MEDALLION, FACE = 72, 58 -- the ring, the face inside it
 local MODEL_IN = 42 -- the 3D model's square inside the ring (a model cannot be masked round)
 local HEAD_H, HEAD_H_2 = 72, 82 -- the header: one title line, two
 local FACE_MASK = "Interface\\CharacterFrame\\TempPortraitAlphaMask"
-local MAX_REWARD_ICONS, REWARD_SIZE, REWARD_STEP = 8, 24, 28
 local QUEST_ICON = "Interface\\GossipFrame\\AvailableQuestIcon"
 -- Lines of Elise (2026-10-11), in the list and, without her portrait, in place of the NPC model: a map for a zone
 -- introduction, a holy light for a level-up line (unverified on Forever: icons of the Classic client).
@@ -124,17 +103,6 @@ end
 local ROUND_SIZE, ROUND_GAP = 20, 6 -- 32 before the third pass, 22 before the medallion
 local function iconButton(parent, glyph, tooltip)
   return H.Style.RoundButton(parent, glyph, ROUND_SIZE, tooltip)
-end
-
-local function moneyString(copper)
-  if C_CurrencyInfo and C_CurrencyInfo.GetCoinTextureString then
-    local ok, s = pcall(C_CurrencyInfo.GetCoinTextureString, copper)
-    if ok and s then
-      return s
-    end
-  end
-  local g, s, c = math.floor(copper / 10000), math.floor(copper / 100) % 100, copper % 100
-  return string.format("%dg %ds %dc", g, s, c)
 end
 
 local function savePosition(f)
@@ -189,118 +157,6 @@ local function place(f)
   end
   H.Trace("frame: docked %s", side or "no")
   return true
-end
-
-local function rewardIcon(parent, i)
-  local b = CreateFrame("Button", nil, parent)
-  b:SetSize(REWARD_SIZE, REWARD_SIZE)
-  b:SetPoint("LEFT", parent, "LEFT", (i - 1) * REWARD_STEP, 0)
-  b.icon = b:CreateTexture(nil, "ARTWORK")
-  b.icon:SetAllPoints()
-  b.count = b:CreateFontString(nil, "OVERLAY", "NumberFontNormal")
-  b.count:SetPoint("BOTTOMRIGHT", -1, 1)
-  b:SetScript("OnEnter", function(self)
-    if not (GameTooltip and self.item) then
-      return
-    end
-    GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
-    if self.item.itemID and GameTooltip.SetItemByID then
-      GameTooltip:SetItemByID(self.item.itemID)
-    else
-      GameTooltip:SetText(self.item.name or "?")
-    end
-    if self.choice then
-      GameTooltip:AddLine(L.CHOICES, 0.6, 0.6, 0.6)
-    end
-    GameTooltip:Show()
-  end)
-  b:SetScript("OnLeave", function()
-    if GameTooltip then
-      GameTooltip:Hide()
-    end
-  end)
-  return b
-end
-
--- One objective: a bullet (a gold check once done), its text, and a thin progress line under it when it has a counter.
-local function objectiveRow(parent)
-  local row = CreateFrame("Frame", nil, parent)
-  row:SetHeight(OBJ_ROW_HEIGHT)
-  row.bullet = row:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall")
-  row.bullet:SetPoint("TOPLEFT", 2, -1)
-  row.bullet:SetText("•")
-  row.box = row:CreateTexture(nil, "ARTWORK") -- kept for the check's place; never drawn
-  row.box:SetSize(CHECK_SIZE, CHECK_SIZE)
-  row.box:SetPoint("TOPLEFT", -1, 1)
-  row.check = row:CreateTexture(nil, "OVERLAY")
-  row.check:SetAllPoints(row.box)
-  if not H.Style.SetAtlas(row.check, "checkmark-minimal") then
-    row.check:SetTexture("Interface\\Buttons\\UI-CheckBox-Check")
-  end
-  row.label = row:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
-  row.label:SetPoint("TOPLEFT", CHECK_SIZE + 2, 0)
-  row.label:SetPoint("RIGHT", row, "RIGHT", 0, 0)
-  row.label:SetJustifyH("LEFT")
-  row.label:SetWordWrap(false)
-  row.bar = CreateFrame("StatusBar", nil, row)
-  row.bar:SetPoint("BOTTOMLEFT", row, "BOTTOMLEFT", CHECK_SIZE + 2, 1)
-  row.bar:SetPoint("RIGHT", row, "RIGHT", 0, 0)
-  row.bar:SetHeight(BAR_HEIGHT)
-  row.bar:SetMinMaxValues(0, 1)
-  row.bar:SetStatusBarTexture("Interface\\TargetingFrame\\UI-StatusBar")
-  local bg = row.bar:CreateTexture(nil, "BACKGROUND")
-  bg:SetAllPoints()
-  bg:SetColorTexture(1, 1, 1, 0.08)
-  row:Hide()
-  return row
-end
-
-
--- One line of the group's progress: a member (the game's colour), or one of their objectives under them (a bullet, a
--- gold check once done). Without the line types, every line flush left, a check before the done ones.
-local function partyRow(parent)
-  local row = CreateFrame("Frame", nil, parent)
-  row:SetHeight(PARTY_LINE)
-  row.check = row:CreateTexture(nil, "OVERLAY")
-  row.check:SetSize(CHECK_SIZE - 2, CHECK_SIZE - 2)
-  if not H.Style.SetAtlas(row.check, "checkmark-minimal") then
-    row.check:SetTexture("Interface\\Buttons\\UI-CheckBox-Check")
-  end
-  row.bullet = row:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall")
-  row.bullet:SetPoint("TOPLEFT", PARTY_INDENT + 1, -1)
-  row.bullet:SetText("•")
-  row.label = row:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
-  row.label:SetJustifyH("LEFT")
-  row.label:SetWordWrap(false)
-  row:Hide()
-  return row
-end
-
-local function setPartyRow(row, line)
-  local indent = line.member == false and PARTY_INDENT or 0
-  row.check:ClearAllPoints()
-  row.check:SetPoint("TOPLEFT", indent - 1, 0)
-  row.check:SetShown(line.done)
-  row.bullet:SetShown(line.member == false and not line.done)
-  row.label:ClearAllPoints()
-  row.label:SetPoint("TOPLEFT", line.member and 0 or indent + CHECK_SIZE, 0)
-  row.label:SetPoint("RIGHT", row, "RIGHT", 0, 0)
-  row.label:SetText(line.text)
-  if line.done then
-    row.label:SetTextColor(0.6, 0.6, 0.6)
-  else
-    row.label:SetTextColor(line.r, line.g, line.b)
-  end
-  row:Show()
-end
-
--- What the group's lines say, to draw them again only when it changed.
-local function partySignature(lines)
-  local parts = {}
-  for i, line in ipairs(lines or {}) do
-    parts[i] = line.text .. (line.done and "+" or "-")
-  end
-  return table.concat(parts, "\n")
 end
 
 local function backdrop(f, templated, alpha)
@@ -368,16 +224,6 @@ local function animate(model)
   end
 end
 
--- Quest tab: model, title, giver, status, Play / Next / Stop, quest text, objectives, rewards.
--- A section title (2026-10-21): small, muted gold, the game's quest title face. No divider after it (asked after a look
--- in game: the friezes beside the titles were one ornament too many).
-local function sectionTitle(qp, text)
-  local fs = qp:CreateFontString(nil, "OVERLAY", "GameFontNormal")
-  fs:SetText(text)
-  H.Style.Header(fs, SECTION_TITLE_SIZE)
-  return fs
-end
-
 -- A texture masked round by the game's portrait mask, when the client can mask textures (true), else left square.
 local function maskRound(parent, tex)
   if not parent.CreateMaskTexture then
@@ -391,6 +237,7 @@ local function maskRound(parent, tex)
   end) == true
 end
 
+-- The quest tab: the header alone (2026-12-09), the medallion, the title and its badge, "NPC · status", the controls.
 local function buildQuestPanel(f, qp)
   local head = CreateFrame("Frame", nil, qp)
   head:SetPoint("TOPLEFT", qp, "TOPLEFT", PAD, -PAD_TOP)
@@ -479,48 +326,6 @@ local function buildQuestPanel(f, qp)
   f.status:SetJustifyH("LEFT")
   f.status:SetWordWrap(false)
 
-  -- quest text under the model; the objectives title follows it (setQuestText anchors it)
-  f.visual = head -- what the text, else the objectives, hang under
-  f.questText = qp:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
-  f.questText:SetPoint("TOPLEFT", head, "BOTTOMLEFT", 0, -TEXT_GAP)
-  f.questText:SetWidth(WIDTH - 2 * PAD)
-  f.questText:SetJustifyH("LEFT")
-  f.questText:SetJustifyV("TOP")
-  f.questText:SetTextColor(TEXT_COLOR[1], TEXT_COLOR[2], TEXT_COLOR[3])
-  pcall(f.questText.SetSpacing, f.questText, TEXT_SPACING)
-  pcall(f.questText.SetMaxLines, f.questText, TEXT_MAX_LINES)
-  f.questText:Hide()
-  f.textHeight = 0
-
-  local objHeader = sectionTitle(qp, L.OBJECTIVES)
-  objHeader:SetPoint("TOPLEFT", head, "BOTTOMLEFT", 0, -SECTION)
-  f.objHeader = objHeader
-  -- objectives block: summary, then one row per objective (setObjectives); the rewards follow it
-  f.objectivesArea = CreateFrame("Frame", nil, qp)
-  f.objectivesArea:SetPoint("TOPLEFT", objHeader, "BOTTOMLEFT", 0, -TITLE_GAP)
-  f.objectivesArea:SetSize(WIDTH - 2 * PAD, OBJECTIVES_MIN)
-  f.objectivesHeight = OBJECTIVES_MIN
-  f.objectives = f.objectivesArea:CreateFontString(nil, "OVERLAY", "GameFontHighlight")
-  f.objectives:SetPoint("TOPLEFT", 0, 0)
-  f.objectives:SetWidth(WIDTH - 2 * PAD)
-  f.objectives:SetJustifyH("LEFT")
-  f.objectives:SetJustifyV("TOP")
-  f.objectives:SetTextColor(SOFT[1], SOFT[2], SOFT[3])
-  pcall(f.objectives.SetMaxLines, f.objectives, SUMMARY_LINES) -- ellipsis on the last line
-  f.objectiveRows = {}
-  for i = 1, OBJECTIVE_ROWS do
-    f.objectiveRows[i] = objectiveRow(f.objectivesArea)
-  end
-  -- the group's progress (2026-11-05): a small title, then the game's lines (members, their objectives)
-  f.partyHeader = f.objectivesArea:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
-  f.partyHeader:SetText(L.PARTY_PROGRESS)
-  H.Style.Header(f.partyHeader, SECTION_TITLE_SIZE - 1)
-  f.partyHeader:Hide()
-  f.partyRows = {}
-  for i = 1, PARTY_ROWS do
-    f.partyRows[i] = partyRow(f.objectivesArea)
-  end
-
   -- Play / Next / Stop, small, under "NPC · status"; the list toggle joins them (buildListToggle)
   local play = iconButton(f.head, "play", L.TOOLTIP_PLAY_FROM_START)
   play:SetPoint("TOPLEFT", f.giver, "BOTTOMLEFT", 2, -7)
@@ -542,31 +347,6 @@ local function buildQuestPanel(f, qp)
     H.Player.Stop()
   end)
   f.playButton, f.nextButton, f.stopButton = play, nextButton, stop
-
-  -- rewards right under the objectives: money and experience on the title's line, at its right end (fourth pass), the
-  -- items' icons under it only when there are some
-  local rewardHeader = sectionTitle(qp, L.REWARDS)
-  rewardHeader:SetPoint("TOPLEFT", f.objectivesArea, "BOTTOMLEFT", 0, -SECTION)
-  f.rewardHeader = rewardHeader
-  local line = CreateFrame("Frame", nil, qp)
-  line:SetPoint("TOPLEFT", rewardHeader, "TOPLEFT", 0, 0)
-  line:SetPoint("BOTTOMRIGHT", rewardHeader, "BOTTOMRIGHT", 0, 0)
-  line:SetPoint("RIGHT", qp, "RIGHT", -PAD, 0)
-  f.rewardLine = line
-  f.rewardText = line:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
-  f.rewardText:SetPoint("RIGHT", line, "RIGHT", 0, 0)
-  f.rewardText:SetJustifyH("RIGHT")
-  f.rewardText:SetTextColor(SOFT[1], SOFT[2], SOFT[3])
-  local rewards = CreateFrame("Frame", nil, qp)
-  rewards:SetHeight(REWARD_SIZE)
-  rewards:SetPoint("TOPLEFT", rewardHeader, "BOTTOMLEFT", 0, -TITLE_GAP)
-  rewards:SetPoint("RIGHT", qp, "RIGHT", -PAD, 0)
-  rewards:Hide()
-  f.rewards = rewards
-  f.rewardIcons = {}
-  for i = 1, MAX_REWARD_ICONS do
-    f.rewardIcons[i] = rewardIcon(rewards, i)
-  end
 end
 
 -- Play list panel (history, current, queue) ------------------------------------------
@@ -692,20 +472,15 @@ local function buildListPanel(f)
   f.listPanel = panel
 end
 
--- The quest tab's height, estimated: portrait, text, objectives, rewards (title, then the icons' row with items).
+-- The quest tab's height: the header alone (2026-12-09), with its margins.
 local function questHeight()
-  local h = PAD_TOP + frame.headHeight + (frame.textHeight > 0 and frame.textHeight + TEXT_GAP or 0)
-    + SECTION + TITLE_H + TITLE_GAP + frame.objectivesHeight + PAD_TOP
-  if frame.rewardHeader:IsShown() then
-    h = h + SECTION + TITLE_H + ((rawget(frame, "rewardItems") or 0) > 0 and TITLE_GAP + REWARD_SIZE or 0)
-  end
-  return h
+  return PAD_TOP + frame.headHeight + PAD_TOP
 end
 
 -- (2026-10-21: the quest tab is the window's only tab)
 local function tabHeight()
   -- the quest panel starts under the title bar (HEADER_HEIGHT, forgotten by the third pass: 34 pixels short)
-  return frame.headerExtra + HEADER_HEIGHT + (rawget(frame, "questFit") or questHeight())
+  return frame.headerExtra + HEADER_HEIGHT + questHeight()
 end
 
 -- Sizes the window for its tab and the list (rows: the list rows shown, nil when hidden). The top-left corner stays in
@@ -895,26 +670,6 @@ end
 
 -- Window -----------------------------------------------------------------------------
 
--- Once the client has laid the quest tab out, its height is measured from the window's top to the last block's bottom
--- (rewards' icons, else the rewards' title, else the objectives), plus the bottom margin: font metrics of the client
--- differ from the estimate (2026-10-21: the rewards ran over the footer). Without geometry (tests), the estimate stays.
-local function fitQuestTab()
-  if not (frame and frame.tab == "quest" and frame:IsShown()) then
-    return
-  end
-  local last = (frame.rewards:IsShown() and frame.rewards) or (frame.rewardHeader:IsShown() and frame.rewardLine)
-    or frame.objectivesArea
-  local top, bottom = frame.questPanel:GetTop(), last:GetBottom()
-  if not (top and bottom) then
-    return
-  end
-  local measured = math.ceil(top - bottom) + PAD_TOP
-  if math.abs(measured - (rawget(frame, "questFit") or questHeight())) > 1 then
-    frame.questFit = measured
-    PlayerFrame.UpdateList()
-  end
-end
-
 function PlayerFrame.SelectTab(name)
   if not frame then
     return
@@ -924,11 +679,7 @@ function PlayerFrame.SelectTab(name)
     return
   end
   frame.tab = name
-  frame.questFit = nil -- the content may have changed: estimate, then measure (fitQuestTab)
   PlayerFrame.UpdateList() -- sizes the window for this tab
-  if name == "quest" then
-    C_Timer.After(0, fitQuestTab)
-  end
 
   frame.questPanel:SetShown(name == "quest")
   if H.SideTabs then -- a side tab may be lit by the tab shown
@@ -1258,30 +1009,6 @@ end
 -- What the options window uses (2026-10-15): the same frame, buttons and title as this window.
 PlayerFrame.Kit = { create = create, button = button, backdrop = backdrop, dressPortrait = dressPortrait }
 
--- Settings changed from the options window: the quest text (showText), the model framing (modelZoom).
-function PlayerFrame.RefreshQuestText()
-  if frame then
-    PlayerFrame.SetQuestText(frame.shownText)
-  end
-end
-
--- The compact window (2026-10-21, /fs compact): without the quest's description, the one optional block (asked: the
--- header, the objectives and the rewards always stay). It is the setting showText, turned off.
-function PlayerFrame.SetCompact(on)
-  ForeverSpeechDB.showText = not on
-  PlayerFrame.RefreshQuestText()
-end
-
--- A first version (2026-10-21) had its own setting, compact, also hiding the rewards: its choice becomes showText.
-H.OnInit(function()
-  if ForeverSpeechDB.compact ~= nil then
-    if ForeverSpeechDB.compact then
-      ForeverSpeechDB.showText = false
-    end
-    ForeverSpeechDB.compact = nil
-  end
-end)
-
 -- Docks the window to FlareUI's tracker, or frees it (setting dockFlare, FlareUI's redraws); docked, the window is
 -- never shorter than the tracker.
 function PlayerFrame.Redock()
@@ -1534,43 +1261,6 @@ local function setTalking(on)
   end
 end
 
-local function setRewards(rewards)
-  local i = 0
-  local function add(item, choice)
-    i = i + 1
-    local b = frame.rewardIcons[i]
-    if not b then
-      return
-    end
-    b.item, b.choice = item, choice
-    b.icon:SetTexture(item.texture)
-    b.icon:SetDesaturated(choice and true or false)
-    H.Style.ItemBorder(b, item.quality) -- the game's icon frame in the item's quality colour (2026-10-21)
-    b.count:SetText((item.count and item.count > 1) and item.count or "")
-    b:Show()
-  end
-  for _, item in ipairs(rewards.items or {}) do
-    add(item, false)
-  end
-  for _, item in ipairs(rewards.choices or {}) do
-    add(item, true)
-  end
-  for j = i + 1, MAX_REWARD_ICONS do
-    frame.rewardIcons[j]:Hide()
-  end
-  local parts = {}
-  if rewards.money and rewards.money > 0 then
-    parts[#parts + 1] = moneyString(rewards.money)
-  end
-  if rewards.xp and rewards.xp > 0 then
-    parts[#parts + 1] = string.format(L.XP, rewards.xp)
-  end
-  local text = table.concat(parts, "   ")
-  frame.rewardText:SetText(text)
-  frame.rewards:SetShown(i > 0 and frame.rewardHeader:IsShown())
-  frame.rewardItems = frame.rewardHeader:IsShown() and i or 0
-end
-
 function PlayerFrame.Refresh()
   if not frame then
     return
@@ -1606,158 +1296,6 @@ function PlayerFrame.Refresh()
   frame.stopButton:SetActive(Player.IsBusy())
   frame.nextButton:SetActive(queued > 0)
   setTalking(playing)
-end
-
--- Height of the shown quest text: the client's measure, else an estimate (about 70 characters a line).
-local function textHeight(fs, text)
-  local ok, height = pcall(fs.GetStringHeight, fs)
-  height = ok and tonumber(height)
-  if height and height > 0 then
-    return math.min(height, TEXT_MAX_LINES * TEXT_LINE_HEIGHT)
-  end
-  local lines = 0
-  for paragraph in (text .. "\n"):gmatch("(.-)\n") do
-    lines = lines + math.max(1, math.ceil(#paragraph / 70))
-  end
-  return math.min(lines, TEXT_MAX_LINES) * TEXT_LINE_HEIGHT
-end
-
--- Shows the quest text (option showText) between the model and the objectives, and resizes the quest
--- tab to fit it. The text is the game's own (D1): the capture or the quest log, never the data files.
-function PlayerFrame.SetQuestText(text)
-  if not frame then
-    return
-  end
-  frame.shownText = text
-  local fs, header = frame.questText, frame.objHeader
-  header:ClearAllPoints()
-  if ForeverSpeechDB.showText and text and text ~= "" then
-    fs:SetText(text)
-    fs:Show()
-    frame.textHeight = textHeight(fs, text)
-    header:SetPoint("TOPLEFT", fs, "BOTTOMLEFT", 0, -SECTION)
-  else
-    fs:SetText("")
-    fs:Hide()
-    frame.textHeight = 0
-    header:SetPoint("TOPLEFT", frame.visual, "BOTTOMLEFT", 0, -SECTION)
-  end
-  if frame.tab == "quest" then
-    PlayerFrame.SelectTab("quest") -- new height, top-left corner kept
-  end
-end
-
-function PlayerFrame.QuestText()
-  return frame and frame.questText:IsShown() and frame.questText:GetText() or nil
-end
-
--- Height of the objective summary: the client's measure, else an estimate (about 60 characters a line).
-local function summaryHeight(fs, text)
-  if not text or text == "" then
-    return 0
-  end
-  local ok, height = pcall(fs.GetStringHeight, fs)
-  height = ok and tonumber(height)
-  if height and height > 0 then
-    return math.min(height, SUMMARY_LINES * LINE_HEIGHT)
-  end
-  return math.min(math.max(1, math.ceil(#text / 60)), SUMMARY_LINES) * LINE_HEIGHT
-end
-
-local function setRow(row, line)
-  local done = line.finished
-  local color = done and BAR_DONE_COLOR or BAR_COLOR
-  row.bar:SetValue(done and 1 or line.share or 0)
-  row.bar:SetStatusBarColor(color[1], color[2], color[3])
-  row.bar:SetShown(line.share ~= nil and not done) -- a line only for a counter still running
-  row.label:SetText(line.text)
-  if done then
-    row.label:SetTextColor(0.6, 0.6, 0.6)
-  else
-    row.label:SetTextColor(SOFT[1], SOFT[2], SOFT[3])
-  end
-  row.check:SetShown(done)
-  row.bullet:SetShown(not done)
-  row:Show()
-end
-
--- Objective summary (capture or quest log), then one row per live objective of the quest log: checkbox and progress
--- bar with the objective inside, greyed and checked once done. The window grows when the rows need it.
-local function setObjectives(summary, questID)
-  local lines = H.QuestData.Progress(questID) or {}
-  if (not summary or summary == "") and #lines == 0 then
-    summary = L.NO_TEXT
-  end
-  frame.objectives:SetText(summary or "")
-  local top = summaryHeight(frame.objectives, summary)
-  top = top > 0 and top + SUMMARY_GAP or 0
-  local shown = 0
-  for i, row in ipairs(frame.objectiveRows) do
-    row:ClearAllPoints()
-    if lines[i] then
-      row:SetPoint("TOPLEFT", frame.objectivesArea, "TOPLEFT", 0, -(top + (i - 1) * (OBJ_ROW_HEIGHT + OBJ_ROW_GAP)))
-      row:SetPoint("RIGHT", frame.objectivesArea, "RIGHT", 0, 0)
-      setRow(row, lines[i])
-      shown = i
-    else
-      row:Hide()
-    end
-  end
-  -- the group's progress under the objectives, while grouped
-  local partyTop = top + shown * (OBJ_ROW_HEIGHT + OBJ_ROW_GAP)
-  local party = H.QuestData.PartyProgress(questID)
-  frame.partySig = partySignature(party)
-  local partyHeight = 0
-  frame.partyHeader:ClearAllPoints()
-  if party then
-    frame.partyHeader:SetPoint("TOPLEFT", frame.objectivesArea, "TOPLEFT", 0, -(partyTop + PARTY_GAP))
-    frame.partyHeader:Show()
-    partyHeight = PARTY_GAP + PARTY_LINE
-  else
-    frame.partyHeader:Hide()
-  end
-  for i, row in ipairs(frame.partyRows) do
-    row:ClearAllPoints()
-    local line = party and party[i]
-    if line then
-      row:SetPoint("TOPLEFT", frame.objectivesArea, "TOPLEFT", 0, -(partyTop + partyHeight))
-      row:SetPoint("RIGHT", frame.objectivesArea, "RIGHT", 0, 0)
-      setPartyRow(row, line)
-      partyHeight = partyHeight + PARTY_LINE
-    else
-      row:Hide()
-    end
-  end
-  local height = math.max(OBJECTIVES_MIN, partyTop + partyHeight)
-  frame.objectivesArea:SetHeight(height)
-  if height ~= frame.objectivesHeight then
-    frame.objectivesHeight = height
-    if frame.tab == "quest" then
-      PlayerFrame.SelectTab("quest") -- new height, top-left corner kept
-    end
-  end
-end
-
--- The group's lines shown, for tests and debugging: { {text, done}, ... }.
-function PlayerFrame.PartyRows()
-  local rows = {}
-  for _, row in ipairs(frame and frame.partyRows or {}) do
-    if row:IsShown() then
-      rows[#rows + 1] = { text = row.label:GetText(), done = row.check:IsShown() }
-    end
-  end
-  return rows
-end
-
--- Objective rows shown, for tests and debugging: { {text, share, done}, ... }.
-function PlayerFrame.ObjectiveRows()
-  local rows = {}
-  for _, row in ipairs(frame and frame.objectiveRows or {}) do
-    if row:IsShown() then
-      rows[#rows + 1] = { text = row.label:GetText(), share = row.bar:GetValue(), done = row.check:IsShown() }
-    end
-  end
-  return rows
 end
 
 -- The quest title with its level (2026-10-14): its badge (2026-10-18), else as the game writes it in the objective
@@ -1848,26 +1386,14 @@ end)
 -- Puts a quest part in the quest tab, without opening the window nor changing its tab.
 local function fill(questID, part)
   local data = H.QuestData.Get(questID, part) or { questID = questID, rewards = {} }
-  H.Trace("frame: show quest=%s part=%s source=%s npc=%s descLen=%s", questID, part, data.source, data.npcID,
-    data.description and #data.description)
+  H.Trace("frame: show quest=%s part=%s source=%s npc=%s", questID, part, data.source, data.npcID)
   frame.questID, frame.part, frame.line, frame.lineID = questID, part, false, nil
   frame.icon:SetTexture(QUEST_ICON)
-  frame.objHeader:SetText(L.OBJECTIVES)
-  frame.rewardHeader:Show()
-  frame.rewardLine:Show()
   frame.questTitle = data.title or false -- false, not nil: see PlayerFrame.Line
   setTitle()
   frame.giver:SetText(data.giverName or "")
   frame.dot:SetShown((data.giverName or "") ~= "")
-  frame.objectiveSummary = data.objectives
-  setObjectives(data.objectives, questID)
-  for i, line in ipairs(H.QuestData.Progress(questID) or {}) do
-    H.Trace("frame: objective %s quest=%s type=%s have=%s need=%s finished=%s share=%s text=%s", i, questID,
-      line.type, line.have, line.need, line.finished, line.share, line.text)
-  end
   setVisual(data)
-  setRewards(data.rewards or {})
-  PlayerFrame.SetQuestText(part == "complete" and H.QuestData.Text(questID, "complete") or data.description)
 end
 
 -- Shows the window on the quest tab with the given quest part ("detail" by default; "complete": the
@@ -1887,12 +1413,7 @@ function PlayerFrame.ShowQuest(questID, part)
 end
 
 -- Puts a line of Elise in the quest tab (2026-10-11): its name (the zone, the level), Elise, its icon in place of a
--- model, her text (option showText); no objectives, no rewards.
-local SUMMARY = { zone = "ZONE_SUMMARY", level = "LEVEL_SUMMARY",
-  book = "BOOK_SUMMARY", gossip = "GOSSIP_SUMMARY" }
-local HEADER = { zone = "EXPLORATION", level = "LEVEL_HEADER", book = "BOOK_HEADER",
-  gossip = "GOSSIP_HEADER" }
-
+-- model (her text was shown under it until 2026-12-09).
 local function fillLine(kind, id)
   local entry = H.Index.Line(kind, id) or {}
   H.Trace("frame: show line=%s %s name=%s", kind, id, entry.name)
@@ -1904,9 +1425,6 @@ local function fillLine(kind, id)
   local speaker = H.Index.NPC(speakerID)
   frame.giver:SetText(speaker and speaker.name or "Elise")
   frame.dot:Show()
-  frame.objHeader:SetText(L[HEADER[kind]])
-  frame.objectiveSummary = L[SUMMARY[kind]]
-  setObjectives(frame.objectiveSummary, nil)
   frame.talking = false
   frame.model:Hide()
   frame.icon:Hide()
@@ -1917,10 +1435,6 @@ local function fillLine(kind, id)
   elseif not showPortrait(speakerID) then
     frame.icon:Show()
   end
-  setRewards({})
-  frame.rewardHeader:Hide()
-  frame.rewardLine:Hide()
-  PlayerFrame.SetQuestText(entry.text)
 end
 
 function PlayerFrame.ShowLine(kind, id)
@@ -2011,9 +1525,10 @@ function PlayerFrame.Open(tab)
     frame = frame or build()
     setBadge(nil)
     frame.title:SetText(L.NO_QUEST_TITLE)
-    frame.objectiveSummary = nil
-    frame.objectives:SetText(L.NO_QUEST)
-    PlayerFrame.SetQuestText(nil)
+    fitHead()
+    frame.giver:SetText("")
+    frame.dot:Hide()
+    frame.status:SetText("")
     frame.icon:Show()
     frame.model:Hide()
     frame.portrait:Hide()
@@ -2081,35 +1596,6 @@ H.Player.OnChange(function(event, info)
   end
 end)
 
--- Objective progress follows the quest log while the window shows a quest.
-H.TryRegisterEvent("QUEST_LOG_UPDATE", function()
-  if frame and frame:IsShown() and frame.questID then
-    setObjectives(frame.objectiveSummary, frame.questID)
-  end
-end)
-
--- The group's progress (2026-11-05): read again when a member's quest log or the group changes, and once a second (the
--- events are unverified on Forever); drawn again only when it changed.
-local function refreshParty()
-  local questID = frame and frame:IsShown() and rawget(frame, "questID")
-  if questID then
-    if partySignature(H.QuestData.PartyProgress(questID)) ~= (rawget(frame, "partySig") or "") then
-      setObjectives(rawget(frame, "objectiveSummary"), questID)
-    end
-  end
-end
-for _, event in ipairs({ "UNIT_QUEST_LOG_CHANGED", "GROUP_ROSTER_UPDATE" }) do
-  H.TryRegisterEvent(event, refreshParty)
-end
-local partyPoll, partyElapsed = CreateFrame("Frame"), 0
-partyPoll:SetScript("OnUpdate", function(_, elapsed)
-  partyElapsed = partyElapsed + elapsed
-  if partyElapsed >= 1 then
-    partyElapsed = 0
-    refreshParty()
-  end
-end)
-
 -- Logbook: a change of the followed quest moves the window to it (only a change: a quest picked by hand
 -- stays). SUPER_TRACKING_CHANGED is unverified on Forever (2026-10-10); the quest log and watch list events
 -- catch the change anyway.
@@ -2137,12 +1623,6 @@ H.RegisterCommand("show", function(arg)
     PlayerFrame.Open()
   end
 end, "show [questID] - open the main window")
-
-H.RegisterCommand("compact", function(arg)
-  local on = arg == "on" or (arg ~= "off" and ForeverSpeechDB.showText ~= false)
-  PlayerFrame.SetCompact(on)
-  H.Print(on and L.COMPACT_ON or L.COMPACT_OFF)
-end, "compact [on|off] - the window without the quest's description")
 
 H.RegisterCommand("zoom", function(arg)
   local value = tonumber(arg)

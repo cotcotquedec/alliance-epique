@@ -24,16 +24,14 @@ Les quêtes prennent vie : chaque texte est lu à voix haute, en français, par 
     du lieu, avec une peinture de la zone.
   - Elle a un mot à chaque niveau gagné : une seule histoire, du niveau 2 au niveau 60.
   - Elle lit les livres, les lettres et les plaques du monde (945 pages).
-- **La fenêtre de lecture** : le PNJ en médaillon, le titre et la difficulté de la quête, ses objectifs suivis en
-  direct, ses récompenses, une liste de lecture ; un bouton ▶ dans le suivi des objectifs et dans le journal pour
-  réécouter une quête.
+- **La fenêtre de lecture** : le PNJ en médaillon, le titre et la difficulté de la quête, les boutons de lecture et
+  une liste de lecture ; un bouton ▶ dans le suivi des objectifs (celui du jeu, de FlareUI ou de Queston Forever) et
+  dans le journal pour réécouter une quête.
 - **Le confort, sans bouleverser le jeu** :
   - le son du jeu baisse pendant une lecture, et les voix d'origine des PNJ à quête se taisent ;
-  - les quêtes triées par niveau, et celles dont tu es dans la zone en doré ;
   - l'annonce au groupe des quêtes terminées ;
   - une roue d'émotes : maintenir une touche, viser, relâcher ;
-  - le sac à dos d'un seul tenant, déplaçable, une ligne par sac, avec des onglets pour la pêche, les métiers et le
-    désenchantement ;
+  - des onglets pour la pêche, les métiers et le désenchantement, à côté de la mini-carte ;
   - le silence en champ de bataille et en arène.
 
 Tout se règle ou se coupe dans Échap > Options > AddOns > Alliance Épique, ou avec `/fs options`. Une quête sans

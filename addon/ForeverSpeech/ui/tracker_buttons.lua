@@ -12,44 +12,6 @@ local SIZE = 14
 local TRACKERS = { "QuestObjectiveTracker", "CampaignQuestObjectiveTracker" }
 
 local lastRequestedID
-local blocks = setmetatable({}, { __mode = "k" }) -- every decorated block (recycled: its quest changes)
-
--- The quest area highlight (core/quest_area.lua): a gold wash over the whole block (title and objectives), a dark
--- gold line down its right edge. T34 (2026-10-18): a bar on the title alone was too faint on the tracker; the line
--- moved from the left to the right and the arrow went, on request.
-local GOLD = { 1, 0.82, 0 }
-local DARK_GOLD = { 0.8, 0.55, 0 }
-
-local function highlight(block)
-  local mark = rawget(block, "ForeverSpeechArea")
-  local on = H.QuestArea.Inside(rawget(block, "ForeverSpeechQuest"))
-  if not mark then
-    if not on then
-      return
-    end
-    local header = rawget(block, "HeaderButton") or block
-    mark = {}
-    mark.wash = block:CreateTexture(nil, "BACKGROUND")
-    mark.wash:SetColorTexture(GOLD[1], GOLD[2], GOLD[3], 0.18)
-    mark.wash:SetPoint("TOPLEFT", header, "TOPLEFT", -4, 2)
-    mark.wash:SetPoint("BOTTOMRIGHT", block, "BOTTOMRIGHT", 0, -2)
-    mark.bar = block:CreateTexture(nil, "ARTWORK")
-    mark.bar:SetTexture("Interface\\QuestFrame\\UI-QuestTitleHighlight")
-    mark.bar:SetBlendMode("ADD")
-    mark.bar:SetVertexColor(GOLD[1], GOLD[2], GOLD[3])
-    mark.bar:SetPoint("TOPLEFT", header, "TOPLEFT", -4, 2)
-    mark.bar:SetPoint("BOTTOMRIGHT", header, "BOTTOMRIGHT", 0, -2)
-    mark.edge = block:CreateTexture(nil, "OVERLAY")
-    mark.edge:SetColorTexture(DARK_GOLD[1], DARK_GOLD[2], DARK_GOLD[3], 1)
-    mark.edge:SetWidth(3)
-    mark.edge:SetPoint("TOPLEFT", mark.wash, "TOPRIGHT", 0, 0)
-    mark.edge:SetPoint("BOTTOMLEFT", mark.wash, "BOTTOMRIGHT", 0, 0)
-    block.ForeverSpeechArea = mark
-  end
-  for _, part in pairs(mark) do
-    part:SetShown(on)
-  end
-end
 
 local function decorate(block)
   local blockID = rawget(block, "id")
@@ -70,16 +32,8 @@ local function decorate(block)
     b:Hide()
   end
   block.ForeverSpeechQuest = questID
-  blocks[block] = true
-  highlight(block)
 end
 Tracker.Decorate = decorate
-
-H.QuestArea.OnChange(function()
-  for block in pairs(blocks) do
-    highlight(block)
-  end
-end)
 
 local function installOn(tracker)
   hooksecurefunc(tracker, "GetBlock", function(_, id)
@@ -115,15 +69,12 @@ end
 -- FlareUI (2026-11-05; MIT, its code read for the names of its frames, nothing copied): its quest tracker
 -- replaces the game's (parked out of sight) with its own window, FlareUI_ObjectiveTracker, redrawn by
 -- FlareUI.ObjectiveTracker:Render. After each redraw the addon decorates it as it does the game's: a play/stop
--- button on each quest's title, the gold wash of the quests whose area the player stands in, a click on a quest
--- shows it in the window. Its lines are pooled buttons in the scroll frame's child, each holding the quest's ID
--- (questID; a zone heading: zone; a recipe: recipeID) and its offset (ftY); a quest's lines follow each other, its
--- title first. FlareUI sorts its tracker itself (its own option, « Par niveau »): the addon leaves the watch list
--- alone while it runs (ui/quest_sort.lua). The followed quest (the window's logbook) is its first quest shown. Its
--- names are indexed in _G: a third-party addon, not the client's, never listed by the game check.
+-- button on each quest's title, a click on a quest shows it in the window. Its lines are pooled buttons in the scroll
+-- frame's child, each holding the quest's ID (questID; a zone heading: zone; a recipe: recipeID) and its offset (ftY);
+-- a quest's lines follow each other, its title first. The followed quest (the window's logbook) is its first quest
+-- shown. Its names are indexed in _G: a third-party addon, not the client's, never listed by the game check.
 -- Unverified on Forever: all of it (T63).
-local FLARE_PAD = 10 -- the wash reaches into the frame's side margins, as FlareUI's own hover band
-local flare = { lines = setmetatable({}, { __mode = "k" }), marks = {}, first = nil, lit = {}, summary = nil }
+local flare = { lines = setmetatable({}, { __mode = "k" }), first = nil, summary = nil }
 
 local function flareTracker()
   local addon = _G["FlareUI"]
@@ -187,31 +138,6 @@ local function flareGroups(lines)
   return groups
 end
 
-local function flareMark(content, i)
-  local mark = flare.marks[i]
-  if mark and mark.content == content then
-    return mark
-  end
-  mark = { content = content }
-  mark.wash = content:CreateTexture(nil, "BACKGROUND")
-  mark.wash:SetColorTexture(GOLD[1], GOLD[2], GOLD[3], 0.18)
-  mark.bar = content:CreateTexture(nil, "BORDER")
-  mark.bar:SetTexture("Interface\\QuestFrame\\UI-QuestTitleHighlight")
-  mark.bar:SetBlendMode("ADD")
-  mark.bar:SetVertexColor(GOLD[1], GOLD[2], GOLD[3])
-  mark.edge = content:CreateTexture(nil, "ARTWORK")
-  mark.edge:SetColorTexture(DARK_GOLD[1], DARK_GOLD[2], DARK_GOLD[3], 1)
-  mark.edge:SetWidth(3)
-  flare.marks[i] = mark
-  return mark
-end
-
-local function showMark(mark, on)
-  for _, part in ipairs({ mark.wash, mark.bar, mark.edge }) do
-    part:SetShown(on)
-  end
-end
-
 -- A click on a quest's line (left, without Shift or Ctrl: FlareUI opens it in the quest log) shows it in the window.
 local function hookClick(line)
   if flare.lines[line] then
@@ -227,7 +153,7 @@ local function hookClick(line)
 end
 
 local function flareDecorate()
-  local lines, content = flareLines()
+  local lines = flareLines()
   local groups = flareGroups(lines)
   local titles = {}
   for _, g in ipairs(groups) do
@@ -254,32 +180,8 @@ local function flareDecorate()
       b:SetQuest(nil)
     end
   end
-  local lit = {}
-  if content then
-    for _, g in ipairs(groups) do
-      if H.QuestArea.Inside(g.questID) then
-        local mark = flareMark(content, #lit + 1)
-        mark.wash:ClearAllPoints()
-        mark.wash:SetPoint("TOPLEFT", g.first, "TOPLEFT", -FLARE_PAD, 2)
-        mark.wash:SetPoint("BOTTOMRIGHT", g.last, "BOTTOMRIGHT", FLARE_PAD, -2)
-        mark.bar:ClearAllPoints()
-        mark.bar:SetPoint("TOPLEFT", g.first, "TOPLEFT", -FLARE_PAD, 2)
-        mark.bar:SetPoint("BOTTOMRIGHT", g.first, "BOTTOMRIGHT", FLARE_PAD, -2)
-        mark.edge:ClearAllPoints()
-        mark.edge:SetPoint("TOPLEFT", mark.wash, "TOPRIGHT", 0, 0)
-        mark.edge:SetPoint("BOTTOMLEFT", mark.wash, "BOTTOMRIGHT", 0, 0)
-        showMark(mark, true)
-        lit[#lit + 1] = g.questID
-      end
-    end
-  end
-  for i = #lit + 1, #flare.marks do
-    showMark(flare.marks[i], false)
-  end
-  flare.lit = lit
   local first = groups[1] and groups[1].questID or nil
-  local summary = string.format("%d quest(s), first=%s, in area=%s", #groups, tostring(first),
-    #lit > 0 and table.concat(lit, ",") or "none")
+  local summary = string.format("%d quest(s), first=%s", #groups, tostring(first))
   if summary ~= flare.summary then -- once per change: FlareUI redraws often
     flare.summary = summary
     H.Trace("tracker: FlareUI %s", summary)
@@ -327,21 +229,79 @@ function Tracker.FirstShown()
   return Tracker.FlareUI() and flare.first or nil
 end
 
--- The quests FlareUI's tracker shows in gold (tests, /fs area).
-function Tracker.FlareHighlighted()
-  return flare.lit
-end
-
-H.QuestArea.OnChange(function()
-  if Tracker.FlareUI() then
-    afterFlareRender()
-  end
-end)
-
 H.WhenAvailable(function()
   local tracker = flareTracker()
   return tracker ~= nil and type(tracker.Render) == "function"
 end, function()
   hooksecurefunc(flareTracker(), "Render", afterFlareRender)
   H.Trace("tracker: installed on FlareUI")
+end)
+
+-- Queston Forever (2026-12-09, asked by the player: its tracker replaces the game's). Its public add-on API
+-- (QuestonForever.API, version 1, documented at the top of its RowSlots.lua; its code is all rights reserved, only
+-- that documentation and its names are used): a registered decorator gets a small frame, its slot, on every quest row
+-- of its tracker, with room kept so the title never runs under it; Queston places, sizes and hides the slot. The play /
+-- stop button sits in the slot: OnAttach gives the row's quest, OnDetach takes it back (rows are pooled). The slot is
+-- not secure and the button is not either (a protected frame there would turn the decorator off). Its names are
+-- indexed in _G: a third-party addon, never listed by the game check. Unverified on Forever: T73.
+local QUESTON_OWNER = "ForeverSpeech"
+local queston = { slots = setmetatable({}, { __mode = "k" }), registered = false }
+
+local function questonAPI()
+  local addon = _G["QuestonForever"]
+  local api = type(addon) == "table" and rawget(addon, "API")
+  return type(api) == "table" and (tonumber(rawget(api, "version")) or 0) >= 1
+    and type(api.RegisterRowDecorator) == "function" and api or nil
+end
+
+-- The slot's button, made on its first quest.
+local function questonButton(slot)
+  local b = rawget(slot, "ForeverSpeechToggle")
+  if not b then
+    b = H.PlayerFrame.MakeToggleButton(slot, SIZE)
+    b:SetPoint("CENTER", slot, "CENTER", 0, 0)
+    slot.ForeverSpeechToggle = b
+  end
+  queston.slots[slot] = true
+  return b
+end
+
+local QUESTON_SPEC = {
+  width = SIZE, height = SIZE,
+  OnAttach = function(slot, questID)
+    questonButton(slot):SetQuest(tonumber(questID))
+  end,
+  OnDetach = function(slot)
+    local b = rawget(slot, "ForeverSpeechToggle")
+    if b then
+      b:SetQuest(nil)
+    end
+  end,
+}
+
+-- True once the play buttons are on Queston's rows.
+function Tracker.Queston()
+  return queston.registered
+end
+
+-- The quests Queston's rows show with a play button (tests and debugging).
+function Tracker.QuestonQuests()
+  local quests = {}
+  for slot in pairs(queston.slots) do
+    local b = rawget(slot, "ForeverSpeechToggle")
+    if b and b.questID then
+      quests[#quests + 1] = b.questID
+    end
+  end
+  table.sort(quests)
+  return quests
+end
+
+H.WhenAvailable(function()
+  return questonAPI() ~= nil
+end, function()
+  local api = questonAPI()
+  local ok, result, why = pcall(api.RegisterRowDecorator, api, QUESTON_OWNER, QUESTON_SPEC) -- true, or false and why
+  queston.registered = ok and result == true
+  H.Trace("tracker: Queston decorator registered=%s %s", queston.registered, tostring(ok and why or result))
 end)

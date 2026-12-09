@@ -52,12 +52,11 @@ describe("level-up lines", function()
     assert.equals(0, #wow.sounds)
   end)
 
-  it("shows the level in the window and the list, with its icon and her text", function()
+  it("shows the level in the window and the list, with its icon", function()
     wow.fire("PLAYER_LEVEL_UP", 12)
     wow.advance(2)
     local PlayerFrame = ForeverSpeech.PlayerFrame
     assert.same({ "level", 12 }, { PlayerFrame.Line() })
-    assert.equals("Je m'appelle Elise.", PlayerFrame.QuestText())
     local kind, texture = PlayerFrame.Visual()
     assert.equals("portrait", kind) -- her portrait in the window, the line's icon in the list
     assert.matches("media\\elise$", texture)

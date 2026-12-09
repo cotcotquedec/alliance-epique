@@ -2,7 +2,7 @@
 local H = ForeverSpeech
 
 -- Bumped when a saved setting must be reset once (see migrate).
-local SETTINGS_VERSION = 5
+local SETTINGS_VERSION = 6
 
 local DB_DEFAULTS = {
   enabled = true, -- audio on; off: nothing plays and the game UI gets no button (captures go on)
@@ -18,7 +18,6 @@ local DB_DEFAULTS = {
   zoneIntros = true, -- Elise introduces each zone the first time the character sets foot in it (core/zones.lua)
   gap = 2, -- seconds of silence between two quests of the play list
   showList = true, -- play list panel next to the main window
-  showText = true, -- quest text on the quest tab (in-game text only: capture or quest log)
   talkAnim = true, -- the medallion's ring glows while the speaker's line plays (ui/player_frame.lua, 2026-11-08)
   dockFlare = true, -- the window docked to FlareUI's quest tracker while it runs (ui/player_frame.lua, 2026-11-05)
   windowShown = false, -- the window was open at the last logout or /reload: opened again (2026-10-21)
@@ -34,14 +33,11 @@ local DB_DEFAULTS = {
   mapPanel = true, -- the zone story panel beside the world map (ui/map_panel.lua, 2026-10-21)
   announceComplete = true, -- in a group, a chat line when a quest's objectives are all done (core/announce.lua)
   announceChannel = "party", -- party: the group channel (party, raid, instance) | say: /say
-  questAreaHighlight = true, -- highlight in the tracker and the log the quests whose area the player stands in
   -- 2026-10-21. New keys only: their defaults fill them in, no migration needed.
   duck = true, -- music, ambience and effects lowered while a line plays (core/ducking.lua)
   readInBattleground = false, -- off: nothing starts by itself in a battleground or an arena (core/silence.lua)
   readBooks = true, -- a book or plaque page read when shown, by Elise (core/books.lua, D19)
   readGossip = true, -- an NPC's dialogue read in its voice when the gossip window opens (core/dialogues.lua, D14)
-  sortByLevel = true, -- the quests sorted by level in the objective tracker and the quest log (ui/quest_sort.lua)
-  sortOrder = "asc", -- asc: lowest level first | desc: highest first
   emoteWheel = true, -- the emote wheel opens while its key is held (ui/emote_wheel.lua)
 }
 
@@ -184,6 +180,11 @@ local function migrate(db)
   if from < 5 then -- 2026-12-08: the companion journal is removed (the player uses another addon for it)
     for _, key in ipairs({ "companions", "companionsPos", "companionLines", "companionsTrack", "companionsTooltip",
                           "companionsChat" }) do
+      db[key] = nil
+    end
+  end
+  if from < 6 then -- 2026-12-09: the window without quest text, objectives, group or rewards; no quest area, no sort
+    for _, key in ipairs({ "showText", "compact", "questAreaHighlight", "sortByLevel", "sortOrder", "sortProbe" }) do
       db[key] = nil
     end
   end

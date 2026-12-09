@@ -50,11 +50,10 @@ Check.GLOBALS = {
   "GetQuestDifficultyColor", "GetQuestLogQuestText", "GetQuestLogRewardInfo", "GetQuestLogRewardMoney",
   "GetQuestLogRewardXP", "GetNumQuestLogRewards", "GetNumQuestLogChoices", "GetQuestLogChoiceInfo",
   "C_QuestLog.GetInfo", "C_QuestLog.GetLogIndexForQuestID", "C_QuestLog.GetNumQuestLogEntries",
-  "C_QuestLog.GetQuestIDForQuestWatchIndex", "C_QuestLog.GetQuestObjectives", "C_QuestLog.GetQuestsOnMap",
+  "C_QuestLog.GetQuestIDForQuestWatchIndex", "C_QuestLog.GetQuestObjectives",
   "C_QuestLog.GetSelectedQuest", "C_QuestLog.SetSelectedQuest", "C_QuestLog.GetTitleForQuestID",
-  "C_QuestLog.IsComplete", "C_QuestLog.IsQuestFlaggedCompleted", "C_QuestLog.GetNumQuestWatches",
-  "C_QuestLog.AddQuestWatch", "C_QuestLog.RemoveQuestWatch", "C_QuestLog.GetQuestWatchType",
-  "C_SuperTrack.GetSuperTrackedQuestID", "C_CurrencyInfo.GetCoinTextureString",
+  "C_QuestLog.IsComplete", "C_QuestLog.IsQuestFlaggedCompleted",
+  "C_SuperTrack.GetSuperTrackedQuestID",
   -- gossip, books, mail
   "C_GossipInfo.GetOptions", { "C_GossipInfo.GetText", "GetGossipText" }, "ItemTextGetText", "ItemTextGetItem",
   "ItemTextGetPage", "ItemTextGetCreator",
@@ -63,7 +62,7 @@ Check.GLOBALS = {
   "UnitCreatureType", "UnitClassification", "UnitIsDeadOrGhost", "UnitOnTaxi", "IsFlying",
   "IsInInstance", "GetZoneText", "GetRealZoneText", "GetSubZoneText", "GetRealmName",
   "GetMaxPlayerLevel", "C_Map.GetBestMapForUnit", "C_Map.GetMapInfo",
-  "C_Map.GetPlayerMapPosition", "C_MapExplorationInfo.GetExploredMapTextures",
+  "C_MapExplorationInfo.GetExploredMapTextures",
   -- group and chat
   "IsInGroup", "IsInRaid", "GetNumSubgroupMembers", "SendChatMessage",
   "DoEmote",
@@ -78,8 +77,6 @@ Check.GLOBALS = {
   "C_Container.GetContainerNumFreeSlots", "C_Container.GetBagName",
   -- the professions' places (the backpack's tabs, H37)
   "C_TradeSkillUI.IsNearProfessionSpellFocus", "Enum.Profession",
-  -- the group's progress on a quest (the window's objectives, H40)
-  "C_TooltipInfo.GetQuestPartyProgress", "Enum.TooltipDataLineType",
   -- key bindings and modifiers
   "GetBindingAction", "GetBindingKey", "GetBindingText", "GetCurrentBindingSet", "SetBinding", "SaveBindings",
   "IsAltKeyDown", "IsControlKeyDown", "IsShiftKeyDown", "IsMouselooking",
@@ -90,12 +87,12 @@ Check.GLOBALS = {
 -- Events the addon registers.
 Check.EVENTS = {
   "ADDON_ACTION_BLOCKED", "ADDON_ACTION_FORBIDDEN", "ADDON_LOADED", "BAG_UPDATE_DELAYED", "GOSSIP_CLOSED",
-  "GOSSIP_SHOW", "GROUP_ROSTER_UPDATE", "ITEM_TEXT_CLOSED", "ITEM_TEXT_READY", "PLAYER_CONTROL_GAINED",
+  "GOSSIP_SHOW", "ITEM_TEXT_CLOSED", "ITEM_TEXT_READY", "PLAYER_CONTROL_GAINED",
   "PLAYER_ENTERING_WORLD", "PLAYER_EQUIPMENT_CHANGED", "PLAYER_LEVEL_UP", "PLAYER_LOGIN", "PLAYER_LOGOUT",
   "PLAYER_REGEN_DISABLED", "PLAYER_REGEN_ENABLED", "PLAYER_SOFT_INTERACT_CHANGED", "QUEST_ACCEPTED",
-  "QUEST_COMPLETE", "QUEST_DETAIL", "QUEST_FINISHED", "QUEST_GREETING", "QUEST_LOG_UPDATE", "QUEST_POI_UPDATE",
+  "QUEST_COMPLETE", "QUEST_DETAIL", "QUEST_FINISHED", "QUEST_GREETING", "QUEST_LOG_UPDATE",
   "QUEST_PROGRESS", "QUEST_REMOVED", "QUEST_TURNED_IN", "QUEST_WATCH_LIST_CHANGED", "SPELLS_CHANGED",
-  "SUPER_TRACKING_CHANGED", "UNIT_QUEST_LOG_CHANGED", "UPDATE_MOUSEOVER_UNIT",
+  "SUPER_TRACKING_CHANGED", "UPDATE_MOUSEOVER_UNIT",
   "VOICE_CHAT_TTS_PLAYBACK_FAILED", "VOICE_CHAT_TTS_PLAYBACK_FINISHED", "VOICE_CHAT_TTS_PLAYBACK_STARTED",
   "ZONE_CHANGED_NEW_AREA",
 }

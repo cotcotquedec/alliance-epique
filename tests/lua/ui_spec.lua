@@ -232,45 +232,20 @@ describe("player window", function()
     assert.equals(19, ForeverSpeech.PlayerFrame.QuestID())
   end)
 
-  it("shows the quest text from the game (capture), and grows to fit it", function()
+  it("holds the header alone: no quest text, objectives, group or rewards (2026-12-09)", function()
     local PlayerFrame = ForeverSpeech.PlayerFrame
     questDetail(18)
     PlayerFrame.ShowQuest(18)
-    assert.equals(TEXT, PlayerFrame.QuestText())
     local f = PlayerFrame.ListPanel():GetParent()
     local heights = {}
     f.SetHeight = function(_, h) heights[#heights + 1] = h end
+    ForeverSpeechDB.showList = false
     PlayerFrame.SelectTab("quest")
-    assert.is_true(heights[1] > 34 + 237) -- the same window as without text, and the text
-  end)
-
-  it("hides the quest text when the option is off", function()
-    local PlayerFrame = ForeverSpeech.PlayerFrame
-    questDetail(18)
-    PlayerFrame.ShowQuest(18)
-    local f = PlayerFrame.ListPanel():GetParent()
-    local heights = {}
-    f.SetHeight = function(_, h) heights[#heights + 1] = h end
-    ForeverSpeechDB.showText = false
-    PlayerFrame.RefreshQuestText() -- what the option's checkbox does
-    assert.is_nil(PlayerFrame.QuestText())
-    -- 34: the title bar; 237: the medallion header, objectives, rewards with their icons
-    assert.equals(34 + 237, heights[#heights])
-  end)
-
-  it("compact: without the quest's description only, the rewards always shown", function()
-    local PlayerFrame = ForeverSpeech.PlayerFrame
-    questDetail(18)
-    PlayerFrame.ShowQuest(18)
-    assert.is_not_nil(PlayerFrame.QuestText())
-    wow.slash("compact")
-    assert.is_false(ForeverSpeechDB.showText)
-    assert.is_nil(PlayerFrame.QuestText())
-    local f = PlayerFrame.ListPanel():GetParent()
-    assert.is_true(f.rewardHeader:IsShown())
-    wow.slash("compact off")
-    assert.is_not_nil(PlayerFrame.QuestText())
-    assert.is_true(f.rewardHeader:IsShown())
+    assert.equals(34 + 12 + 72 + 12, heights[#heights]) -- the title bar, then the medallion header and its margins
+    for _, key in ipairs({ "questText", "objectivesArea", "partyRows", "rewardHeader", "rewards" }) do
+      assert.is_nil(rawget(f, key))
+    end
+    assert.matches("La confrérie des voleurs", PlayerFrame.Title(), 1, true)
   end)
 
   it("shows the game's 2D portrait of the NPC in the medallion when the client can render it", function()
@@ -342,7 +317,7 @@ describe("player window", function()
     assert.is_true(PlayerFrame.IsShown())
   end)
 
-  it("is never shorter than its side tabs need, even compact", function()
+  it("is never shorter than its side tabs need", function()
     local PlayerFrame = ForeverSpeech.PlayerFrame
     questDetail(18)
     PlayerFrame.ShowQuest(18)
@@ -353,7 +328,7 @@ describe("player window", function()
     for _, key in ipairs({ "a", "b" }) do -- two action tabs (the edge is empty since the emote wheel, 2026-10-21)
       ForeverSpeech.SideTabs.Register({ key = key, icon = "x", group = "bottom", onClick = function() end })
     end
-    PlayerFrame.SetCompact(true)
+    PlayerFrame.SelectTab("quest")
     -- margins 44 + 44, two tabs of 32 and a gap of 14
     assert.equals(166, ForeverSpeech.SideTabs.MinHeight("main"))
     assert.is_true(heights[#heights] >= 166)
@@ -371,27 +346,13 @@ describe("player window", function()
     assert.is_false(PlayerFrame.IsShown())
   end)
 
-  it("measures its height on the real layout once the client has placed the blocks", function()
-    local PlayerFrame = ForeverSpeech.PlayerFrame
-    questDetail(18)
-    PlayerFrame.ShowQuest(18)
-    local f = PlayerFrame.ListPanel():GetParent()
-    local heights = {}
-    f.SetHeight = function(_, h) heights[#heights + 1] = h end
-    f:Show()
-    wow.layout = true -- every frame's top at 600 and bottom at 200: the last block ends 400 under the panel's top
-    PlayerFrame.SelectTab("quest")
-    wow.advance(0)
-    wow.layout = nil
-    assert.equals(34 + 400 + 12, heights[#heights]) -- title bar, measured content, bottom margin
-  end)
-
-  it("shows the captured turn-in text for the end of a quest", function()
+  it("marks the end of a quest with a question mark in its title", function()
     local PlayerFrame = ForeverSpeech.PlayerFrame
     questDetail(783)
     questComplete(783, "Ah, parfait.")
     PlayerFrame.ShowQuest(783, "complete")
-    assert.equals("Ah, parfait.", PlayerFrame.QuestText())
+    assert.equals("complete", select(2, PlayerFrame.QuestID()))
+    assert.is_truthy(PlayerFrame.Title():find("?", 1, true))
   end)
 
   it("shows the quest level on its difficulty badge, in its difficulty color (index level)", function()
@@ -572,67 +533,6 @@ describe("quest data from the quest log", function()
     assert.equals(823, data.npcID)
     assert.equals(2072, data.displayID)
     assert.equals("Adjoint Willem", data.giverName)
-  end)
-
-  it("shows each objective as a checkbox and a progress bar with the objective inside, following the log", function()
-    questDetail(18)
-    local done = 3
-    _G.C_QuestLog = {
-      GetLogIndexForQuestID = function() return 3 end,
-      GetQuestObjectives = function()
-        return {
-          { text = "Masque rouge : " .. done .. "/12", finished = done >= 12 },
-          { text = "Bandana : 1/1", finished = true },
-        }
-      end,
-    }
-    local PlayerFrame = ForeverSpeech.PlayerFrame
-    PlayerFrame.ShowQuest(18)
-    local objectives = PlayerFrame.ListPanel():GetParent().objectives
-    assert.equals("Apporter 12 Masques rouges.", objectives:GetText()) -- the summary, above the rows
-    assert.same({
-      { text = "Masque rouge : 3/12", share = 0.25, done = false },
-      { text = "Bandana : 1/1", share = 1, done = true },
-    }, PlayerFrame.ObjectiveRows())
-    local f = PlayerFrame.ListPanel():GetParent()
-    assert.same({ 0.32, 0.32, 0.32 }, { f.objectiveRows[2].bar:GetStatusBarColor() }) -- done: greyed
-    done = 12
-    wow.fire("QUEST_LOG_UPDATE")
-    assert.same({ text = "Masque rouge : 12/12", share = 1, done = true }, PlayerFrame.ObjectiveRows()[1])
-    -- not in the log any more: the summary only
-    _G.C_QuestLog.GetLogIndexForQuestID = function() end
-    wow.fire("QUEST_LOG_UPDATE")
-    assert.equals("Apporter 12 Masques rouges.", objectives:GetText())
-    assert.same({}, PlayerFrame.ObjectiveRows())
-  end)
-
-  it("fills a bar only for a counter (counts of 2 or more, x/y, %), and grows the window for many rows", function()
-    questDetail(18)
-    _G.C_QuestLog = {
-      GetLogIndexForQuestID = function() return 3 end,
-      GetQuestObjectives = function()
-        return {
-          { text = "Loups tués", numFulfilled = 3, numRequired = 4, finished = false },
-          { text = "Exploration : 45 %", finished = false },
-          { text = "Parler au Maréchal", finished = false },
-          { text = "A : 1/2", finished = false },
-          { text = "Atteindre une compétence de 20 en dépeçage", numFulfilled = 1, numRequired = 1, finished = false },
-        }
-      end,
-    }
-    local PlayerFrame = ForeverSpeech.PlayerFrame
-    ForeverSpeechDB.showText = false
-    PlayerFrame.ShowQuest(18)
-    local f = PlayerFrame.ListPanel():GetParent()
-    local shares = {}
-    for _, row in ipairs(PlayerFrame.ObjectiveRows()) do
-      shares[#shares + 1] = row.share
-    end
-    assert.same({ 0.75, 0.45, 0, 0.5, 0 }, shares)
-    local heights = {}
-    f.SetHeight = function(_, h) heights[#heights + 1] = h end
-    PlayerFrame.SelectTab("quest")
-    assert.is_true(heights[1] > 344) -- summary and five rows need more than the former five lines
   end)
 
   it("takes the rewards from the quest log when the capture has none", function()
@@ -909,9 +809,8 @@ describe("main window", function()
     assert.equals(1, ForeverSpeechDB.modelZoom)
   end)
 
-  it("compact on the quest tab; the options open their own window, the main window keeps its size", function()
+  it("the options open their own window, the main window keeps its size", function()
     local PlayerFrame = ForeverSpeech.PlayerFrame
-    ForeverSpeechDB.showText = false
     PlayerFrame.ShowQuest(1)
     local f = PlayerFrame.ListPanel():GetParent()
     local heights = {}
@@ -944,8 +843,8 @@ describe("main window", function()
     assert.is_true(ForeverSpeechDB.showList)
     assert.is_true(panel:IsShown())
     assert.same({ "Fermer la liste de lecture", "Ouvrir la liste de lecture", "Fermer la liste de lecture" }, tips)
-    assert.equals(450, widths[1]) -- the window alone
-    assert.is_true(widths[2] > 450 + 200) -- and the list
+    assert.equals(400, widths[1]) -- the window alone
+    assert.is_true(widths[2] > 400 + 200) -- and the list
     _G.GameTooltip = nil
   end)
 

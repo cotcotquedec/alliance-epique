@@ -21,7 +21,7 @@ Addon WoW Forever qui lit à voix haute, en français, le texte d'une quête au 
 Usage cible :
 1. J'accepte une quête (avec le jeu ou une autre interface, Dialogue UI…) → l'audio démarre et un lecteur s'ouvre.
 2. Je peux relancer l'audio depuis le suivi d'objectifs (à droite de l'écran) et depuis le journal de quêtes.
-3. Le lecteur affiche le PNJ (portrait/modèle, icône de quête en secours), le titre, le résumé (objectifs) et les récompenses, avec les boutons **Lecture / Avancer / Stop** en icônes, et en option le texte de la quête en petit.
+3. Le lecteur affiche le PNJ (portrait/modèle, icône de quête en secours), le titre et le niveau de la quête, avec les boutons **Lecture / Avancer / Stop** en icônes et la liste de lecture (depuis le 2026-12-09 ; avant : aussi le résumé, les objectifs, les récompenses et le texte de la quête).
 
 ## 2. Règles de travail pour Claude Code
 
@@ -136,13 +136,14 @@ addon/ForeverSpeech/
   core/        events.lua, capture.lua, autoplay.lua (lecture automatique, §9.1), index.lua (lookup), player.lua (son), game_voices.lua (voix du jeu coupées),
                zones.lua (présentations de zone d'Elise, D16), levels.lua (répliques de niveau, D17),
                fishing.lua (mode pêche, §9.10), announce.lua (annonce au groupe des quêtes terminées, §9.11),
-               quest_area.lua (quêtes dont je suis dans la zone, §9.12), disenchant.lua (désenchantement, §9.13),
+               disenchant.lua (désenchantement, §9.13),
                text.lua (normalisation commune avec pipeline/match.py), books.lua (§9.17), dialogues.lua (§9.18),
                ducking.lua (§9.14), silence.lua (§9.16), bindings.lua (§9.15), check.lua (vérification du jeu, §2,
                chargé en dernier) ; Bindings.xml à la racine
-  ui/          tracker_buttons.lua, questlog_buttons.lua, player_frame.lua, side_tabs.lua et
+  ui/          tracker_buttons.lua (suivi du jeu, de FlareUI et de Queston Forever, §9.3, §9.22, §9.25),
+               questlog_buttons.lua, player_frame.lua, side_tabs.lua et
                fishing_tab.lua (onglets sur le côté, §9.10), emote_wheel.lua (roue d'émotes, §9.21), bag_tabs.lua (onglets du sac à dos, §9.13),
-               quest_sort.lua (quêtes triées par niveau, §9.20), style.lua (apparence commune, §9.19), map_panel.lua
+               style.lua (apparence commune, §9.19), map_panel.lua
                (récit du lieu, D16)
   data/        index.lua, game_voices.lua (GÉNÉRÉS — ne pas éditer à la main ; pipeline/build_index.py, pipeline/game_voices.py)
   audio/       test/*.ogg (phase 1), puis <npc>/<quest>_<kind>[_m|_f].ogg
@@ -257,14 +258,11 @@ Entrée absente → fallback **et** capture enregistrée pour génération ulté
      par difficulté, du simple écu de bois (gris) au crâne en flammes (rouge), le niveau au centre dans la couleur
      de la difficulté (`media/difficulty/<clé>.tga`, découpés par `tools/difficulty_badges.ts` dans la planche
      peinte `data/icons/difficulty/sheet.png`, image ChatGPT ; `[12]` en secours ; non vérifié : T35) ;
-     objectifs : le résumé (3 lignes au plus), puis
-     **une ligne par objectif du journal** (2026-10-10) : une case à cocher et une barre de progression avec
-     l'objectif écrit dedans, en direct (`C_QuestLog.GetQuestObjectives` ; la part faite vient de
-     `numFulfilled`/`numRequired`, sinon du « 3/12 » ou « 45 % » du texte) ; objectif fait : case cochée, barre
-     grisée ; 5 lignes au plus, la fenêtre grandit au besoin ; récompenses juste
-     dessous (icônes d'objets, argent, XP si disponible). **Texte de la quête** en petit sous le modèle, réglage
-     « Afficher le texte de la quête » (activé par défaut, 2026-10-07 ; avant : pas de description) : texte du jeu
-     uniquement (capture, sinon journal ; pour une fin, le texte de rendu capturé), jamais les registres ; fermeture
+     **rien d'autre depuis le 2026-12-09** (demande du joueur : le suivi et le journal les montrent déjà) : le
+     résumé, les objectifs en direct (2026-10-10), les récompenses, le texte de la quête (réglage `showText`,
+     2026-10-07, `/fs compact`) et l'avancement du groupe (§9.23) sont retirés, la fenêtre a la hauteur de son
+     en-tête (400 px de large, 450 avant) ; à remettre au besoin depuis le commit qui les retire
+     (`git log -S setObjectives -- addon/ForeverSpeech/ui/player_frame.lua`) ; fermeture
      par la croix en haut à droite. **Les options sont dans le menu du jeu** (2026-10-21 : Échap > Options > AddOns >
      ForeverSpeech, une sous-catégorie par thème, API Settings ; non vérifié : T46), sinon **leur propre fenêtre** (2026-10-15, `ui/options_frame.lua`) :
      six thèmes à gauche (Général, Lecture des quêtes, Fenêtre de quête, Elise, Confort, Avancé ; Compagnons jusqu'au 2026-12-08), leurs
@@ -309,9 +307,9 @@ Entrée absente → fallback **et** capture enregistrée pour génération ulté
    `reset`, `zoom [0-1]` (cadrage du modèle 3D), `captures`, `channel`, `fallback tts|test|none`, `autoplay on|off`,
    `npcvoices on|off`, `zone [mapID|where|reset|on|off]` (D16), `level [n|on|off]` (D17),
    `fish` (mode pêche, §9.10), `options [thème]` (fenêtre d'options),
-   `announce [questID|on|off|party|say]` (annonce au groupe, §9.11), `area` (quêtes dont je suis dans la zone, §9.12),
+   `announce [questID|on|off|party|say]` (annonce au groupe, §9.11),
    `disenchant` (objets à désenchanter, §9.13), `duck on|off` (baisse du
-   son du jeu, §9.14), `books [on|off]` (livres lus par Elise, §9.17), `gossip [on|off]` (dialogues des PNJ, §9.18), `sort [on|off|probe]` (quêtes triées par niveau, §9.20), `check` (vérification du jeu, §2).
+   son du jeu, §9.14), `books [on|off]` (livres lus par Elise, §9.17), `gossip [on|off]` (dialogues des PNJ, §9.18), `check` (vérification du jeu, §2).
 7. Canal audio : « Dialog » par défaut, configurable.
 8. **Fin de quête** (2026-10-06) : capture du texte de rendu à `QUEST_COMPLETE` (`GetRewardText`, PNJ de rendu,
    `ForeverSpeechCaptures.completions`, vérifié sur Forever le 2026-10-07, S9) ; **lue une fois la quête rendue**
@@ -348,14 +346,11 @@ Entrée absente → fallback **et** capture enregistrée pour génération ulté
    session, jamais pour une quête déjà faite à la connexion. Canal **Groupe** par défaut (`PARTY`, `RAID` ou
    `INSTANCE_CHAT` : la bulle s'affiche au groupe), ou **Dire (/s)** : un addon ne peut sans doute pas écrire en `/s`
    hors instance sans clic (bloqué sur Classic depuis 1.13.3 ; message dans le chat s'il est bloqué). Non vérifié : T33.
-12. **Quêtes dont je suis dans la zone** (2026-10-18, `core/quest_area.lua` ; réglage dans Options > Confort, activé
-   par défaut) : la **zone d'une quête** est la tache de ses objectifs sur la minimap et la carte, pas la région. Le
-   jeu ne met pas à part ces quêtes (H15) : l'addon les fait ressortir **dans le suivi** (barre dorée derrière le titre,
-   fond doré sur les objectifs, trait doré foncé à droite) et **dans le journal** (barre dorée sur la ligne du titre), sans changer l'ordre du suivi.
-   **C'est le jeu qui décide** (H16, vérifié le 2026-10-18) : un `QuestPOIFrame` invisible de l'addon dessine la zone
-   d'une quête à la fois (`SetMapID`, `DrawBlob`) et `UpdateMouseOverTooltip(x, y)` dit si la position du joueur
-   (`C_Map.GetPlayerMapPosition`, normalisée) y est ; pour les quêtes de `C_QuestLog.GetQuestsOnMap`, chaque seconde
-   si le joueur a bougé. `/fs area` les dit dans le chat. Non vérifié : T34 (rendu et fluidité).
+12. **Quêtes dont je suis dans la zone** (2026-10-18) : **retiré le 2026-12-09** (demande du joueur : plus de gestion
+   sur la base des objectifs ; Queston Forever le fait). Il faisait ressortir en doré, dans le suivi et le journal, les
+   quêtes dont le joueur était dans la zone des objectifs (`core/quest_area.lua`, un `QuestPOIFrame` invisible, H16,
+   T34 ; réglage `questAreaHighlight`, `/fs area`). La migration v6 des réglages efface la clé. À remettre au besoin
+   depuis le commit qui le retire (`git log -- addon/ForeverSpeech/core/quest_area.lua`).
 13. **Onglets du sac à dos et désenchantement** (2026-10-18, `ui/bag_tabs.lua`, `core/disenchant.lua`) : une barre
    d'onglets sur le côté, comme celle de la fenêtre (`ui/side_tabs.lua` gère plusieurs barres et des **onglets
    sécurisés**), collée au bord gauche du cadre qui montre le sac à dos (sac combiné `ContainerFrameCombinedBags`,
@@ -425,12 +420,9 @@ Entrée absente → fallback **et** capture enregistrée pour génération ulté
      voyait dans l'anneau ; non vérifié : T70), à côté le titre de la quête (deux lignes au plus, le seul
      point fort), « PNJ · état », les contrôles de 20 px et le bouton de la liste de lecture ; le blason de difficulté
      (52 px) en haut à droite, son chiffre centré sur la plaque (`BADGE_NUDGE`) ;
-   - **dessous, en pleine largeur** : la description de la quête (le seul bloc optionnel : « Afficher le texte de la
-     quête », `/fs compact`), les objectifs (liste à puces, coche dorée une fois fait, fine ligne de progression pour
-     un compteur), les récompenses (argent et XP au bout de leur ligne, icônes bordées à la couleur de leur qualité) ;
-     titres de section petits, en or atténué, sans frise ;
-   - **proportions** : 450 px de large, échelle d'espacement 4 / 8 / 12 / 16 ; hauteur **mesurée sur la vraie mise en
-     page** une image après l'affichage, jamais moins que ce qu'il faut aux onglets du côté (`SideTabs.MinHeight`) ;
+   - **dessous** : rien depuis le 2026-12-09 (avant : la description, les objectifs et les récompenses, §9.5) ;
+   - **proportions** : 400 px de large (450 avant le 2026-12-09), échelle d'espacement 4 / 8 / 12 / 16 ; hauteur de
+     l'en-tête et de ses marges, jamais moins que ce qu'il faut aux onglets du côté (`SideTabs.MinHeight`) ;
    - **liste de lecture** dans le cadre creusé du jeu (`InsetFrameTemplate`), croix rouge du jeu, barre dorée sur la
      ligne affichée ; le côté gauche est vide depuis la roue d'émotes (§9.21) ;
    - **la fenêtre ouverte le reste** (`ForeverSpeechDB.windowShown`) : rouverte à la connexion et après un `/reload` ;
@@ -440,20 +432,11 @@ Entrée absente → fallback **et** capture enregistrée pour génération ulté
      l'interface manette, les boutons de la carte pendent à `UIParent`.
    Essayé puis retiré le 2026-10-21 : un cadre de portrait rectangulaire, des frises dorées, le PNJ dans le portrait
    du coin de la fenêtre. Non vérifié : T55 (récapitulatif).
-20. **Quêtes triées par niveau dans le suivi et le journal** (2026-10-21, `ui/quest_sort.lua`, demande du joueur ; réglage
-   `sortByLevel`, Options > Confort, activé ; `/fs sort [on|off|asc|desc|probe]`) : la plus basse en haut, ou la plus
-   haute (`sortOrder`, Options > Confort « Ordre du tri », clic droit sur le bouton du suivi), niveau inconnu en
-   dernier, à niveau égal l'ordre du jeu ; niveau du journal, sinon de l'index (`QuestData.Level`). **Retrié** après
-   chaque quête acceptée, rendue ou retirée et chaque mise à jour des objectifs ; **bouton de tri à la main** (icône de
-   liste) sur l'en-tête « Tous les objectifs » du suivi (`ObjectiveTrackerFrame.Header`, à gauche de son bouton de
-   réduction ; coin haut droit du suivi sinon), qui trie même réglage éteint et réessaie un ordre refusé. Rien de Blizzard
-   n'est remplacé. **Suivi** : il suit l'ordre des quêtes suivies (`GetQuestIDForQuestWatchIndex`) ; les quêtes mal
-   placées sont retirées puis remises au suivi dans l'ordre (`RemoveQuestWatch` / `AddQuestWatch`, qui ajoute à la fin,
-   même type de suivi), jamais en combat (après) ; un ordre que le jeu ne garde pas n'est pas retenté. **Journal** :
-   après `QuestLogQuests_Update`, dans chaque zone (entre deux en-têtes), les quêtes (ligne de titre et lignes
-   d'objectifs) reprennent les mêmes `layoutIndex` dans l'ordre des niveaux, puis `QuestScrollFrame.Contents:Layout()` ;
-   sans cadre de mise en page, rien ne change. Le tri et son sens marchent en jeu (2026-10-21, T58, T59). Essayée
-   puis retirée le 2026-10-21 : une ligne dorée peinte sous chaque quête du suivi (pas assez belle) (`/fs sort probe` garde ce que le client a dans
+20. **Quêtes triées par niveau dans le suivi et le journal** (2026-10-21) : **retiré le 2026-12-09** (demande du
+   joueur ; Queston Forever et FlareUI trient leur suivi eux-mêmes). Il triait le suivi (retrait et remise au suivi des
+   quêtes) et le journal (`layoutIndex`), avec un bouton sur l'en-tête du suivi (`ui/quest_sort.lua`, réglages
+   `sortByLevel` et `sortOrder`, `/fs sort`, T58, T59). La migration v6 des réglages efface les clés. À remettre au
+   besoin depuis le commit qui le retire (`git log -- addon/ForeverSpeech/ui/quest_sort.lua`).
 21. **Roue d'émotes** (2026-10-21, `ui/emote_wheel.lua`, demande du joueur : « comme la roue des pings » ; réglage
    `emoteWheel`, Options > Confort, activé) : **maintenir sa touche** (raccourci « Roue d'émotes (maintenir) »,
    `Bindings.xml` `FOREVERSPEECH_EMOTEWHEEL`, `runOnUp` ; la touche se choisit dans Options > Confort, ligne « Touche de
@@ -485,10 +468,9 @@ Entrée absente → fallback **et** capture enregistrée pour génération ulté
    rien de copié) : son suivi des quêtes remplace celui du jeu (garé hors de vue) par sa propre fenêtre,
    `FlareUI_ObjectiveTracker`, redessinée par `FlareUI.ObjectiveTracker:Render`. Après chaque redessin,
    `ui/tracker_buttons.lua` y remet ce que l'addon met dans le suivi du jeu : le bouton Lecture / Stop au bout du titre
-   de chaque quête, le lavis doré des quêtes dont je suis dans la zone (§9.12), la quête cliquée affichée dans la
-   fenêtre (§9.19) ; la quête suivie du journal de bord (§9.5) est la première qu'il montre. **Le tri par niveau est le
-   sien** (Suivi des quêtes > Trier par « Par niveau », dans ses options) : l'addon ne touche plus à la liste de suivi
-   tant qu'il tourne (§9.20 ; le journal de quêtes reste trié par l'addon ; `/fs sort` le dit). Son « Déplacer
+   de chaque quête, la quête cliquée affichée dans la fenêtre (§9.19) ; la quête suivie du journal de bord (§9.5) est
+   la première qu'il montre (le lavis doré des quêtes dont je suis dans la zone et le tri par niveau, retirés le
+   2026-12-09 : §9.12, §9.20). Son « Déplacer
    n'importe quel cadre » fait glisser le sac par sa propre poignée : **les onglets sécurisés du sac suivent le sac**,
    qui que ce soit qui le déplace (`ui/side_tabs.lua` compare sa place à chaque image). Son suivi éteint, rien ne
    change. Vérifié en jeu le 2026-11-05 (T63, H38).
@@ -531,12 +513,8 @@ Entrée absente → fallback **et** capture enregistrée pour génération ulté
    d'écart (l'engrenage de FlareUI, haut dans son image, descendu d'un pixel) et une croix sur la géométrie de son « − »
    (pixels entiers, coins en marche, traits de 2 pixels). Le bouton de lecture du suivi est 3 pixels plus à gauche et
    reste en bronze (sa couleur d'état ne le recouvre plus).
-23. **L'avancement du groupe sous les objectifs** (2026-11-05, demande du joueur) : en groupe, sous les objectifs de la
-   fenêtre, « Le groupe » : chaque membre qui a la quête puis ses objectifs, faits cochés en gris, avec les lignes et les
-   couleurs du jeu (`C_TooltipInfo.GetQuestPartyProgress`, celles de l'infobulle de quête de Retail, que FlareUI lit
-   aussi ; un membre se reconnaît au type de sa ligne, `Enum.TooltipDataLineType.QuestPlayer`). Rien à installer
-   chez les autres : c'est le serveur qui donne ces lignes. Relu à `UNIT_QUEST_LOG_CHANGED`, `GROUP_ROSTER_UPDATE` et chaque
-   seconde, redessiné seulement s'il change (`QuestData.PartyProgress`, `ui/player_frame.lua`). Non vérifié : T66 (H40).
+23. **L'avancement du groupe sous les objectifs** (2026-11-05) : **retiré le 2026-12-09** avec les objectifs de la
+   fenêtre (§9.5 ; `C_TooltipInfo.GetQuestPartyProgress`, `QuestData.PartyProgress`, T66 pour H40).
 
 24. **L'interface s'efface pendant les déplacements** (2026-11-05, demande du joueur : profiter du monde en marchant ;
    `ui/fade.lua` ; réglage `fadeOnMove`, Options > Confort, activé ; `/fs fade on|off`) : le personnage en mouvement
@@ -548,6 +526,15 @@ Entrée absente → fallback **et** capture enregistrée pour génération ulté
    dialogue, menu du jeu, butin, chat en cours de saisie, objet sur le curseur, mode édition, options de l'addon. Une
    erreur remet l'interface et arrête l'effet. La barre d'action et le reste suivent `UIParent` ; un élément qui
    ignore déjà l'opacité de son parent (certains de FlareUI) ne s'efface pas. Non vérifié : T68 (H42).
+
+25. **Compatibilité avec Queston Forever** (2026-12-09, demande du joueur : son suivi remplace celui du jeu ; licence
+   « tous droits réservés » : seuls sa documentation d'API et ses noms sont lus, rien de copié) : par **son API publique
+   pour les addons** (`QuestonForever.API`, version 1, décrite en tête de son `RowSlots.lua`), `ui/tracker_buttons.lua`
+   s'inscrit comme décorateur (`RegisterRowDecorator("ForeverSpeech", …)`) : Queston donne à chaque ligne de quête de
+   son suivi un petit cadre (14 px) où il garde la place, et l'addon y met le bouton Lecture / Stop (`OnAttach` : la
+   quête de la ligne ; `OnDetach` : plus de quête). Rien de sécurisé (un cadre protégé couperait le décorateur). Queston
+   chargé avant l'addon (`## OptionalDeps`) ou après (`H.WhenAvailable`). `/qf diag` liste les décorateurs. Non vérifié :
+   T73.
 
 **Fin de phase 1** : sur Forever beta, accepter une quête lance un son de test et ouvre le lecteur ; le replay fonctionne depuis le suivi et depuis le journal ; Stop fonctionne ; les captures sont présentes dans le fichier SavedVariables après `/reload`.
 

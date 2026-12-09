@@ -1752,3 +1752,24 @@ disparaissent toujours en combat.
 
 **À relever** : une capture de la minimap et des onglets, un onglet coupé par le bord de l'écran ou caché par un autre
 élément, une infobulle du mauvais côté, toute erreur Lua.
+
+## T73 — La fenêtre simplifiée et le bouton Lecture dans le suivi de Queston Forever (2026-12-09)
+
+**Livré** sur `main` : la fenêtre de lecture ne garde que le médaillon, le titre et son blason de niveau, « PNJ · état »,
+Lecture / Avancer / Stop et la liste de lecture (plus de texte de la quête, d'objectifs, d'avancement du groupe ni de
+récompenses ; 400 px de large). Retirés aussi : les quêtes de la zone en doré (§9.12) et le tri par niveau (§9.20).
+Nouveau : un bouton Lecture / Stop sur chaque quête du suivi de Queston Forever, par son API publique (§9.25, H45).
+Redémarrage complet (fichiers retirés du TOC, nouvelle dépendance optionnelle).
+
+| # | Action | Attendu |
+|---|---|---|
+| 1 | Redémarrer le jeu, `/fs show` | La fenêtre : médaillon, titre et blason, « PNJ · état », les quatre boutons ; rien dessous ; la liste à droite. |
+| 2 | Accepter une quête | Elle est lue ; la fenêtre la montre, sans objectifs ni récompenses ; l'anneau brille pendant la lecture. |
+| 3 | Le suivi de Queston : regarder chaque quête | Un petit bouton ▶ sur chaque ligne de quête, le titre ne passe pas dessous. |
+| 4 | Clic gauche sur un ▶ de Queston, puis reclic | La quête est lue, le bouton passe en Stop ; le reclic l'arrête. Clic droit : la fenêtre montre la quête. |
+| 5 | Faire défiler le suivi, rendre une quête | Les boutons suivent leurs quêtes, aucun bouton sur une ligne qui n'est pas une quête. |
+| 6 | `/qf diag` | `ForeverSpeech` dans la liste des décorateurs, actif. |
+| 7 | Échap > Options > AddOns > Alliance Épique | Plus de « Afficher le texte de la quête », de zone dorée ni de tri. |
+
+**À relever** : une capture de la fenêtre et du suivi de Queston, la ligne `tracker: Queston decorator registered=…` de
+`ForeverSpeechDB.trace`, un bouton mal placé ou qui recouvre le titre, toute erreur Lua.

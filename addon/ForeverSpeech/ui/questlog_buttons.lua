@@ -11,25 +11,6 @@ H.QuestLogButtons = QuestLog
 local ROW_SIZE, DETAIL_SIZE = 14, 20
 local ROW_OFFSET_X = -24 -- leave room for the tracked check mark on the right of a row
 
--- The quest area highlight (core/quest_area.lua): a gold bar on the title row.
-local function highlight(row, questID)
-  local bar = rawget(row, "ForeverSpeechArea")
-  local on = questID ~= nil and H.QuestArea.Inside(questID)
-  if not bar then
-    if not on then
-      return
-    end
-    bar = row:CreateTexture(nil, "BACKGROUND")
-    bar:SetTexture("Interface\\QuestFrame\\UI-QuestTitleHighlight")
-    bar:SetBlendMode("ADD")
-    bar:SetVertexColor(1, 0.82, 0)
-    bar:SetAlpha(0.6)
-    bar:SetAllPoints(row)
-    row.ForeverSpeechArea = bar
-  end
-  bar:SetShown(on)
-end
-
 -- Title rows and objective rows both carry `questID` (seen in-game): one button per quest, on its
 -- topmost row, which is the title.
 local function decorateRows()
@@ -60,24 +41,16 @@ local function decorateRows()
         row.ForeverSpeechToggle = b
       end
       b:SetQuest(questID)
-      highlight(row, questID)
       decorated = decorated + 1
     else
       if b then
         b:Hide()
       end
-      highlight(row, nil)
     end
   end
   H.Trace("questlog: rows decorated=%s", decorated)
 end
 QuestLog.DecorateRows = decorateRows
-
-H.QuestArea.OnChange(function()
-  if QuestScrollFrame and QuestScrollFrame:IsVisible() then
-    decorateRows()
-  end
-end)
 
 local detailButton
 

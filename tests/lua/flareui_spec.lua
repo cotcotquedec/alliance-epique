@@ -127,17 +127,6 @@ describe("FlareUI's quest tracker", function()
     assert.truthy(table.concat(ForeverSpeechDB.trace, "\n"):find("tracker: FlareUI 2 quest(s), first=101", 1, true))
   end)
 
-  it("washes in gold the quests whose area the player stands in", function()
-    setup()
-    local Tracker = ForeverSpeech.TrackerButtons
-    ForeverSpeech.QuestArea.Inside = function(questID) return questID == 102 end
-    render()
-    assert.same({ 102 }, Tracker.FlareHighlighted())
-    ForeverSpeech.QuestArea.Inside = function() return false end
-    render()
-    assert.same({}, Tracker.FlareHighlighted())
-  end)
-
   it("shows a quest clicked in it in the window, not with Shift or Ctrl", function()
     setup()
     render()
@@ -147,14 +136,6 @@ describe("FlareUI's quest tracker", function()
     _G.IsShiftKeyDown = function() return true end -- FlareUI links or focuses the quest
     lines[2]:GetScript("OnClick")(lines[2], "LeftButton")
     assert.same({ "101 tracker" }, clicked)
-  end)
-
-  it("leaves the watch list alone: FlareUI sorts its tracker itself", function()
-    setup()
-    local tracker = ForeverSpeech.QuestSort.SortNow()
-    assert.equals("FlareUI", tracker)
-    assert.same({}, calls)
-    assert.matches("Par niveau", wow.chatText())
   end)
 
   it("dresses the addon's windows in its look, and leaves the game's frames without it", function()

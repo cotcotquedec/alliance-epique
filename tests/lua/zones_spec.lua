@@ -170,7 +170,6 @@ describe("zone introductions", function()
     assert.matches("INV_Misc_Map_01$", row.icon:GetTexture())
     assert.matches("Forêt d'Elwynn", row.text:GetText(), 1, true)
     local f = PlayerFrame.ListPanel():GetParent()
-    assert.equals("Sous les grands chênes.", PlayerFrame.QuestText())
     local count = #wow.sounds
     f.playButton:Click() -- plays it again from the start
     assert.equals(count + 1, #wow.sounds)

@@ -39,15 +39,15 @@ des voix (1 Go) : elle est jointe aux Releases GitHub (depuis le 2026-12-08), et
 
 ## La description
 
-Le texte à coller dans la description du projet (anglais puis français ; à jour le 2026-12-09, les voix sur GitHub) :
+Le texte à coller dans la description du projet (anglais puis français ; à jour le 2026-12-09 : les voix sur GitHub, la fenêtre simplifiée, Queston Forever) :
 
 ```markdown
 **Your companion for the Alliance, on World of Warcraft Forever.** A French-language addon: quests read aloud by the NPC who gives them, Elise the narrator, and comfort that keeps Blizzard's look.
 
 - **Quests read aloud in French**, each NPC with a voice of its own (race, age, role), when you accept a quest and when you turn it in; NPC dialogues too. Works with the game's quest windows and with Dialogue UI.
 - **Elise, the narrator**: she introduces each zone, has a word at each level gained (one story from level 2 to 60), and reads the world's books and plaques.
-- **The quest window**: the NPC, live objectives, each group member's progress, rewards, a play list.
-- **Comfort**: the interface fades while you walk (the minimap stays), quests sorted by level, an emote wheel, professions as tabs next to the minimap.
+- **The quest window**: the NPC, the quest's title and level, the playback buttons, a play list; a play button on each quest of the tracker (the game's, FlareUI's or Queston Forever's) and of the quest log.
+- **Comfort**: the interface fades while you walk (the minimap stays), an emote wheel, professions as tabs next to the minimap.
 
 **The voices** (about 1 GB) are not in this download: get the voices archive from the latest release on GitHub, [github.com/cotcotquedec/alliance-epique/releases/latest](https://github.com/cotcotquedec/alliance-epique/releases/latest) (under "Assets"), and unzip it into the AddOns folder: it adds a folder of its own, AllianceEpique_Voix, that addon updates never touch. Without them, the addon reads the texts with the game's speech synthesis. French client and Alliance quests only. Best with FlareUI (optional). Fan project, not affiliated with Blizzard. Source code: https://github.com/cotcotquedec/alliance-epique (MIT licence).
 
@@ -61,8 +61,8 @@ Alliance Épique accompagne ton aventure côté Alliance, en français, sans cha
 
 - **Les quêtes lues à voix haute**, en français, par le personnage qui les donne : une voix par PNJ, accordée à sa race, à son âge et à son rôle. Le début d'une quête quand tu l'acceptes, sa fin quand tu la rends, avec les fenêtres du jeu comme avec Dialogue UI. Les dialogues des PNJ aussi.
 - **Elise, la narratrice** : une sentinelle elfe de la nuit qui présente chaque zone, a un mot à chaque niveau gagné (une seule histoire du niveau 2 au niveau 60), et lit les livres et les plaques du monde.
-- **La fenêtre de quête** : le PNJ, les objectifs suivis en direct, l'avancement de chaque membre de ton groupe, les récompenses, une liste de lecture.
-- **Du confort** : l'interface qui s'efface quand tu marches (la mini-carte reste), les quêtes triées par niveau, la roue d'émotes, les métiers en onglets à côté de la mini-carte, l'annonce au groupe des quêtes terminées.
+- **La fenêtre de quête** : le PNJ, le titre et le niveau de la quête, les boutons de lecture, une liste de lecture ; un bouton de lecture sur chaque quête du suivi (celui du jeu, de FlareUI ou de Queston Forever) et du journal.
+- **Du confort** : l'interface qui s'efface quand tu marches (la mini-carte reste), la roue d'émotes, les métiers en onglets à côté de la mini-carte, l'annonce au groupe des quêtes terminées.
 
 Tout se règle dans Échap > Options > AddOns > Alliance Épique, ou avec `/fs options`.
 

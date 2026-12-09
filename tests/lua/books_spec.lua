@@ -52,7 +52,6 @@ describe("books read by Elise", function()
     assert.equals("book", Player.List()[1].line)
     local PlayerFrame = ForeverSpeech.PlayerFrame
     assert.equals("portrait", (PlayerFrame.Visual())) -- Elise's
-    assert.equals(fx.PAGE1_A, PlayerFrame.QuestText())
     assert.matches("INV_Misc_Book_09$", PlayerFrame.ListPanel().rows[1].icon:GetTexture())
   end)
 
