@@ -27,7 +27,7 @@ se font avec le compte CurseForge du joueur, dans l'espace auteur du site. Les a
 `16001`). **La distribution** aux applications tierces : autorisée.
 
 **Le fichier à envoyer** : `dist/AllianceEpique-<version>-<date>.zip` (l'addon seul, sans les voix). Jamais l'archive
-des voix (0,9 Go) : elle se partage à part.
+des voix (1 Go) : elle est jointe aux Releases GitHub (depuis le 2026-12-08), et la description y renvoie.
 
 **Ce que CurseForge exige** (appris le 2026-11-05) :
 
@@ -39,41 +39,49 @@ des voix (0,9 Go) : elle se partage à part.
 
 ## La description
 
-Le texte à coller dans la description du projet :
+Le texte à coller dans la description du projet (anglais puis français ; à jour le 2026-12-09, les voix sur GitHub) :
 
 ```markdown
+**Your companion for the Alliance, on World of Warcraft Forever.** A French-language addon: quests read aloud by the NPC who gives them, Elise the narrator, and comfort that keeps Blizzard's look.
+
+- **Quests read aloud in French**, each NPC with a voice of its own (race, age, role), when you accept a quest and when you turn it in; NPC dialogues too. Works with the game's quest windows and with Dialogue UI.
+- **Elise, the narrator**: she introduces each zone, has a word at each level gained (one story from level 2 to 60), and reads the world's books and plaques.
+- **The quest window**: the NPC, live objectives, each group member's progress, rewards, a play list.
+- **Comfort**: the interface fades while you walk (the minimap stays), quests sorted by level, an emote wheel, professions as tabs next to the minimap.
+
+**The voices** (about 1 GB) are not in this download: get the voices archive from the latest release on GitHub, [github.com/cotcotquedec/alliance-epique/releases/latest](https://github.com/cotcotquedec/alliance-epique/releases/latest) (under "Assets"), and unzip it into the AddOns folder: it adds a folder of its own, AllianceEpique_Voix, that addon updates never touch. Without them, the addon reads the texts with the game's speech synthesis. French client and Alliance quests only. Best with FlareUI (optional). Fan project, not affiliated with Blizzard. Source code: https://github.com/cotcotquedec/alliance-epique (MIT licence).
+
+---
+
 **Ton compagnon pour l'Alliance, sur World of Warcraft Forever.**
 
-Alliance Épique accompagne ton aventure côté Alliance, en français, sans changer l'esprit du jeu : l'interface reste celle
-de Blizzard, ce qui s'ajoute t'accompagne sans te distraire.
+Alliance Épique accompagne ton aventure côté Alliance, en français, sans changer l'esprit du jeu : l'interface reste celle de Blizzard, ce qui s'ajoute t'accompagne sans te distraire.
 
 ### Ce qu'il fait
 
-- **Les quêtes lues à voix haute**, en français, par le personnage qui les donne : une voix par PNJ, accordée à sa race,
-  à son âge et à son rôle. Le début d'une quête quand tu l'acceptes, sa fin quand tu la rends, avec les fenêtres du jeu
-  comme avec Dialogue UI. Les dialogues des PNJ aussi.
-- **Elise, la narratrice** : une sentinelle elfe de la nuit qui présente chaque zone, a un mot à chaque niveau gagné
-  (une seule histoire du niveau 2 au niveau 60), et lit les livres et les plaques du monde.
-- **La fenêtre de quête** : le PNJ, les objectifs suivis en direct, l'avancement de chaque membre de ton groupe, les
-  récompenses, une liste de lecture.
-- **Du confort** : l'interface qui s'efface quand tu marches (la mini-carte reste), les quêtes triées par niveau, la
-  roue d'émotes, le sac d'un seul tenant avec les métiers en onglets, l'annonce au groupe des quêtes terminées.
+- **Les quêtes lues à voix haute**, en français, par le personnage qui les donne : une voix par PNJ, accordée à sa race, à son âge et à son rôle. Le début d'une quête quand tu l'acceptes, sa fin quand tu la rends, avec les fenêtres du jeu comme avec Dialogue UI. Les dialogues des PNJ aussi.
+- **Elise, la narratrice** : une sentinelle elfe de la nuit qui présente chaque zone, a un mot à chaque niveau gagné (une seule histoire du niveau 2 au niveau 60), et lit les livres et les plaques du monde.
+- **La fenêtre de quête** : le PNJ, les objectifs suivis en direct, l'avancement de chaque membre de ton groupe, les récompenses, une liste de lecture.
+- **Du confort** : l'interface qui s'efface quand tu marches (la mini-carte reste), les quêtes triées par niveau, la roue d'émotes, les métiers en onglets à côté de la mini-carte, l'annonce au groupe des quêtes terminées.
 
 Tout se règle dans Échap > Options > AddOns > Alliance Épique, ou avec `/fs options`.
 
 ### Les voix
 
-Les voix (environ 0,9 Go) ne sont pas dans ce téléchargement : elles se partagent à part, dans une archive qui ajoute le
-dossier `AllianceEpique_Voix` à côté de l'addon. Les mises à jour de l'addon n'y touchent pas. Sans elles, l'addon lit
-les textes avec la synthèse vocale du jeu.
+Les voix (environ 1 Go) ne sont pas dans ce téléchargement. Elles sont sur GitHub : **[télécharger les voix](https://github.com/cotcotquedec/alliance-epique/releases/latest)**, l'archive `AllianceEpique-audio-…zip` dans « Assets » de la dernière version.
+
+1. Fermer le jeu.
+2. Décompresser l'archive dans `World of Warcraft/_forever_/Interface/AddOns/` : elle y ajoute le dossier `AllianceEpique_Voix`, à côté de l'addon. Les mises à jour de l'addon n'y touchent pas.
+3. Nouvelles voix : supprimer l'ancien dossier `AllianceEpique_Voix` avant de décompresser la nouvelle archive.
+4. Relancer le jeu.
+
+Sans elles, l'addon lit les textes avec la synthèse vocale du jeu.
 
 ### Avec FlareUI
 
-Alliance Épique est pensé avec [FlareUI](https://www.curseforge.com/wow/addons/flareui) : quand il est installé, la
-fenêtre se colle à son suivi des quêtes et en prend l'apparence. Sans lui, l'addon garde l'apparence du jeu.
+Alliance Épique est pensé avec [FlareUI](https://www.curseforge.com/wow/addons/flareui) : quand il est installé, la fenêtre se colle à son suivi des quêtes et en prend l'apparence. Sans lui, l'addon garde l'apparence du jeu.
 
-Pour le client français et les quêtes de l'Alliance. Projet de fan, sans lien avec Blizzard. Code :
-[github.com/cotcotquedec/alliance-epique](https://github.com/cotcotquedec/alliance-epique) (licence MIT).
+Pour le client français et les quêtes de l'Alliance. Projet de fan, sans lien avec Blizzard. Code : [github.com/cotcotquedec/alliance-epique](https://github.com/cotcotquedec/alliance-epique) (licence MIT).
 ```
 
 ## Le journal de la version 0.3.0
